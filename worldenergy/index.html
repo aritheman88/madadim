@@ -278,10 +278,21 @@ function escAttr(s){ return esc(s).replace(/"/g,"&quot;"); }
 // ── Load ─────────────────────────────────────────────────────────────────
 async function init(){
   setStatus("loading","טוען נתוני אנרגיה...");
+  // Firewalls and content filters on managed networks often answer the data
+  // request with their own HTML block page, or cut the connection outright.
+  const NET_HINT = " ייתכן שהרשת שלך מנוהלת (למשל רשת ארגונית) וחוסמת את הגישה לנתונים. נסו לגלוש לאתר מרשת פתוחה או דרך נקודה חמה בטלפון.";
   try{
-    const res = await fetch("energy_data.json");
+    let res;
+    try{ res = await fetch("energy_data.json"); }
+    catch(e){ throw new Error("החיבור לשרת נכשל." + NET_HINT); }
+    if(res.status === 403 || res.status === 407) throw new Error("הגישה לקובץ הנתונים נחסמה (HTTP " + res.status + ")." + NET_HINT);
     if(!res.ok) throw new Error("energy_data.json HTTP " + res.status);
-    DB = await res.json();
+    const text = await res.text();
+    try{ DB = JSON.parse(text); }
+    catch(e){
+      if(/^\s*</.test(text)) throw new Error("במקום קובץ הנתונים התקבל דף אינטרנט." + NET_HINT);
+      throw new Error("קובץ הנתונים פגום: " + e.message);
+    }
   }catch(e){
     setStatus("error","שגיאה בטעינת הנתונים: " + e.message);
     return;
