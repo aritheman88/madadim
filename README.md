@@ -307,10 +307,21 @@ The pattern used for futures/USDA/BLS, in order:
 - `worldenergy/` — "WorldEnergy // OWID Energy Explorer" (see below).
 - `lobbyists/` — "Lobbyists // Network Explorer" (Israeli lobbyist registry visualization).
 - `isi/` — "ISI Committees // Network Explorer" (Standards Institute committees ↔ participants; see below).
+- `trade/` — "Israel Import Map" (CBS monthly imports by country / HS category, last 36 months).
+  A **built React app**, not hand-written HTML: source is `../trade/israel-import-map/`
+  (Lobby99-trade repo). `trade/index.html` + `trade/assets/` come from
+  `python ../trade/israel-import-map/publish_site.py` (run by hand after UI changes);
+  `trade/data/*.json` comes from `export_static.py` there, reading `monthly_imports` /
+  `hs_codes` in the AWS lobbybot DB (creds: lobbybot repo `.env`). Refreshed **weekly**
+  by Task Scheduler `\madadim\madadim trade refresh` (Sun 07:00) →
+  `run_trade_refresh.ps1` → `trade_refresh.py`: download new CBS months into the DB,
+  re-export, commit + push only `trade/data/`. Logs: `logs/trade_refresh_*.log`.
+  Map tiles are Esri Canvas (CARTO now requires a key). Hebrew HS names missing from the
+  DB are machine-translated ≤400 per run; until then the English name shows.
 
 `change/` and `lobbyists/` weren't touched by the data-source work described above.
 
-**Cross-page nav:** every page (root + all five subpages) carries the same small
+**Cross-page nav:** every page (root + all subpages except the full-screen `trade/` app) carries the same small
 `☰ ניווט` dropdown in the top corner of its `<header>` — a self-contained
 `<nav class="sitenav" id="sitenav">` block (scoped `.sitenav*` CSS + a tiny IIFE
 that closes it on outside-click / Escape), links to all six pages, current page
