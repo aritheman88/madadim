@@ -254,8 +254,9 @@ python fetch_usda_dairy.py          # needs usda_key in .env
 python fetch_bls_food_cpi.py        # needs bls_key in .env
 python worldenergy/owid_energy_export.py   # standalone page, not the main CATALOG
 ```
-`refresh_all.py` additionally runs the lobbyist pipeline in `../knesset/lobbyists/`
-(`refresh_lobbyists.py --yes` then `export_lobbyist_data.py` → `lobbyists/lobbyists_data.json`).
+`refresh_all.py` additionally runs `../knesset/lobbyists/export_lobbyist_data.py` →
+`lobbyists/lobbyists_data.json`. The registry tables it reads are kept current by
+the `lobbyist_registry` task of the lobbybot repo (github.com/aritheman88/lobbybot).
 
 Dependencies across all scripts: `requests`, `openpyxl`, `beautifulsoup4` (`pip install requests
 openpyxl beautifulsoup4`); the lobbyist pipeline also needs `psycopg2`, `pandas`, `python-dotenv`.

@@ -10,10 +10,11 @@ README.md. It:
 
   1. Runs each ``fetch_*.py`` / updater script in turn (repo root), plus
      ``worldenergy/owid_energy_export.py``.
-  2. Runs the lobbyist pipeline that lives outside this repo
-     (``../knesset/lobbyists/``): ``refresh_lobbyists.py --yes`` to bring the
-     Postgres registry up to date, then ``export_lobbyist_data.py`` to
-     regenerate ``lobbyists/lobbyists_data.json`` here.
+  2. Runs ``../knesset/lobbyists/export_lobbyist_data.py`` to regenerate
+     ``lobbyists/lobbyists_data.json`` here from the Postgres registry. The
+     registry itself is kept current by the lobbybot repo's ``lobbyist_registry``
+     task (12:00/19:00); this script no longer snapshots it, so that only one
+     machine sends the short-lived-registration alerts.
   3. For every output file git now reports as modified, compares the new
      content against HEAD with volatile timestamp keys stripped. If nothing
      but a timestamp changed, the file is reverted (``git checkout --``) so
@@ -70,7 +71,6 @@ JOBS = [
     ("USDA MARS dairy",          REPO,      ["fetch_usda_dairy.py"],           "usda_dairy.json"),
     ("BLS CPI-U food items",     REPO,      ["fetch_bls_food_cpi.py"],         "bls_food_cpi.json"),
     ("OWID world energy",        REPO,      ["worldenergy/owid_energy_export.py"], "worldenergy/energy_data.json"),
-    ("Lobbyist registry -> DB",  LOBBY_DIR, ["refresh_lobbyists.py", "--yes"], None),
     ("Lobbyist site JSON",       LOBBY_DIR, ["export_lobbyist_data.py"],       "lobbyists/lobbyists_data.json"),
 ]
 
