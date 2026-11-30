@@ -1,0 +1,731 @@
+{
+ "info": {
+  "maya_id": "1185",
+  "name": "טי.ג'י.איי",
+  "long_name": "טי.ג'י.איי תשתיות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "511870891",
+  "sector": "ריאלי",
+  "branch": "תעשיה",
+  "sub_branch": "מתכת ומוצרי בניה",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": null,
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 236999000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 235454000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 236999000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 227033000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 134179000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 131838000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 134179000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 127774000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 146418000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 130823000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 146418000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 143790000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 50022000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 54024000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 50022000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 50441000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 40559000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 50607000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 40559000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 32802000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 162025000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 83517000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 82953000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 54299000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 29298000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 27403000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 27216000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 13704000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 11392000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 21689000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 10378000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 9015000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 21823000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 10266000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 9444000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 15956000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 7551000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 8319000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.21,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.1,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.11,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -15112000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -9000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -8000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 36609000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 15278000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 16525000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "די.בי.אס.איי",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 26.86,
+   "voting_pct": 26.86,
+   "market_cap_m": 29.8,
+   "as_of": "2022-10-20"
+  },
+  {
+   "name": "מור ק.גמל",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 10.89,
+   "voting_pct": 10.89,
+   "market_cap_m": 12.1,
+   "as_of": "2025-08-31"
+  },
+  {
+   "name": "הוורדי יונתן",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 10.07,
+   "voting_pct": 10.07,
+   "market_cap_m": 11.1,
+   "as_of": "2022-06-01"
+  },
+  {
+   "name": "נוקד לונג ש.מ-ג",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 9.66,
+   "voting_pct": 9.66,
+   "market_cap_m": 10.7,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "דותן ברק",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 8.95,
+   "voting_pct": 8.95,
+   "market_cap_m": 9.9,
+   "as_of": "2022-10-20"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 8.06,
+   "voting_pct": 8.06,
+   "market_cap_m": 8.9,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 3.18,
+   "voting_pct": 3.18,
+   "market_cap_m": 3.5,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "נוקד אקוויטי גי",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 2.95,
+   "voting_pct": 2.95,
+   "market_cap_m": 3.2,
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 1.62,
+   "voting_pct": 1.62,
+   "market_cap_m": 1.8,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 0.57,
+   "voting_pct": 0.57,
+   "market_cap_m": 0.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ק.נאמנות",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "טי.ג'י.איי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "תדיר גן",
+   "security": "טי.ג'י.איי רדומ",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-10-03"
+  },
+  {
+   "name": "ילון מאיר",
+   "security": "טיגיאיי 3/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-03-15"
+  }
+ ],
+ "board": [
+  {
+   "name": "אייל שלמון",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "מאיר ילון",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "טיגיאיי 3/23",
+     "balance": 700000.0,
+     "capital_pct": 0.0,
+     "as_of": "2023-03-15"
+    }
+   ]
+  },
+  {
+   "name": "יגאל מורן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "איה ליבוביץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ברק דותן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "טי.ג'י.איי",
+     "balance": 7203241.0,
+     "capital_pct": 8.95,
+     "as_of": "2022-10-20"
+    }
+   ]
+  },
+  {
+   "name": "ניר כהן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "כנרת יערי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אילן ברקת",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אלי ויזן",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "טיגיאיי 3/23",
+     "balance": 350000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דוד נחמיאס",
+   "positions": [
+    "מנהל פעילות תמחש "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "דורון כהן",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ישראל לביא",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ערן גרבינר",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אבנר מילוא",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-11-29",
+ "parties_as_of": "2026-11-29"
+}

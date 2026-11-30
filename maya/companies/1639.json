@@ -1,0 +1,545 @@
+{
+ "info": {
+  "maya_id": "1639",
+  "name": "ג'י.אף.איי",
+  "long_name": "ג'י.אף.איי ריאל אסטייט לימיטד",
+  "long_name_en": null,
+  "corporate_no": "1852623",
+  "sector": "ריאלי",
+  "branch": "נדל\"ן ובנייה",
+  "sub_branch": "נדל\"ן מניב בחו\"ל",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.gficap.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 861130000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 914800000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 861130000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 842100000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 46590000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 62515000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 46590000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 34959000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 227918000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 233265000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 227918000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 190181000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 254474000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 86855000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 254474000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 284278000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 378738000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 594680000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 378738000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 367641000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 129312000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 58349000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 58379000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 47996000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 20072000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 17333000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4303000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -798000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -2658000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -68057000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -37091000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -36549000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -68057000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -37091000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -36549000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -52617000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -27967000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -26398000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -33283000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -26816000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -7119000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [],
+ "board": [
+  {
+   "name": "יוסף נגבי",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אלן גרוס",
+   "positions": [
+    "מנכ\"ל ודירקטור",
+    "נשיא  החברה"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "עמליה פז",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דורון תורג'מן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "בריאן גרוס",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אידית גרוס",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "מרינה פולג",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אריק סימונס",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "דורון כהן",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2024-07-22",
+ "parties_as_of": "2026-11-29"
+}

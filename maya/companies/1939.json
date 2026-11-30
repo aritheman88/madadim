@@ -1,0 +1,872 @@
+{
+ "info": {
+  "maya_id": "1939",
+  "name": "גוטו",
+  "long_name": "גוטו בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "516286887",
+  "sector": "ריאלי",
+  "branch": "מסחר ושרותים",
+  "sub_branch": "שרותים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.gotoglobal.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 102211000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 72339000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 102211000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 139209000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 20470000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 22986000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 20470000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 45972000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 918000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 2639000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 918000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 31212000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 63035000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 56504000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 63035000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 58103000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 38258000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 13196000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 38258000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 49894000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 85914000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 37269000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 55925000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 22357000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 11233000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 16438000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -5402000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -5314000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -734000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -9798000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -5702000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -5276000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -9678000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -8085000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -4349000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -8661000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -7106000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -3638000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1.15,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -1.1,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -0.49,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -956000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 1848000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1806000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "נאזר קפיטל(ז)",
+   "security": "גוטו",
+   "capital_pct": 10.95,
+   "voting_pct": 10.95,
+   "market_cap_m": 3.9,
+   "as_of": "2024-02-15"
+  },
+  {
+   "name": "בן שלום יוסף",
+   "security": "גוטו",
+   "capital_pct": 7.81,
+   "voting_pct": 7.81,
+   "market_cap_m": 2.8,
+   "as_of": "2026-10-12"
+  },
+  {
+   "name": "סין לייזר גיל",
+   "security": "גוטו",
+   "capital_pct": 7.42,
+   "voting_pct": 7.42,
+   "market_cap_m": 2.6,
+   "as_of": "2026-10-12"
+  },
+  {
+   "name": "אנק קפיטל (ז)",
+   "security": "גוטו",
+   "capital_pct": 5.37,
+   "voting_pct": 5.37,
+   "market_cap_m": 1.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "קבוצת שגריר",
+   "security": "גוטו",
+   "capital_pct": 4.99,
+   "voting_pct": 4.99,
+   "market_cap_m": 1.8,
+   "as_of": "2026-07-30"
+  },
+  {
+   "name": "טלקאר חברה",
+   "security": "גוטו",
+   "capital_pct": 3.15,
+   "voting_pct": 3.15,
+   "market_cap_m": 1.1,
+   "as_of": "2024-02-22"
+  },
+  {
+   "name": "אברמוביץ יהושע",
+   "security": "גוטו",
+   "capital_pct": 0.88,
+   "voting_pct": 0.88,
+   "market_cap_m": 0.3,
+   "as_of": "2026-06-16"
+  },
+  {
+   "name": "יצחיאק אסף",
+   "security": "גוטו",
+   "capital_pct": 0.24,
+   "voting_pct": 0.24,
+   "market_cap_m": 0.0,
+   "as_of": "2023-07-02"
+  },
+  {
+   "name": "לוי הדר",
+   "security": "גוטו",
+   "capital_pct": 0.22,
+   "voting_pct": 0.22,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-16"
+  },
+  {
+   "name": "די.בי.אס.איי",
+   "security": "גוטו",
+   "capital_pct": 0.05,
+   "voting_pct": 0.05,
+   "market_cap_m": 0.0,
+   "as_of": "2023-02-26"
+  },
+  {
+   "name": "אברמוביץ יהושע",
+   "security": "גוטו אפ  06/21",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-06-20"
+  },
+  {
+   "name": "יצחיאק אסף",
+   "security": "גוטו אפ  06/21",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-06-20"
+  },
+  {
+   "name": "סין לייזר גיל",
+   "security": "גוטו אפ  06/21",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2022-06-06"
+  },
+  {
+   "name": "אברמוביץ יהושע",
+   "security": "גוטו   אפ 03/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2024-10-28"
+  },
+  {
+   "name": "בן שלום יוסף",
+   "security": "גוטו   אפ 03/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-04-08"
+  },
+  {
+   "name": "יצחיאק אסף",
+   "security": "גוטו   אפ 03/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2024-10-28"
+  },
+  {
+   "name": "סין לייזר גיל",
+   "security": "גוטו   אפ 03/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-04-08"
+  },
+  {
+   "name": "בן שלום יוסף",
+   "security": "גוטו RSU אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-12"
+  },
+  {
+   "name": "סין לייזר גיל",
+   "security": "גוטו RSU אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-12"
+  },
+  {
+   "name": "אברמוביץ יהושע",
+   "security": "גוטו אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-16"
+  },
+  {
+   "name": "בן שלום יוסף",
+   "security": "גוטו אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-16"
+  },
+  {
+   "name": "סין לייזר גיל",
+   "security": "גוטו אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-28"
+  },
+  {
+   "name": "לוי הדר",
+   "security": "גוטו אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-16"
+  },
+  {
+   "name": "אנק קפיטל (ז)",
+   "security": "גוטו אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-08-20"
+  }
+ ],
+ "board": [
+  {
+   "name": "יוסף בן שלום",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 898777.0,
+     "capital_pct": 7.81,
+     "as_of": "2026-10-12"
+    },
+    {
+     "security": "גוטו   אפ 03/23",
+     "balance": 417500.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-08"
+    },
+    {
+     "security": "גוטו RSU אחרים",
+     "balance": 32813.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-12"
+    },
+    {
+     "security": "גוטו אפ אחרים",
+     "balance": 125000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-16"
+    }
+   ]
+  },
+  {
+   "name": "גיל לייזר",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 853271.0,
+     "capital_pct": 7.42,
+     "as_of": "2026-10-12"
+    },
+    {
+     "security": "גוטו אפ  06/21",
+     "balance": 4246389.0,
+     "capital_pct": 0.0,
+     "as_of": "2022-06-06"
+    },
+    {
+     "security": "גוטו   אפ 03/23",
+     "balance": 200636.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-08"
+    },
+    {
+     "security": "גוטו RSU אחרים",
+     "balance": 103604.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-12"
+    },
+    {
+     "security": "גוטו אפ אחרים",
+     "balance": 185000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-28"
+    }
+   ]
+  },
+  {
+   "name": "שלמה ארביב",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "רוזנברג יהודית",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "הדר לוי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 25000.0,
+     "capital_pct": 0.22,
+     "as_of": "2026-06-16"
+    },
+    {
+     "security": "גוטו אפ אחרים",
+     "balance": 25000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-16"
+    }
+   ]
+  },
+  {
+   "name": "אסף יצחיאק",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 28156.0,
+     "capital_pct": 0.24,
+     "as_of": "2023-07-02"
+    },
+    {
+     "security": "גוטו אפ  06/21",
+     "balance": 2186525.0,
+     "capital_pct": 0.0,
+     "as_of": "2021-06-20"
+    },
+    {
+     "security": "גוטו   אפ 03/23",
+     "balance": 25000.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-10-28"
+    }
+   ]
+  },
+  {
+   "name": "יהושע אברמוביץ'",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 101505.0,
+     "capital_pct": 0.88,
+     "as_of": "2026-06-16"
+    },
+    {
+     "security": "גוטו אפ  06/21",
+     "balance": 376130.0,
+     "capital_pct": 0.0,
+     "as_of": "2021-06-20"
+    },
+    {
+     "security": "גוטו   אפ 03/23",
+     "balance": 25000.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-10-28"
+    },
+    {
+     "security": "גוטו אפ אחרים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-16"
+    }
+   ]
+  },
+  {
+   "name": "תומר גלר",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "גוטו",
+     "balance": 57637.0,
+     "capital_pct": 0.52,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "גוטו אפ  06/21",
+     "balance": 341624.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "גוטו   אפ 03/23",
+     "balance": 20000.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "גוטו  אפ עובדים",
+     "balance": 75000.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "גוטו אפ אחרים",
+     "balance": 10000.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-06-11",
+ "parties_as_of": "2026-11-29"
+}

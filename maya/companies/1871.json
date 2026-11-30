@@ -1,0 +1,949 @@
+{
+ "info": {
+  "maya_id": "1871",
+  "name": "פריים אנרג'י",
+  "long_name": "פריים אנרג'י פי.אי בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "514902147",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "אנרגיה מתחדשת",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.prime-nergy.com/home-he",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1450794000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 952304000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1450794000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1877397000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 254813000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 256501000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 254813000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 575834000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 104391000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 117439000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 104391000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 197205000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 226531000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 186883000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 226531000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 203360000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1119872000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 647982000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1119872000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1476832000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 28569000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8485000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 20084000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 94088000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4498000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -625000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 5123000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 37026000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -10929000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -5581000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -5348000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 14306000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -38488000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -13804000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -24684000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -42007000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -33850000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -12405000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -21445000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -38877000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -32273000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -12373000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -19900000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -37973000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1.01,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -0.65,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -0.97,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -8969000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -8810000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -159000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 36918000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "להב ריילאסטייט",
+   "security": "פריים אנרג'י",
+   "capital_pct": 38.52,
+   "voting_pct": 38.52,
+   "market_cap_m": 522.3,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "קיקוז ירון",
+   "security": "פריים אנרג'י",
+   "capital_pct": 36.85,
+   "voting_pct": 36.85,
+   "market_cap_m": 499.5,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "פריים אנרג'י",
+   "capital_pct": 6.35,
+   "voting_pct": 6.35,
+   "market_cap_m": 86.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "פריים אנרג'י",
+   "capital_pct": 0.63,
+   "voting_pct": 0.63,
+   "market_cap_m": 8.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "זילברברג אריה",
+   "security": "פריים אנרג'י",
+   "capital_pct": 0.25,
+   "voting_pct": 0.25,
+   "market_cap_m": 3.3,
+   "as_of": "2026-06-12"
+  },
+  {
+   "name": "גרא אמיר",
+   "security": "פריים אנרג'י",
+   "capital_pct": 0.08,
+   "voting_pct": 0.08,
+   "market_cap_m": 1.0,
+   "as_of": "2026-08-14"
+  },
+  {
+   "name": "יששכר קיקוז",
+   "security": "פריים אנרג'י",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 0.4,
+   "as_of": "2026-07-08"
+  },
+  {
+   "name": "לוי אברהם",
+   "security": "פריים אנרג'י",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.2,
+   "as_of": "2026-02-12"
+  },
+  {
+   "name": "קיקוז ירון",
+   "security": "פריים אופ 3/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-15"
+  },
+  {
+   "name": "גרא אמיר",
+   "security": "פריים RSU עובד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-08-14"
+  }
+ ],
+ "board": [
+  {
+   "name": "אריה זילברברג",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 101283.0,
+     "capital_pct": 0.25,
+     "as_of": "2026-06-12"
+    }
+   ]
+  },
+  {
+   "name": "אמיר גרא",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 32595.0,
+     "capital_pct": 0.08,
+     "as_of": "2026-08-14"
+    },
+    {
+     "security": "פריים RSU עובד",
+     "balance": 28512.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-08-14"
+    },
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 88574.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ירון קיקוז",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון",
+    "מנהל עסקים ראשי"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 15134165.0,
+     "capital_pct": 36.85,
+     "as_of": "2026-02-09"
+    },
+    {
+     "security": "פריים אופ 3/23",
+     "balance": 1267027.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-12-15"
+    }
+   ]
+  },
+  {
+   "name": "שחר פלורנץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יששכר קיקוז",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 14419.0,
+     "capital_pct": 0.04,
+     "as_of": "2026-07-08"
+    }
+   ]
+  },
+  {
+   "name": "דותן אלנתן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "שגית יעקובוביץ",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אברהם לוי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 7293.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "name": "הלל (איליק) רוז'נסקי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "שלמה פדידה",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יאיר לוי",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מייקי עוזרי",
+   "positions": [
+    "יועץ משפטי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 41352.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עדו בירנברג",
+   "positions": [
+    "משנה למנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 8207.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים RSU עובד",
+     "balance": 11742.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 57085.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עופר נרגסי",
+   "positions": [
+    "משנה למנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 36034.0,
+     "capital_pct": 0.09,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים אופ 3/23",
+     "balance": 368971.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 45574.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מלי יוסף",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 57116.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נועם פרקש",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "רחלי קיקוז",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אופ 3/23",
+     "balance": 44615.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ולנטין לברנינקו",
+   "positions": [
+    "סמנכ\"ל הנדסה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 53284.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אחיעד לוי",
+   "positions": [
+    "סמנכ\"ל מימון ושוקי הון"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 2583.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים אופ 3/23",
+     "balance": 23571.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פריים RSU עובד",
+     "balance": 5167.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "חיים טטרו",
+   "positions": [
+    "סמנכ\"ל הקמה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פריים אנרג'י",
+     "balance": 10208.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "פריים אפ עובדים",
+     "balance": 48333.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ברק פלד",
+   "positions": [
+    "סמנכ\"ל משפט ורגולציה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-08-03",
+ "parties_as_of": "2026-11-29"
+}

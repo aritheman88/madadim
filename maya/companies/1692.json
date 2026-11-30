@@ -1,0 +1,960 @@
+{
+ "info": {
+  "maya_id": "1692",
+  "name": "מור השקעות",
+  "long_name": "י.ד. מור השקעות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "513834606",
+  "sector": "פיננסי",
+  "branch": "שרותים פיננסיים",
+  "sub_branch": "שרותים פיננסיים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.moreinvest.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1240572000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 836155000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1240572000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1228241000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 714264000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 366620000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 714264000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 695862000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 409234000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 387103000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 409234000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 417220000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 360749000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 306704000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 360749000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 331441000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 470589000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 142348000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 470589000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 479580000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1009786000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 278292000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 731494000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 936482000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1009786000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 278292000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 731494000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 936482000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 240852000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 61602000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 179250000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 267390000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 235541000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 58997000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 176544000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 256281000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 148809000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 36640000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 112169000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 162871000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 124336000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 30876000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 93460000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 138188000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1.72,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1.3,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1.89,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -125235000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -40071000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -85164000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -110427000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 121165000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -1556000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 122721000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 175727000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "ב.י.מ מור השק'",
+   "security": "מור השקעות",
+   "capital_pct": 29.51,
+   "voting_pct": 29.51,
+   "market_cap_m": 981.8,
+   "as_of": "2026-11-25"
+  },
+  {
+   "name": "לוי אלי",
+   "security": "מור השקעות",
+   "capital_pct": 7.33,
+   "voting_pct": 7.33,
+   "market_cap_m": 243.8,
+   "as_of": "2026-11-25"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "מור השקעות",
+   "capital_pct": 5.25,
+   "voting_pct": 5.25,
+   "market_cap_m": 174.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מאירוב בנימין",
+   "security": "מור השקעות",
+   "capital_pct": 4.74,
+   "voting_pct": 4.74,
+   "market_cap_m": 157.5,
+   "as_of": "2022-04-04"
+  },
+  {
+   "name": "לוי יוסף",
+   "security": "מור השקעות",
+   "capital_pct": 4.54,
+   "voting_pct": 4.54,
+   "market_cap_m": 151.0,
+   "as_of": "2026-08-25"
+  },
+  {
+   "name": "מאירוב יוסף",
+   "security": "מור השקעות",
+   "capital_pct": 4.26,
+   "voting_pct": 4.26,
+   "market_cap_m": 141.5,
+   "as_of": "2022-04-04"
+  },
+  {
+   "name": "גרידיש מאיר",
+   "security": "מור השקעות",
+   "capital_pct": 1.88,
+   "voting_pct": 1.88,
+   "market_cap_m": 62.6,
+   "as_of": "2026-08-19"
+  },
+  {
+   "name": "מור השקעות",
+   "security": "מור השקעות רדומ",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-07"
+  },
+  {
+   "name": "כלל ביטוח-משתתפ",
+   "security": "מור השקעות אפ 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 1.7,
+   "as_of": "2026-09-01"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "מור השקעות אפ 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 1.9,
+   "as_of": "2026-09-01"
+  },
+  {
+   "name": "לוי יוסף",
+   "security": "מור הש אפ 12/18",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-02"
+  },
+  {
+   "name": "לוי אלי",
+   "security": "מור הש אפ 12/18",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-07-17"
+  },
+  {
+   "name": "גרידיש מאיר",
+   "security": "מור הש אפ 12/18",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-07-17"
+  }
+ ],
+ "board": [
+  {
+   "name": "מאיר גרידיש",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 1373686.0,
+     "capital_pct": 1.88,
+     "as_of": "2026-08-19"
+    },
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 89254.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-07-17"
+    }
+   ]
+  },
+  {
+   "name": "אלי לוי",
+   "positions": [
+    "מנכ\"ל משותף",
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 5347480.0,
+     "capital_pct": 7.33,
+     "as_of": "2026-11-25"
+    },
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 349549.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-07-17"
+    }
+   ]
+  },
+  {
+   "name": "יוסף לוי",
+   "positions": [
+    "מנכ\"ל משותף",
+    "דירקטור רגיל",
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 3311766.0,
+     "capital_pct": 4.54,
+     "as_of": "2026-08-25"
+    },
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 130668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-12-02"
+    }
+   ]
+  },
+  {
+   "name": "גתית גור גרשגורן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אירה פרידמן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מיכאל מאירוב",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ירון בלום",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אורנית שעיה",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 48705.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מאיר זוהר איליה",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עמית עטר",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 40000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ליאור גרינהויז",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 49000.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-10-14"
+    },
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 227257.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אור שמואל קרן",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אחר",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-12-31"
+    }
+   ]
+  },
+  {
+   "name": "בן מיטמינגר",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור הש אפ 12/18",
+     "balance": 40000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אלדד צינמן",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אחר",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-12-31"
+    },
+    {
+     "security": "מור השקעות",
+     "balance": 8452.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רועי מזרחי",
+   "positions": [
+    "סמנכ\"ל מערכות מידע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ליאת דוידוב",
+   "positions": [
+    "סמנכ\"לית, מנהלת ידע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 244.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נינה צור",
+   "positions": [
+    "סמנכ\"לית אכיפה ומנהלת סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 38120.0,
+     "capital_pct": 0.05,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ניר שץ",
+   "positions": [
+    "סמנכ\"ל, היועץ המשפטי הראשי "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "לירון פיכמן",
+   "positions": [
+    "סמנכ\"ל תפעול ובקרת השקעות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אלינור פרידמן",
+   "positions": [
+    "סמנכ\"לית משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אורי קיסוס",
+   "positions": [
+    "משנה בכיר למנכ\"ל ומנהל חטיבת לקוחות וערוצי הפצה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אחר",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-12-31"
+    },
+    {
+     "security": "מור השקעות",
+     "balance": 63017.0,
+     "capital_pct": 0.09,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "הדר רז",
+   "positions": [
+    "סמנכ\"לית קשרי חוץ, שיווק ותקשורת"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מור השקעות",
+     "balance": 6577.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-08-18",
+ "parties_as_of": "2026-11-29"
+}

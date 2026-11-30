@@ -1,0 +1,1050 @@
+{
+ "info": {
+  "maya_id": "691",
+  "name": "דיסקונט",
+  "long_name": "בנק דיסקונט לישראל בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520007030",
+  "sector": "פיננסי",
+  "branch": "בנקים",
+  "sub_branch": "בנקים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.discountbank.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 478146000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 472426000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 478146000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 498282000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "credit_to_public": {
+   "label_he": "אשראי לציבור",
+   "label_en": "Credit to the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 288805000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 286662000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 288805000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 308202000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 33809000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 33544000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 33809000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 35098000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "public_deposits": {
+   "label_he": "פקדונות הציבור",
+   "label_en": "Deposits from the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 359480000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 354719000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 359480000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 371235000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "net_interest_income": {
+   "label_he": "הכנסות ריבית, נטו",
+   "label_en": "Net interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 10001000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2273000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 7728000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 7288000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "credit_loss_expense": {
+   "label_he": "הוצאות בגין הפסדי אשראי",
+   "label_en": "Credit loss expense",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -450000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -141000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -309000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -378000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "non_interest_income": {
+   "label_he": "הכנסות שאינן מריבית",
+   "label_en": "Non-interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3313000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 782000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2531000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2596000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_expenses": {
+   "label_he": "הוצאות תפעוליות ואחרות",
+   "label_en": "Operating & other expenses",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6556000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1812000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4744000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4789000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6308000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1102000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 5206000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4717000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4140000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 856000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3284000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3043000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3.25,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2.6,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2.25,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1638000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -566000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -1072000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -1374000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6671000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -426000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 7097000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 926000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 6.44,
+   "voting_pct": 6.44,
+   "market_cap_m": 2325.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 6.13,
+   "voting_pct": 6.13,
+   "market_cap_m": 2213.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 4.32,
+   "voting_pct": 4.32,
+   "market_cap_m": 1558.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 3.54,
+   "voting_pct": 3.54,
+   "market_cap_m": 1276.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "דיסקונט       א",
+   "capital_pct": 3.33,
+   "voting_pct": 3.33,
+   "market_cap_m": 1200.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 3.24,
+   "voting_pct": 3.24,
+   "market_cap_m": 1167.8,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "מור ק.גמל",
+   "security": "דיסקונט       א",
+   "capital_pct": 2.97,
+   "voting_pct": 2.97,
+   "market_cap_m": 1070.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "דיסקונט       א",
+   "capital_pct": 2.82,
+   "voting_pct": 2.82,
+   "market_cap_m": 1017.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ק.נאמנות",
+   "security": "דיסקונט       א",
+   "capital_pct": 2.61,
+   "voting_pct": 2.61,
+   "market_cap_m": 943.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "דיסקונט       א",
+   "capital_pct": 2.43,
+   "voting_pct": 2.43,
+   "market_cap_m": 878.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.69,
+   "voting_pct": 0.69,
+   "market_cap_m": 249.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.24,
+   "voting_pct": 0.24,
+   "market_cap_m": 86.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.13,
+   "voting_pct": 0.13,
+   "market_cap_m": 45.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.11,
+   "voting_pct": 0.11,
+   "market_cap_m": 39.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 31.8,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "מנורה-נוסטרו",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 20.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "ארלוזורוב מיכל",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "רגב סיגל",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "ברמק סיגל",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "קיבוביץ קרן",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "לוי עופר",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "אבנר איריס",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "דיסקונט",
+   "security": "דיסקונט  רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-10-12"
+  },
+  {
+   "name": "פינטו ארי",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "זילברפרב בן ציון",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "מיטב עשיית שוק",
+   "security": "דיסקונט       א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "לוי אברהם",
+   "security": "דיסקונט 6/22",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-17"
+  }
+ ],
+ "board": [
+  {
+   "name": "דני ימין",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אברהם לוי",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 363750.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-05-17"
+    }
+   ]
+  },
+  {
+   "name": "סיגל ברמק",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "עופר לוי",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "מיכל ארלוזורוב",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "אתי בן זאב",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "קרן קיבוביץ",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "ארי פינטו",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "סיגל רגב",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "פרופ' בן ציון זילברפרב",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "איריס אבנר",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "דיסקונט       א",
+     "balance": 2606.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "name": "הילה ערן - זיק",
+   "positions": [
+    "סמנכ\"לית בכירה, ראשת החטיבה העסקית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 201337.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עדי קפלן",
+   "positions": [
+    "סמנכ\"ל, ראש חטיבת טכנולוגיות",
+    "סמנכ\"ל טכנולוגיות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 185849.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "הדר ברין - וייס",
+   "positions": [
+    "סמנכ\"לית, היועצת המשפטית הראשית וראשת חטיבת הייעוץ המשפטי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 162529.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אורית כספי",
+   "positions": [
+    "סמנכ\"לית, מנהלת הסיכונים הראשית וראשת חטיבת ניהול סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "מוריס דורפמן",
+   "positions": [
+    "סמנכ\"ל, ראש חטיבת אסטרטגיה, כספים ואחזקות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 154874.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אסף אלדר",
+   "positions": [
+    "סמנכ\"ל, ראש החטיבה הבנקאית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 201337.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אפרת קינן",
+   "positions": [
+    "סמנכ\"לית, ראשת חטיבת תפעול ונכסים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 151929.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוני רינה לוי קמחי",
+   "positions": [
+    "סמנכ\"לית, ראשת חטיבת משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 134941.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אלעד אבשלום פישר",
+   "positions": [
+    "סמנכ\"ל, ראש חטיבת שווקים פיננסיים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 151929.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "name": "יוסף ברסי",
+   "positions": [
+    "סמנכ\"ל בכיר, חשב-חשבונאי ראשי וראש חטיבת החשבות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 189325.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ניר אבל",
+   "positions": [
+    "מבקר פנימי",
+    "סמנכ\"ל, המבקר הפנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיסקונט 6/22",
+     "balance": 248123.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-10-30",
+ "parties_as_of": "2026-11-29"
+}

@@ -1,0 +1,703 @@
+{
+ "info": {
+  "maya_id": "224",
+  "name": "כלל עסקי ביטוח",
+  "long_name": "כלל החזקות עסקי ביטוח בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520036120",
+  "sector": "פיננסי",
+  "branch": "ביטוח",
+  "sub_branch": "ביטוח",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.clalbit.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 188358000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 178973000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 188358000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 195869000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 10913000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 9571000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 10913000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 11633000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 850000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 413000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 465000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3389000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 1433000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1587000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2285000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 951000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1059000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2278000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 946000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1054000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 28.56,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 11.9,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 13.08,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -200000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -200000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -400000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2513000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 823000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 391000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "אלרוב נדלן",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 14.19,
+   "voting_pct": 14.19,
+   "market_cap_m": 2971.1,
+   "as_of": "2024-06-06"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 5.55,
+   "voting_pct": 5.55,
+   "market_cap_m": 1160.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 3.86,
+   "voting_pct": 3.86,
+   "market_cap_m": 808.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 3.49,
+   "voting_pct": 3.49,
+   "market_cap_m": 730.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 3.32,
+   "voting_pct": 3.32,
+   "market_cap_m": 695.9,
+   "as_of": "2026-08-19"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 3.16,
+   "voting_pct": 3.16,
+   "market_cap_m": 660.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 2.91,
+   "voting_pct": 2.91,
+   "market_cap_m": 608.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 2.35,
+   "voting_pct": 2.35,
+   "market_cap_m": 492.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.59,
+   "voting_pct": 0.59,
+   "market_cap_m": 124.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.16,
+   "voting_pct": 0.16,
+   "market_cap_m": 33.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.16,
+   "voting_pct": 0.16,
+   "market_cap_m": 34.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.15,
+   "voting_pct": 0.15,
+   "market_cap_m": 32.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-נוסטרו",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 4.2,
+   "as_of": "2026-05-27"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.4,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב עשיית שוק",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "נוה יורם",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.9,
+   "as_of": "2026-09-18"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "כלל עסקי ביטוח",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "כלל רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-10-08"
+  },
+  {
+   "name": "נוה יורם",
+   "security": "כלל ביטוח   RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-18"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "כלל ביטוח  אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 7.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "כלל ביטוח  אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "כלל ביטוח  אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 57.1,
+   "as_of": "2026-09-30"
+  }
+ ],
+ "board": [
+  {
+   "name": "חיים סאמט",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יורם נוה",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "יחידות מניה חסומות למנכ\"ל RSU",
+     "balance": 10572.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-19"
+    },
+    {
+     "security": "כלל עסקי ביטוח",
+     "balance": 3524.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-18"
+    },
+    {
+     "security": "כלל ביטוח   RSU",
+     "balance": 7048.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-18"
+    }
+   ]
+  },
+  {
+   "name": "שמואל שורץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יאיר בר-טוב",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אהרון פוגל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "חנה מזל (מלי) מרגליות",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דוד גרנות",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מיה ליקוורניק",
+   "positions": [
+    "דירקטור בלתי תלוי",
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מוקי (משה) אברמוביץ",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דרור בירן",
+   "positions": [
+    "יועץ משפטי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כלל בטוח א 6/24",
+     "balance": 14433.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "כלל ביטוח RSU 1",
+     "balance": 1523.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "תומר דוד",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כלל בטוח א 6/24",
+     "balance": 14433.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "כלל ביטוח RSU 1",
+     "balance": 1523.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שגית דותן",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כלל עסקי ביטוח אופציה א 6/25",
+     "balance": 7480.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-06-03"
+    },
+    {
+     "security": "כלל בטוח א 6/25",
+     "balance": 7480.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "כלל ביטוח RSU 1",
+     "balance": 1868.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אבי בן נון",
+   "positions": [
+    "מנהל סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כלל בטוח א 6/24",
+     "balance": 14433.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "כלל ביטוח RSU 1",
+     "balance": 1523.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ברק בנסקי",
+   "positions": [
+    "מנהל חטיבת השקעות "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ערן צ'רנינסקי",
+   "positions": [
+    "מנהל החטיבה הפיננסית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כלל בטוח א 6/24",
+     "balance": 14433.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "כלל ביטוח RSU 1",
+     "balance": 1523.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2025-05-28",
+ "parties_as_of": "2026-11-29"
+}

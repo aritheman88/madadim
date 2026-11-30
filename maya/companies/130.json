@@ -1,0 +1,991 @@
+{
+ "info": {
+  "maya_id": "130",
+  "name": "זנלכל",
+  "long_name": "זנלכל בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520034208",
+  "sector": "ריאלי",
+  "branch": "תעשיה",
+  "sub_branch": "מזון",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.sanlakol.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 492004000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 513304000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 492004000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 530925000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 255683000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 282230000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 255683000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 283284000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 235906000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 226371000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 235906000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 267381000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 143342000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 177212000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 143342000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 154357000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 112756000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 109721000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 112756000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 109187000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 530940000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 128235000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 402705000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 409791000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 165294000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 37803000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 127491000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 130786000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 80220000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 16069000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 64151000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 63323000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 61253000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 10767000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 50486000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 49679000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 46922000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8589000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 38333000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 40983000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 46922000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8589000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 38333000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 40983000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3.37,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2.75,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2.89,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -19994000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -19994000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -28000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 42582000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 41995000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 587000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 29129000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "שינפלד יעקב",
+   "security": "זנלכל",
+   "capital_pct": 36.55,
+   "voting_pct": 36.55,
+   "market_cap_m": 280.9,
+   "as_of": "2020-02-13"
+  },
+  {
+   "name": "ססובר אחזקות",
+   "security": "זנלכל",
+   "capital_pct": 14.38,
+   "voting_pct": 14.38,
+   "market_cap_m": 110.5,
+   "as_of": "2023-04-16"
+  },
+  {
+   "name": "ש.ל.אחזקות",
+   "security": "זנלכל",
+   "capital_pct": 10.05,
+   "voting_pct": 10.05,
+   "market_cap_m": 77.2,
+   "as_of": "2020-02-13"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "זנלכל",
+   "capital_pct": 8.17,
+   "voting_pct": 8.17,
+   "market_cap_m": 62.7,
+   "as_of": "2018-12-31"
+  },
+  {
+   "name": "דנסקי ניצה",
+   "security": "זנלכל",
+   "capital_pct": 6.98,
+   "voting_pct": 6.98,
+   "market_cap_m": 53.6,
+   "as_of": "2020-02-13"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "זנלכל",
+   "capital_pct": 4.98,
+   "voting_pct": 4.98,
+   "market_cap_m": 38.3,
+   "as_of": "2025-12-31"
+  },
+  {
+   "name": "גורביץ פנחס",
+   "security": "זנלכל",
+   "capital_pct": 1.86,
+   "voting_pct": 1.86,
+   "market_cap_m": 14.3,
+   "as_of": "2026-01-08"
+  },
+  {
+   "name": "כץ שינפלד אמיתי",
+   "security": "זנלכל",
+   "capital_pct": 0.72,
+   "voting_pct": 0.72,
+   "market_cap_m": 5.5,
+   "as_of": "2020-02-13"
+  },
+  {
+   "name": "שינפלד ישי כץ",
+   "security": "זנלכל",
+   "capital_pct": 0.71,
+   "voting_pct": 0.71,
+   "market_cap_m": 5.4,
+   "as_of": "2020-02-13"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "זנלכל",
+   "capital_pct": 0.46,
+   "voting_pct": 0.46,
+   "market_cap_m": 3.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "זנלכל",
+   "capital_pct": 0.19,
+   "voting_pct": 0.19,
+   "market_cap_m": 1.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "אדלר ישראל",
+   "security": "זנלכל",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 0.5,
+   "as_of": "2026-10-13"
+  },
+  {
+   "name": "שינפלד איתמר",
+   "security": "זנלכל",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 0.3,
+   "as_of": "2018-06-10"
+  },
+  {
+   "name": "ססובר גיל",
+   "security": "זנלכל",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.1,
+   "as_of": "2023-06-22"
+  },
+  {
+   "name": "ססובר פישר קרן",
+   "security": "זנלכל",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.1,
+   "as_of": "2023-06-22"
+  },
+  {
+   "name": "ססובר דב",
+   "security": "זנלכל",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.1,
+   "as_of": "2023-06-22"
+  },
+  {
+   "name": "דנסקי רן",
+   "security": "זנלכל",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.1,
+   "as_of": "2026-10-15"
+  },
+  {
+   "name": "זנלכל",
+   "security": "זנלכל רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-28"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "זנלכל",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "גורביץ פנחס",
+   "security": "זנלכל אפ אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-01-08"
+  }
+ ],
+ "board": [
+  {
+   "name": "יעקב שינפלד",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 5245535.88,
+     "capital_pct": 36.55,
+     "as_of": "2020-02-13"
+    }
+   ]
+  },
+  {
+   "name": "פנחס גורביץ",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 267615.0,
+     "capital_pct": 1.86,
+     "as_of": "2026-01-08"
+    },
+    {
+     "security": "זנלכל אפ אחרים",
+     "balance": 174541.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-01-08"
+    }
+   ]
+  },
+  {
+   "name": "לימור אבידור",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ישראל אדלר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 10151.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-10-13"
+    }
+   ]
+  },
+  {
+   "name": "דב ססובר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 3333.0,
+     "capital_pct": 0.02,
+     "as_of": "2023-06-22"
+    }
+   ]
+  },
+  {
+   "name": "איתמר שינפלד",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ישי כץ שינפלד",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 102355.0,
+     "capital_pct": 0.71,
+     "as_of": "2020-02-13"
+    }
+   ]
+  },
+  {
+   "name": "אמיתי כץ שינפלד",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 102901.66,
+     "capital_pct": 0.72,
+     "as_of": "2020-02-13"
+    }
+   ]
+  },
+  {
+   "name": "יהודה לוי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ניצה דנסקי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 1002436.58,
+     "capital_pct": 6.98,
+     "as_of": "2020-02-13"
+    }
+   ]
+  },
+  {
+   "name": "יגאל שרייבר",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "עמית חיות",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 30355.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נילי צוקרמן בן יעקב",
+   "positions": [
+    "סמנכ\"לית רכש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 21249.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ניר סמי להב",
+   "positions": [
+    "סמנכ\"ל סחר"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 741.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 30355.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דפנה אסנת ליאור",
+   "positions": [
+    "סמנכ\"לית שיווק"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 21249.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מורד בן ציון",
+   "positions": [
+    "סמנכ\"ל לוגיסטיקה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל",
+     "balance": 8750.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-10-30"
+    },
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 30355.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שחר פישר",
+   "positions": [
+    "מנהל מחלבה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 21249.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אושרית שווארץ ברנדר",
+   "positions": [
+    "סמנכ\"לית משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 21249.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יוחאי ליפשיץ",
+   "positions": [
+    "סמנכ\"ל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "זנלכל אפ עובדים",
+     "balance": 30355.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוחמה סלמן",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-11-23",
+ "parties_as_of": "2026-11-29"
+}

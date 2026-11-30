@@ -1,0 +1,865 @@
+{
+ "info": {
+  "maya_id": "442",
+  "name": "סיאי",
+  "long_name": "סי אי סיסטמס (ישראל) בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520039280",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "אלקטרוניקה ואופטיקה",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.ci-systems.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 46101000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 47343000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 46101000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 46383000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 38818000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 39917000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 38818000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 36810000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 27411000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 26341000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 27411000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 24859000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 13904000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 16011000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 13904000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 15493000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4786000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4991000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4786000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 6031000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 48498000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 15408000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 33090000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 36448000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 17259000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 6102000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 11157000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 11083000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2647000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1455000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1192000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -2226000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2023000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1123000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 900000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -2882000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2046000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 977000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1069000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -2564000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2046000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 977000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1069000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -2564000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.19,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.1,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -0.23,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1661000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1883000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -222000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -638000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "סיאי טכנ'(ז)",
+   "security": "סיאי",
+   "capital_pct": 76.87,
+   "voting_pct": 76.87,
+   "market_cap_m": 89.3,
+   "as_of": "2004-12-01"
+  },
+  {
+   "name": "בוקוולד רוברט",
+   "security": "סיאי",
+   "capital_pct": 1.51,
+   "voting_pct": 1.51,
+   "market_cap_m": 1.7,
+   "as_of": "2012-09-24"
+  },
+  {
+   "name": "ג'קסון גרהם ארווין",
+   "security": "סיאי",
+   "capital_pct": 0.13,
+   "voting_pct": 0.13,
+   "market_cap_m": 0.1,
+   "as_of": "2022-12-13"
+  },
+  {
+   "name": "אילן יעל",
+   "security": "סיאי",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 0.0,
+   "as_of": "2018-01-17"
+  },
+  {
+   "name": "רצקובסקי ארנון",
+   "security": "סיאי",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 0.0,
+   "as_of": "2025-01-06"
+  },
+  {
+   "name": "שמר יוסף",
+   "security": "סיאי",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.0,
+   "as_of": "2025-07-03"
+  },
+  {
+   "name": "סיאי",
+   "security": "סיאי רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-06-08"
+  },
+  {
+   "name": "חביב דריו",
+   "security": "סיאי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-04-03"
+  }
+ ],
+ "board": [
+  {
+   "name": "ד\"ר גרהם ארווין ג'קסון",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 14156.0,
+     "capital_pct": 0.13,
+     "as_of": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "name": "ד\"ר רוברט א. בוקוולד",
+   "positions": [
+    "מנכ\"ל ודירקטור"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 163260.0,
+     "capital_pct": 1.51,
+     "as_of": "2012-09-24"
+    }
+   ]
+  },
+  {
+   "name": "ארנון רצקובסקי",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 4122.0,
+     "capital_pct": 0.04,
+     "as_of": "2025-01-06"
+    }
+   ]
+  },
+  {
+   "name": "יוסי שמר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 834.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-07-03"
+    }
+   ]
+  },
+  {
+   "name": "יהודה בוקוולד",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ד\"ר יעל אילן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 5981.0,
+     "capital_pct": 0.06,
+     "as_of": "2018-01-17"
+    }
+   ]
+  },
+  {
+   "name": "משה לביא",
+   "positions": [
+    "סגן מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי   אפ 06/17",
+     "balance": 37767.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "אפרים צפריר",
+   "positions": [
+    "סגן מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 2500.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "יורם נאור",
+   "positions": [
+    "סגן מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 2000.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי   אפ 06/17",
+     "balance": 43000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "צבי חרדון",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 6305.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי   אפ 06/17",
+     "balance": 54000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    },
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "קוגן ליאור",
+   "positions": [
+    "מנהל אחר הכפוף במישרין למנכ\"ל:"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "דוידזון לארי",
+   "positions": [
+    "מנהל אחר הכפוף במישרין למנכ\"ל:"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי  אפ 01/22",
+     "balance": 30000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "name": "יחזקאלי חיים",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ד\"ר דריו חביב",
+   "positions": [
+    "מנהל הטכנולוגיה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סיאי",
+     "balance": 371.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-03"
+    }
+   ]
+  },
+  {
+   "name": "עמיהוד רבינוביץ",
+   "positions": [
+    "מנהל אבטחת איכות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "יריב סידר",
+   "positions": [
+    "מנהל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "משה בלאו",
+   "positions": [
+    "מנהל מוצרים חדשים - תחום צבאי מדעי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-10-05",
+ "parties_as_of": "2026-11-29"
+}

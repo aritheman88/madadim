@@ -114,7 +114,8 @@ async function init() {
   q.addEventListener("input", () => {
     const t = q.value.trim().toLowerCase();
     if (!t) { res.hidden = true; return; }
-    const hits = index.filter(c => [c.name, c.long_name, c.corporate_no].some(x => (x || "").toLowerCase().includes(t))).slice(0, 12);
+    const hits = index.filter(c => [c.name, c.long_name, c.long_name_en, c.corporate_no].some(x => (x || "").toLowerCase().includes(t)))
+      .sort((a, b) => (b.years || 0) - (a.years || 0)).slice(0, 12);
     res.innerHTML = hits.length ? hits.map(c =>
       `<button data-id="${c.maya_id}">${esc(c.long_name || c.name)} <small>· ${esc(c.sub_branch || "")}</small></button>`).join("")
       : `<div class="empty">לא נמצאו חברות</div>`;

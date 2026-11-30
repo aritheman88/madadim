@@ -1,0 +1,765 @@
+{
+ "info": {
+  "maya_id": "2550",
+  "name": "סולה",
+  "long_name": "סולה אנרגיות מתחדשות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "515961977",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "אנרגיה מתחדשת",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": null,
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 80914000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 68992000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 80914000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 82703000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 8608000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 3870000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8608000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 8817000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 10316000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 9847000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 10316000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 6661000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 7369000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 4946000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 7369000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 9959000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 63229000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 54199000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 63229000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 66083000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 7543000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 3705000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 4464000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2063000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 1420000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1499000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1008000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -135000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -986000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -4657000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -1777000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -3284000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -3713000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -1777000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -3163000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -2583000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -1341000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -3231000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -57.99,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": -31.02,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -68.24,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1305000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 111000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 460000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "חן אמיר",
+   "security": "סולה אנרגיות",
+   "capital_pct": 10.56,
+   "voting_pct": 10.56,
+   "market_cap_m": 20.2,
+   "as_of": "2026-07-14"
+  },
+  {
+   "name": "גולדמן בועז",
+   "security": "סולה אנרגיות",
+   "capital_pct": 9.77,
+   "voting_pct": 9.77,
+   "market_cap_m": 18.7,
+   "as_of": "2026-07-13"
+  },
+  {
+   "name": "אברג'ל אריה",
+   "security": "סולה אנרגיות",
+   "capital_pct": 9.75,
+   "voting_pct": 9.75,
+   "market_cap_m": 18.7,
+   "as_of": "2026-07-13"
+  },
+  {
+   "name": "אב-חן אור ייעוץ",
+   "security": "סולה אנרגיות",
+   "capital_pct": 9.7,
+   "voting_pct": 9.7,
+   "market_cap_m": 18.6,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "פייט יוסף",
+   "security": "סולה אנרגיות",
+   "capital_pct": 8.37,
+   "voting_pct": 8.37,
+   "market_cap_m": 16.0,
+   "as_of": "2026-07-13"
+  },
+  {
+   "name": "ברזני מרדכי",
+   "security": "סולה אנרגיות",
+   "capital_pct": 7.82,
+   "voting_pct": 7.82,
+   "market_cap_m": 15.0,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "פייט גל",
+   "security": "סולה אנרגיות",
+   "capital_pct": 7.0,
+   "voting_pct": 7.0,
+   "market_cap_m": 13.4,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "נאור אלון",
+   "security": "סולה אנרגיות",
+   "capital_pct": 6.77,
+   "voting_pct": 6.77,
+   "market_cap_m": 13.0,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "ברק צבי",
+   "security": "סולה אנרגיות",
+   "capital_pct": 6.57,
+   "voting_pct": 6.57,
+   "market_cap_m": 12.6,
+   "as_of": "2026-07-07"
+  },
+  {
+   "name": "פייט גילת",
+   "security": "סולה אנרגיות",
+   "capital_pct": 3.01,
+   "voting_pct": 3.01,
+   "market_cap_m": 5.7,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "ברק צבי",
+   "security": "סולה אנרג  אפ 1",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 4.8,
+   "as_of": "2026-07-07"
+  },
+  {
+   "name": "פייט יוסף",
+   "security": "סולה  אפ  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "נאור אלון",
+   "security": "סולה  אפ  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "פייט גל",
+   "security": "סולה  אפ  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "ברזני מרדכי",
+   "security": "סולה  אפ  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-09"
+  }
+ ],
+ "board": [
+  {
+   "name": "יוסף פייט",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 3105500.0,
+     "capital_pct": 8.37,
+     "as_of": "2026-07-13"
+    },
+    {
+     "security": "סולה  אפ  אחרים",
+     "balance": 371035.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "name": "אלון נאור",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 2510795.0,
+     "capital_pct": 6.77,
+     "as_of": "2026-07-09"
+    },
+    {
+     "security": "סולה  אפ  אחרים",
+     "balance": 371036.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "name": "אורנית רז",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אסתר וסטרייך",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "בועז גולדמן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 3623954.0,
+     "capital_pct": 9.77,
+     "as_of": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "name": "אריה אברג'ל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 3618587.0,
+     "capital_pct": 9.75,
+     "as_of": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "name": "אמיר חן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 3919538.0,
+     "capital_pct": 10.56,
+     "as_of": "2026-07-14"
+    }
+   ]
+  },
+  {
+   "name": "אורלי נאבל",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "גל פייט",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 2596500.0,
+     "capital_pct": 7.0,
+     "as_of": "2026-07-09"
+    },
+    {
+     "security": "סולה  אפ  אחרים",
+     "balance": 371036.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "name": "רוזנבלום לב דורון",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "מרדכי זוהר ברזני",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "סולה אנרגיות",
+     "balance": 2900500.0,
+     "capital_pct": 7.82,
+     "as_of": "2026-07-09"
+    },
+    {
+     "security": "סולה  אפ  אחרים",
+     "balance": 371036.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "name": "ג'יאקומו ד'אנג'לו",
+   "positions": [
+    "מורשה חתימה עצמאי בחברה הבת באיטליה, ELIA S.R.L, וכן משמש כיועץ בחברה בת זו."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-10-04",
+ "parties_as_of": "2026-11-29"
+}

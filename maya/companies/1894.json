@@ -1,0 +1,1371 @@
+{
+ "info": {
+  "maya_id": "1894",
+  "name": "נאייקס",
+  "long_name": "נאייקס בע\"מ",
+  "long_name_en": "NAYAX LTD.",
+  "corporate_no": "513639013",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "תוכנה ואינטרנט",
+  "is_dual": true,
+  "us_ticker": "NYAX",
+  "site": "www.nayax.com",
+  "sources": [
+   "sec",
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 216006000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 230488000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 323859000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 432893000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 852638000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 216006000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 230488000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 261826000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 323859000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 434688000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 432893000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 637705000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 852638000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1058476000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 156048000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 150460000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 203409000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 287657000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 620164000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 156048000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 150460000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 177864000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 203409000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 290846000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 287657000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 439026000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 620164000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 803931000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 15669000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 12501000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 131676000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 104635000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 97590000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 165245000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 231015000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 15669000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 12501000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 131676000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 125100000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 117090000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 104635000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q1",
+     "end": "2023-03-31",
+     "value": 101242000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 99956000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 97590000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q1",
+     "end": "2024-03-31",
+     "value": 158187000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 158687000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 165245000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 208114000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 231015000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 256638000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 70188000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 110207000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 203782000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 219478000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 274418000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 70188000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 110207000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 151225000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 203782000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 232171000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 219478000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 256742000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 274418000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 483261000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 14142000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 15646000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 22487000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 48170000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 347205000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 14142000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 15646000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 10645000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 22487000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 43830000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 48170000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 172849000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 347205000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 801838000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 78783000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 119134000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 173514000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 235491000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 314013000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 400433000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 41211000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 56159000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 78087000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 119454000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": 75343000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": 108569000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": 142049000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 280979000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 357483000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 37180000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 48164000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 60038000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 88293000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 141534000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 192962000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 14106000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 20856000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 34588000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 55525000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": 27199000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": 38731000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": 62575000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 137437000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 173177000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": -2224000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -22482000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": -34038000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": -12384000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 3105000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 37560000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -8615000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": -3707000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 909000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 12304000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": -17487000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": -8897000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": -1898000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 25256000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1181000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": -6098000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -24137000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": -37058000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": -14672000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": -4384000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 34566000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -10114000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": -3747000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": -2692000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 10610000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": -19844000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": -9015000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": -7887000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 23956000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 8214000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": -6083000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -24769000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": -37509000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": -15887000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": -5631000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 35516000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -10349000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": -3973000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": -3013000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 13171000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": -20129000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": -9500000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": -7969000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 22345000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 9913000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 35516000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 13171000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 22345000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 9913000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": -0.252,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -0.82,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": -1.143,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": -0.479,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": -0.157,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.96,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -0.316,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": -0.12,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": -0.083,
+     "source": "sec"
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": -0.614,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": -0.288,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": -0.227,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.6,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -0.26,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 6488000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -12806000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": -27547000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 8798000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 42902000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 40288000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -15241000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": -1663000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 9190000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 15591000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2022 6M",
+     "end": "2022-06-30",
+     "value": -18187000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023 6M",
+     "end": "2023-06-30",
+     "value": -778000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024 6M",
+     "end": "2024-06-30",
+     "value": 9330000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 24697000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 20399000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "נחמד יאיר",
+   "security": "נאייקס",
+   "capital_pct": 22.3,
+   "voting_pct": 22.3,
+   "market_cap_m": 1419.4,
+   "as_of": "2026-02-26"
+  },
+  {
+   "name": "בן אבי דוד",
+   "security": "נאייקס",
+   "capital_pct": 17.39,
+   "voting_pct": 17.39,
+   "market_cap_m": 1107.0,
+   "as_of": "2026-02-26"
+  },
+  {
+   "name": "נחמד אמיר",
+   "security": "נאייקס",
+   "capital_pct": 16.35,
+   "voting_pct": 16.35,
+   "market_cap_m": 1040.6,
+   "as_of": "2026-02-26"
+  },
+  {
+   "name": "מגדל-מוסדיים",
+   "security": "נאייקס",
+   "capital_pct": 5.03,
+   "voting_pct": 5.03,
+   "market_cap_m": 320.2,
+   "as_of": "2026-11-05"
+  }
+ ],
+ "board": [],
+ "board_as_of": null,
+ "parties_as_of": "2026-11-29"
+}

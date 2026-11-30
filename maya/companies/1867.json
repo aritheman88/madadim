@@ -1,0 +1,959 @@
+{
+ "info": {
+  "maya_id": "1867",
+  "name": "דיפלומט",
+  "long_name": "דיפלומט אחזקות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "510400740",
+  "sector": "ריאלי",
+  "branch": "מסחר ושרותים",
+  "sub_branch": "מסחר",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.diplomat.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2023495000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2143316000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2023495000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2268626000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1271398000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1419454000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1271398000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1386130000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1019469000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1026766000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1019469000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1063067000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 742724000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 853751000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 742724000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 986104000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 261302000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 262799000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 261302000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 219455000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3753771000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 944428000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2809343000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2772138000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 809576000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 200176000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 609400000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 630433000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 137604000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 22935000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 114669000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 126666000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 137133000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 17324000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 119809000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 106733000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 114911000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 14169000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 100742000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 83912000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 109512000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 13756000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 95756000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 78192000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3.84,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3.41,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2.63,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -56500000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -14000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -42500000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -30000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 74035000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2965000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 71070000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 131927000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "וימן נעם",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 13.06,
+   "voting_pct": 13.06,
+   "market_cap_m": 182.0,
+   "as_of": "2025-07-08"
+  },
+  {
+   "name": "מור ק.גמל",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 12.08,
+   "voting_pct": 12.08,
+   "market_cap_m": 168.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 9.46,
+   "voting_pct": 9.46,
+   "market_cap_m": 131.8,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 9.25,
+   "voting_pct": 9.25,
+   "market_cap_m": 128.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנדל ג'פרי(ז)",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 8.45,
+   "voting_pct": 8.45,
+   "market_cap_m": 117.8,
+   "as_of": "2025-05-05"
+  },
+  {
+   "name": "עין מור",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 7.36,
+   "voting_pct": 7.36,
+   "market_cap_m": 102.6,
+   "as_of": "2026-01-27"
+  },
+  {
+   "name": "ילין ק.גמל",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 5.12,
+   "voting_pct": 5.12,
+   "market_cap_m": 71.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנדל קלודין סטפני(ז)",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 4.88,
+   "voting_pct": 4.88,
+   "market_cap_m": 68.0,
+   "as_of": "2021-03-07"
+  },
+  {
+   "name": "מנדל אנדרו ריצ'רד(ז)",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 4.88,
+   "voting_pct": 4.88,
+   "market_cap_m": 68.0,
+   "as_of": "2021-03-07"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.81,
+   "voting_pct": 0.81,
+   "market_cap_m": 11.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "בלום ירון",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 0.9,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "ילין ק.נאמ",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 0.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "וימן אורן",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 0.4,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "איסרוביץ רביב",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.2,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "מור ק.נאמנות",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "דיפלומט אחזקות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "איסרוביץ רביב",
+   "security": "דיפלומט RSU עבד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "בלום ירון",
+   "security": "דיפלומט RSU עבד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "וימן אורן",
+   "security": "דיפלומט RSU עבד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-24"
+  }
+ ],
+ "board": [
+  {
+   "name": "נעם וימן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 3901877.0,
+     "capital_pct": 13.06,
+     "as_of": "2025-07-08"
+    }
+   ]
+  },
+  {
+   "name": "ירון בלום",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 19726.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-11-24"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 29589.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "name": "דליה רבין",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יונתן עירוני",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אורן וימן",
+   "positions": [
+    "דירקטור רגיל",
+    "מנכ\"ל חטיבת הצמיחה"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 9863.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-11-24"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 14795.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "name": "קלודין סטפני מנדל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 1457820.0,
+     "capital_pct": 4.88,
+     "as_of": "2021-03-07"
+    }
+   ]
+  },
+  {
+   "name": "אנדרו ריצ'ארד מנדל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 1457820.0,
+     "capital_pct": 4.88,
+     "as_of": "2021-03-07"
+    }
+   ]
+  },
+  {
+   "name": "גיא מורג",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יוסי קוצ'יק",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "צבי ריצ'ולסקי",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 14090.0,
+     "capital_pct": 0.05,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 21135.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "אנה בטיס",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עמרי עטר",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "צביקה ברוטמן",
+   "positions": [
+    "סמנכ\"ל מערכות מידע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 8828.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 13243.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "שרון ווינבאום גילה",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 8828.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 13243.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "יוסי חורב",
+   "positions": [
+    "מנכ\"ל הפעילות בישראל"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 14090.0,
+     "capital_pct": 0.05,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 21135.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "עומר דננברג",
+   "positions": [
+    "סמנכ\"ל מכירות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 5297.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 16774.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "נאור גוטמן",
+   "positions": [
+    "סמנכ\"ל AI"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "דיפלומט אחזקות",
+     "balance": 5297.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-11-13"
+    },
+    {
+     "security": "דיפלומט RSU עבד",
+     "balance": 16774.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-13"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-08-20",
+ "parties_as_of": "2026-11-29"
+}

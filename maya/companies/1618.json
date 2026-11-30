@@ -1,0 +1,904 @@
+{
+ "info": {
+  "maya_id": "1618",
+  "name": "אשטרום קבוצה",
+  "long_name": "קבוצת אשטרום בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "510381601",
+  "sector": "ריאלי",
+  "branch": "נדל\"ן ובנייה",
+  "sub_branch": "בנייה",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.ashtrom.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 23138918000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 22961421000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 23138918000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 25391040000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5283691000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 5050058000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 5283691000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 5885267000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5972029000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 5921884000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 5972029000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 5588639000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5441949000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4972824000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 5441949000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 6022095000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 11724940000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 12066713000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 11724940000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 13780306000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4652436000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1211588000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3440848000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3646045000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1021038000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 263059000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 757979000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 747888000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 904133000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 274065000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 630068000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 356956000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 283902000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 184485000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 99417000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -129205000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 287014000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 152098000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 134916000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -131783000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 270655000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 141132000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 129523000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -133954000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2.43,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1.16,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -1.2,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -80000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -80000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -100000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 285130000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 311724000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -26594000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -376113000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "יונדקו",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 53.95,
+   "voting_pct": 53.95,
+   "market_cap_m": 3106.5,
+   "as_of": "2026-09-24"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 8.27,
+   "voting_pct": 8.27,
+   "market_cap_m": 476.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 7.54,
+   "voting_pct": 7.54,
+   "market_cap_m": 434.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 5.54,
+   "voting_pct": 5.54,
+   "market_cap_m": 318.7,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 2.05,
+   "voting_pct": 2.05,
+   "market_cap_m": 117.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.81,
+   "voting_pct": 0.81,
+   "market_cap_m": 46.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "זהבי מיכל",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.52,
+   "voting_pct": 0.52,
+   "market_cap_m": 30.0,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "נוסבאום אברהם",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.52,
+   "voting_pct": 0.52,
+   "market_cap_m": 30.0,
+   "as_of": "2025-10-20"
+  },
+  {
+   "name": "גירון גיל",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.49,
+   "voting_pct": 0.49,
+   "market_cap_m": 27.9,
+   "as_of": "2026-01-06"
+  },
+  {
+   "name": "משורר יהודית",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.43,
+   "voting_pct": 0.43,
+   "market_cap_m": 24.8,
+   "as_of": "2024-09-25"
+  },
+  {
+   "name": "לוי דפנה",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.25,
+   "voting_pct": 0.25,
+   "market_cap_m": 14.3,
+   "as_of": "2025-10-20"
+  },
+  {
+   "name": "רובין יונתן",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.13,
+   "voting_pct": 0.13,
+   "market_cap_m": 7.4,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.12,
+   "voting_pct": 0.12,
+   "market_cap_m": 6.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "נכסי משורר",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.1,
+   "voting_pct": 0.1,
+   "market_cap_m": 5.6,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "מור נורית",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.1,
+   "voting_pct": 0.1,
+   "market_cap_m": 5.7,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "ליפשיץ ורדה",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.1,
+   "voting_pct": 0.1,
+   "market_cap_m": 5.7,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 4.9,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "רובין לימון נעמה",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 5.2,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "נכסי גירון",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.08,
+   "voting_pct": 0.08,
+   "market_cap_m": 4.6,
+   "as_of": "2020-11-02"
+  },
+  {
+   "name": "מנורה-נוסטרו",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.05,
+   "voting_pct": 0.05,
+   "market_cap_m": 2.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "רובין יורם",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 1.8,
+   "as_of": "2025-09-09"
+  },
+  {
+   "name": "ליפשיץ אלכסנדר",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.6,
+   "as_of": "2026-10-26"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "אשטרום קבוצה",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "גירון גיל",
+   "security": "אשטרום קב 05/22",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-24"
+  },
+  {
+   "name": "נוסבאום אורן",
+   "security": "אשטרום קב 05/22",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-24"
+  },
+  {
+   "name": "נוסבאום אורן",
+   "security": "אשטרום קב אחר",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-07-28"
+  }
+ ],
+ "board": [
+  {
+   "name": "אברהם נוסבאום",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אשטרום קבוצה",
+     "balance": 582417.0,
+     "capital_pct": 0.52,
+     "as_of": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "name": "גיל גירון",
+   "positions": [
+    "מנכ\"ל ודירקטור"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אשטרום קבוצה",
+     "balance": 542249.0,
+     "capital_pct": 0.49,
+     "as_of": "2026-01-06"
+    },
+    {
+     "security": "אשטרום קב 05/22",
+     "balance": 125340.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-05-24"
+    }
+   ]
+  },
+  {
+   "name": "עמליה פז",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "לימור דנש",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אליעזר שקדי",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "עפר זהבי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יונתן לוי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אורן נוסבאום",
+   "positions": [
+    "משנה למנהל כללי",
+    "משנה למנכ\"ל לכספים,\nלפיתוח עסקי ואנרגיה\nמתחדשת"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אשטרום קב 05/22",
+     "balance": 105066.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-05-24"
+    },
+    {
+     "security": "אשטרום קב אחר",
+     "balance": 73446.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-07-28"
+    }
+   ]
+  },
+  {
+   "name": "ירון משורר",
+   "positions": [
+    "משנה למנהל כללי",
+    "משנה למנכ\"ל החברה לזכיינות ואחראי על תחום השיווק, הפרסום\nויחסי הציבור בחברה."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "גל עומר",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אשטרום קב עובד",
+     "balance": 167564.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אייל בן אבי",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "יעקב אלון דמב",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "זהר ברק חדד",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ישעיהו אברמוביץ",
+   "positions": [
+    "חשבונאי ראשי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2025-07-24",
+ "parties_as_of": "2026-11-29"
+}

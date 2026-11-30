@@ -1,0 +1,1172 @@
+{
+ "info": {
+  "maya_id": "1074",
+  "name": "אפולו פאוור",
+  "long_name": "אפולו פאוור בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520043928",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "קלינטק",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.apollo-power.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 252559000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 234800000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 252559000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 243003000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 55665000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 33666000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 55665000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 56686000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 164248000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 143781000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 164248000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 150028000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 21333000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 22491000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 21333000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 28874000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 66978000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 68528000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 66978000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 64101000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 19673000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8506000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 11167000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 24258000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6124000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3665000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2459000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4036000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -75712000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -16727000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -58985000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -64091000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -80154000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -17672000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -62482000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -64206000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -80154000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -17672000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -62482000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -64206000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -80154000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -17672000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -62482000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -64206000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1.2,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -0.96,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -0.77,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -55264000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -16186000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -39078000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -47398000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "וסטאר אחזקות",
+   "security": "אפולו פאוור",
+   "capital_pct": 52.02,
+   "voting_pct": 52.02,
+   "market_cap_m": 62.1,
+   "as_of": "2026-07-13"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אפולו פאוור",
+   "capital_pct": 9.39,
+   "voting_pct": 9.39,
+   "market_cap_m": 11.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ישי",
+   "security": "אפולו פאוור",
+   "capital_pct": 5.07,
+   "voting_pct": 5.07,
+   "market_cap_m": 6.0,
+   "as_of": "2026-11-24"
+  },
+  {
+   "name": "מור יוסף",
+   "security": "אפולו פאוור",
+   "capital_pct": 1.01,
+   "voting_pct": 1.01,
+   "market_cap_m": 1.2,
+   "as_of": "2025-12-07"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.92,
+   "voting_pct": 0.92,
+   "market_cap_m": 1.0,
+   "as_of": "2026-06-11"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.9,
+   "voting_pct": 0.9,
+   "market_cap_m": 1.0,
+   "as_of": "2026-06-11"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.08,
+   "voting_pct": 0.08,
+   "market_cap_m": 0.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "זיו ארז",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-18"
+  },
+  {
+   "name": "קסטן רפאל",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.0,
+   "as_of": "2024-02-13"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הילל מור",
+   "security": "אפולו פאוור",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2024-02-13"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו אפ  11/19",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-12"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו אפ  11/19",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-12"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו אפ  09/20",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-10"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו אפ  09/20",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-10"
+  },
+  {
+   "name": "זיו ארז",
+   "security": "אפולו אפ  12/20",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-07"
+  },
+  {
+   "name": "אביו ורד רז",
+   "security": "אפולו אפ  12/20",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-07"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו אפ 12/21",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-12-27"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו אפ 12/21",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2021-12-27"
+  },
+  {
+   "name": "קסטן רפאל",
+   "security": "אפולו אפ יועץ",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2022-08-03"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו אפ עובדים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-11-20"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו אפ עובדים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-11-20"
+  },
+  {
+   "name": "קסטן רפאל",
+   "security": "אפולו אפ  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-11-20"
+  },
+  {
+   "name": "רוזנברג עודד",
+   "security": "אפולו אפ עובד 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-15"
+  },
+  {
+   "name": "מימון ערן",
+   "security": "אפולו אפ עובד 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-15"
+  },
+  {
+   "name": "קסטן רפאל",
+   "security": "אפולו אפ אחר 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-15"
+  },
+  {
+   "name": "לנדו צבי",
+   "security": "אפולו אפ אחר 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-07-27"
+  },
+  {
+   "name": "וסטאר אחזקות",
+   "security": "אפולו פאוור אפ9",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.1,
+   "as_of": "2026-05-18"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אפולו פאוור אפ9",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-07"
+  },
+  {
+   "name": "מור ישי",
+   "security": "אפולו פאוור אפ9",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-07"
+  },
+  {
+   "name": "מור יוסף",
+   "security": "אפולו פאוור אפ9",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-07"
+  },
+  {
+   "name": "וסטאר אחזקות",
+   "security": "אפולו פאור אפ10",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-13"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אפולו פאור אפ10",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ישי",
+   "security": "אפולו פאור אפ10",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-13"
+  }
+ ],
+ "board": [
+  {
+   "name": "צבי לנדו",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אפולו אפ אחר 2",
+     "balance": 200000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-07-27"
+    }
+   ]
+  },
+  {
+   "name": "עודד רוזנברג",
+   "positions": [
+    "מנכ\"ל ודירקטור"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובדים2",
+     "balance": 225000.0,
+     "capital_pct": 1.33,
+     "as_of": "2025-05-15"
+    },
+    {
+     "security": "אפולו פאוור",
+     "balance": 858076.0,
+     "capital_pct": 0.92,
+     "as_of": "2026-06-11"
+    },
+    {
+     "security": "אפולו אפ  11/19",
+     "balance": 21635.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-12"
+    },
+    {
+     "security": "אפולו אפ  09/20",
+     "balance": 150468.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-10"
+    },
+    {
+     "security": "אפולו אפ 12/21",
+     "balance": 100000.0,
+     "capital_pct": 0.0,
+     "as_of": "2021-12-27"
+    },
+    {
+     "security": "אפולו אפ עובדים",
+     "balance": 140000.0,
+     "capital_pct": 0.0,
+     "as_of": "2023-11-20"
+    },
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 1725000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-15"
+    }
+   ]
+  },
+  {
+   "name": "ורד רז-אביו",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אפולו אפ  12/20",
+     "balance": 49787.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-07"
+    }
+   ]
+  },
+  {
+   "name": "זיו ארז",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אפולו פאוור",
+     "balance": 22495.3,
+     "capital_pct": 0.02,
+     "as_of": "2026-05-18"
+    },
+    {
+     "security": "אפולו אפ  12/20",
+     "balance": 49787.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-07"
+    }
+   ]
+  },
+  {
+   "name": "ערן מימון",
+   "positions": [
+    "דירקטור רגיל",
+    "סמנכ\"ל טכנולוגיות"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובדים2",
+     "balance": 225000.0,
+     "capital_pct": 1.28,
+     "as_of": "2025-05-15"
+    },
+    {
+     "security": "אפולו פאוור",
+     "balance": 842129.0,
+     "capital_pct": 0.9,
+     "as_of": "2026-06-11"
+    },
+    {
+     "security": "אפולו אפ  11/19",
+     "balance": 21635.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-12"
+    },
+    {
+     "security": "אפולו אפ  09/20",
+     "balance": 150468.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-10"
+    },
+    {
+     "security": "אפולו אפ 12/21",
+     "balance": 100000.0,
+     "capital_pct": 0.0,
+     "as_of": "2021-12-27"
+    },
+    {
+     "security": "אפולו אפ עובדים",
+     "balance": 140000.0,
+     "capital_pct": 0.0,
+     "as_of": "2023-11-20"
+    },
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 1725000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-15"
+    }
+   ]
+  },
+  {
+   "name": "רפאל קסטן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אפולו אפ אחרים2",
+     "balance": 75000.0,
+     "capital_pct": 0.03,
+     "as_of": "2025-05-15"
+    },
+    {
+     "security": "אפולו פאוור",
+     "balance": 19471.3,
+     "capital_pct": 0.02,
+     "as_of": "2024-02-13"
+    },
+    {
+     "security": "אפולו אפ יועץ",
+     "balance": 40000.0,
+     "capital_pct": 0.0,
+     "as_of": "2022-08-03"
+    },
+    {
+     "security": "אפולו אפ  אחרים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2023-11-20"
+    },
+    {
+     "security": "אפולו אפ אחר 2",
+     "balance": 93315.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-15"
+    }
+   ]
+  },
+  {
+   "name": "ברכה חלף",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מיכל דגן",
+   "positions": [
+    "יועץ משפטי",
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובדים2",
+     "balance": 175000.0,
+     "capital_pct": 0.11,
+     "as_of": "2025-05-15"
+    },
+    {
+     "security": "אפולו פאוור",
+     "balance": 72554.0,
+     "capital_pct": 0.08,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ  09/20",
+     "balance": 35405.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ 12/21",
+     "balance": 40000.0,
+     "capital_pct": 0.08,
+     "as_of": "2026-11-01"
+    },
+    {
+     "security": "אפולו אפ עובדים",
+     "balance": 90000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 195389.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דורון ארניה",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 200000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "גיא מונרוב",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אלון שפירא",
+   "positions": [
+    "סמנכ\"ל מחקר ופיתוח",
+    "סמנכ\"ל פיתוח איכות ואמינות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 200000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוני צוקרמן",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי",
+    "סמנכ\"ל שיווק ומכירות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אפולו אפ עובדים2",
+     "balance": 175000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-15"
+    },
+    {
+     "security": "אפולו אפ 07/22",
+     "balance": 210000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ עובדים",
+     "balance": 90000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 198977.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אלעד שרעבי",
+   "positions": [
+    "סמנכ\"ל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אפולו פאוור",
+     "balance": 78854.0,
+     "capital_pct": 0.08,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ  09/20",
+     "balance": 61958.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ 12/21",
+     "balance": 40000.0,
+     "capital_pct": 0.08,
+     "as_of": "2026-11-01"
+    },
+    {
+     "security": "אפולו אפ עובדים",
+     "balance": 90000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אפולו אפ עובד 2",
+     "balance": 197020.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-10-30",
+ "parties_as_of": "2026-11-29"
+}

@@ -1,0 +1,957 @@
+{
+ "info": {
+  "maya_id": "1916",
+  "name": "נקסט ויז'ן",
+  "long_name": "נקסט ויז'ן מערכות מיוצבות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "514259019",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "ביטחוניות",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.nextvision-sys.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 646565000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 610000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 646565000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 806914000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 637993000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 601515000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 637993000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 792219000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 615690000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 581999000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 615690000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 737326000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 26746000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 23968000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 26746000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 63541000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4129000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4033000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4129000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 6047000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 168354000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 47821000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 120533000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 261927000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 117556000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 31994000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 85562000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 173724000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 101524000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 28026000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 73498000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 155925000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 114664000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 34232000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 80432000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 173624000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 103664000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 31700000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 71964000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 151968000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 103664000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 31700000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 71964000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 151968000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1.23,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.88,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1.65,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -33198000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -33198000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -51832000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 63640000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 28488000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 35152000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 128428000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "סנדלר יוסף",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 5.93,
+   "voting_pct": 5.93,
+   "market_cap_m": 1013.1,
+   "as_of": "2026-01-09"
+  },
+  {
+   "name": "קיפניס בוריס",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 5.7,
+   "voting_pct": 5.7,
+   "market_cap_m": 973.3,
+   "as_of": "2026-07-09"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 5.7,
+   "voting_pct": 5.7,
+   "market_cap_m": 973.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 5.62,
+   "voting_pct": 5.62,
+   "market_cap_m": 958.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "חן מרדכי גולן",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 3.69,
+   "voting_pct": 3.69,
+   "market_cap_m": 629.6,
+   "as_of": "2026-06-18"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 3.68,
+   "voting_pct": 3.68,
+   "market_cap_m": 628.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 2.29,
+   "voting_pct": 2.29,
+   "market_cap_m": 391.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "בנשעיה נחמן",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 1.48,
+   "voting_pct": 1.48,
+   "market_cap_m": 252.8,
+   "as_of": "2026-06-18"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 1.21,
+   "voting_pct": 1.21,
+   "market_cap_m": 206.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "גרוסמן מיכאל",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.7,
+   "voting_pct": 0.7,
+   "market_cap_m": 118.6,
+   "as_of": "2026-06-19"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.6,
+   "voting_pct": 0.6,
+   "market_cap_m": 102.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.44,
+   "voting_pct": 0.44,
+   "market_cap_m": 74.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-נוסטרו",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 11.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 9.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-נוסטרו",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 6.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כהן שרית",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-09"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "נקסט ויז'ן",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "גרוסמן מיכאל",
+   "security": "נקסט ויז'ן 4/22",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-18"
+  },
+  {
+   "name": "גרוסמן מיכאל",
+   "security": "נקסט ויז'ן 4/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-19"
+  },
+  {
+   "name": "חן מרדכי גולן",
+   "security": "נקסט ויז'ן 4/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-17"
+  },
+  {
+   "name": "קיפניס בוריס",
+   "security": "נקסט ויז'ן 4/23",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-18"
+  }
+ ],
+ "board": [
+  {
+   "name": "חן מורדכי גולן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 3418102.0,
+     "capital_pct": 3.69,
+     "as_of": "2026-06-18"
+    },
+    {
+     "security": "נקסט ויז'ן 4/23",
+     "balance": 102000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-17"
+    }
+   ]
+  },
+  {
+   "name": "מיכאל גרוסמן",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 644314.0,
+     "capital_pct": 0.7,
+     "as_of": "2026-06-19"
+    },
+    {
+     "security": "נקסט ויז'ן 4/22",
+     "balance": 500000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-18"
+    },
+    {
+     "security": "נקסט ויז'ן 4/23",
+     "balance": 280231.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-19"
+    }
+   ]
+  },
+  {
+   "name": "ריטה בעל טכסא",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "שרית כהן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 275.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "name": "בוריס קיפניס",
+   "positions": [
+    "דירקטור רגיל",
+    "סמנכ\"ל טכנולוגיות"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 5284325.0,
+     "capital_pct": 5.7,
+     "as_of": "2026-07-09"
+    },
+    {
+     "security": "נקסט ויז'ן 4/23",
+     "balance": 102000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-18"
+    }
+   ]
+  },
+  {
+   "name": "נחמן בנשעיה",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 1372557.0,
+     "capital_pct": 1.48,
+     "as_of": "2026-06-18"
+    }
+   ]
+  },
+  {
+   "name": "יוסף סנדלר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 5500000.0,
+     "capital_pct": 5.93,
+     "as_of": "2026-01-09"
+    }
+   ]
+  },
+  {
+   "name": "תמר לנדא",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "עופר סנדלר",
+   "positions": [
+    "דירקטור חליף"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אלכסנדר ליאכובצקי לביא",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן 8/21",
+     "balance": 60000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "נקסט ויז'ן 3/23",
+     "balance": 30000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "נקסט 2/24 עובד",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוזנבלום לב דורון",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אריאל לוצוב",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן 8/21",
+     "balance": 10000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "name": "עמית טרפלר",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן 8/21",
+     "balance": 16250.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דניאל אלכסנדרוב",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן 8/21",
+     "balance": 32500.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "לירן רלר",
+   "positions": [
+    "סמנכ\"ל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נקסט ויז'ן",
+     "balance": 1000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "נקסט ויז'ן 8/21",
+     "balance": 76250.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "נקסט 2/24 עובד",
+     "balance": 25000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-08-09",
+ "parties_as_of": "2026-11-29"
+}

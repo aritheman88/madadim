@@ -1,0 +1,1036 @@
+{
+ "info": {
+  "maya_id": "1140",
+  "name": "פוקס",
+  "long_name": "פוקס-ויזל בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "512157603",
+  "sector": "ריאלי",
+  "branch": "מסחר ושרותים",
+  "sub_branch": "רשתות שיווק",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.foxgroup.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 10039786000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 9835788000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 10039786000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 10887808000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3842804000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3895571000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3842804000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 4322535000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2459915000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2371977000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2459915000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2382011000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2862137000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2978531000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2862137000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2959770000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4717734000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4485280000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4717734000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 5546027000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 7079042000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2064052000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 5014990000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 5388958000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4077973000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1198146000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2879827000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3140730000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 621959000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 250923000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 371036000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 437021000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 403701000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 176264000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 227437000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 237728000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 320045000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 144824000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 175221000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 184021000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 229268000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 103768000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 125500000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 140994000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 16.54,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 9.06,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 10.14,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -183798000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -183798000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -150033000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 882499000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 586561000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 295938000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 658879000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "פוקס אברהם",
+   "security": "פוקס",
+   "capital_pct": 22.14,
+   "voting_pct": 22.14,
+   "market_cap_m": 929.1,
+   "as_of": "2026-10-20"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "פוקס",
+   "capital_pct": 7.45,
+   "voting_pct": 7.45,
+   "market_cap_m": 312.5,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "פוקס",
+   "capital_pct": 6.62,
+   "voting_pct": 6.62,
+   "market_cap_m": 277.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "ויזל אסף",
+   "security": "פוקס",
+   "capital_pct": 6.5,
+   "voting_pct": 6.5,
+   "market_cap_m": 272.7,
+   "as_of": "2026-04-15"
+  },
+  {
+   "name": "ויזל הראל אליעזר",
+   "security": "פוקס",
+   "capital_pct": 6.47,
+   "voting_pct": 6.47,
+   "market_cap_m": 271.5,
+   "as_of": "2026-09-10"
+  },
+  {
+   "name": "ויזל יפתח",
+   "security": "פוקס",
+   "capital_pct": 6.47,
+   "voting_pct": 6.47,
+   "market_cap_m": 271.5,
+   "as_of": "2026-04-15"
+  },
+  {
+   "name": "אלטשלר שחם ק.גמ",
+   "security": "פוקס",
+   "capital_pct": 5.95,
+   "voting_pct": 5.95,
+   "market_cap_m": 249.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "פוקס",
+   "capital_pct": 4.95,
+   "voting_pct": 4.95,
+   "market_cap_m": 207.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "פוקס",
+   "capital_pct": 2.83,
+   "voting_pct": 2.83,
+   "market_cap_m": 118.6,
+   "as_of": "2023-11-16"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "פוקס",
+   "capital_pct": 2.06,
+   "voting_pct": 2.06,
+   "market_cap_m": 86.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "פוקס",
+   "capital_pct": 1.55,
+   "voting_pct": 1.55,
+   "market_cap_m": 64.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "פוקס",
+   "capital_pct": 0.56,
+   "voting_pct": 0.56,
+   "market_cap_m": 23.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "אלטשלר שחם ק.נא",
+   "security": "פוקס",
+   "capital_pct": 0.35,
+   "voting_pct": 0.35,
+   "market_cap_m": 14.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "פוקס",
+   "capital_pct": 0.21,
+   "voting_pct": 0.21,
+   "market_cap_m": 8.9,
+   "as_of": "2026-08-27"
+  },
+  {
+   "name": "אלטשולר גידור",
+   "security": "פוקס",
+   "capital_pct": 0.14,
+   "voting_pct": 0.14,
+   "market_cap_m": 5.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "ריבקינד-פוקס מיכל",
+   "security": "פוקס",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 3.9,
+   "as_of": "2023-03-27"
+  },
+  {
+   "name": "פוקס עודד שאול",
+   "security": "פוקס",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 1.4,
+   "as_of": "2007-09-25"
+  },
+  {
+   "name": "פוקס ישי",
+   "security": "פוקס",
+   "capital_pct": 0.04,
+   "voting_pct": 0.04,
+   "market_cap_m": 1.4,
+   "as_of": "2007-09-25"
+  },
+  {
+   "name": "ויזל ירדן",
+   "security": "פוקס",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.4,
+   "as_of": "2026-08-02"
+  },
+  {
+   "name": "ויזל ירדן",
+   "security": "פוקס   RSU 2023",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-08-02"
+  },
+  {
+   "name": "ויזל הראל אליעזר",
+   "security": "פוקס  RSU אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-01-01"
+  },
+  {
+   "name": "ויזל אסף",
+   "security": "פוקס  RSU אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-07"
+  }
+ ],
+ "board": [
+  {
+   "name": "יודפת הראל בוכריס",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ויזל הראל אליעזר",
+   "positions": [
+    "מנכ\"ל ודירקטור"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פוקס RSU 2026",
+     "balance": 50403.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-01-01"
+    },
+    {
+     "security": "פוקס",
+     "balance": 899924.0,
+     "capital_pct": 6.47,
+     "as_of": "2026-09-10"
+    },
+    {
+     "security": "פוקס  RSU אחרים",
+     "balance": 50403.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-01-01"
+    }
+   ]
+  },
+  {
+   "name": "יובל ברונשטיין",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "חברה בת, ריטיילורס, מניה רגילה",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-12-31"
+    }
+   ]
+  },
+  {
+   "name": "תמיר דגן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ישי פוקס",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 4892.0,
+     "capital_pct": 0.04,
+     "as_of": "2007-09-25"
+    }
+   ]
+  },
+  {
+   "name": "נעמה קאופמן פס",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "איה בן דוד אשבל",
+   "positions": [
+    "יועץ משפטי",
+    "משנה למנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 3760.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 6858.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מייקי בן ארי",
+   "positions": [
+    "משנה למנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 3594.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 7315.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שחר רניה",
+   "positions": [
+    "משנה למנהל כללי",
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 3760.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 6858.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עוזיאל שמואלי",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "תומר אלפרד צ'פניק",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "חברה בת, ריטיילורס, RSU",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-12-31"
+    }
+   ]
+  },
+  {
+   "name": "עידו מנור",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 914.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רן ארנון",
+   "positions": [
+    "משנה בכיר למנכ\"ל "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 8229.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אסף ויזל",
+   "positions": [
+    "מנכ\"ל רשת פוקס "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 903692.0,
+     "capital_pct": 6.5,
+     "as_of": "2026-04-15"
+    },
+    {
+     "security": "פוקס  RSU אחרים",
+     "balance": 8358.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-07"
+    }
+   ]
+  },
+  {
+   "name": "אולגה אלכסייב",
+   "positions": [
+    "מנהלת מחלקת חשבות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 369.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אורן ברנט",
+   "positions": [
+    "סמנכ\"ל דאטה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 1333.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אלעד ורד",
+   "positions": [
+    "משנה בכיר למנכ\"ל - בתחום רכש ולוגיסטיקה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 43115.0,
+     "capital_pct": 0.31,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 8229.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "קרן קורץ זילבר",
+   "positions": [
+    "סמנכ\"ל שיווק ופרסום"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 6412.0,
+     "capital_pct": 0.05,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 2743.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נועה לנדאו",
+   "positions": [
+    "סמנכ\"ל נדל\"ן"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "פוקס",
+     "balance": 2510.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "פוקס   RSU 2023",
+     "balance": 5906.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-11-25",
+ "parties_as_of": "2026-11-29"
+}

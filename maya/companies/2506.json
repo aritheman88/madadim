@@ -1,0 +1,677 @@
+{
+ "info": {
+  "maya_id": "2506",
+  "name": "ליווינג סטון",
+  "long_name": "ליווינג סטון איממו בי.וי.",
+  "long_name_en": null,
+  "corporate_no": "863439895",
+  "sector": "ריאלי",
+  "branch": "נדל\"ן ובנייה",
+  "sub_branch": "נדל\"ן מניב בחו\"ל",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.livingstone-immo.nl",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 132394000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 111162000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 132394000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 136304000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 16721000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 2641000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 16721000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 12467000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 47175000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 36094000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 47175000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 45607000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2904000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 2935000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2904000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 2917000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 82315000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 72133000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 82315000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 87780000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 8557000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 4185000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 4677000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4912000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 2475000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 2748000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4670000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 1916000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 1288000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 952000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 63000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -2425000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1380000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 299000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -1568000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1489000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 275000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": -1577000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "  אלפי אירו",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3769000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 6M",
+     "end": "2025-06-30",
+     "value": 2072000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 6M",
+     "end": "2026-06-30",
+     "value": 117000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "בר ז'ק",
+   "security": "ליווינג סטון",
+   "capital_pct": 21.11,
+   "voting_pct": 21.11,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "משעל יעקב",
+   "security": "ליווינג סטון",
+   "capital_pct": 15.35,
+   "voting_pct": 15.35,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "משעל רועי",
+   "security": "ליווינג סטון",
+   "capital_pct": 15.35,
+   "voting_pct": 15.35,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "כהן ינון",
+   "security": "ליווינג סטון",
+   "capital_pct": 11.92,
+   "voting_pct": 11.92,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "רוזובסקי דניאל",
+   "security": "ליווינג סטון",
+   "capital_pct": 10.86,
+   "voting_pct": 10.86,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "בש דניאל",
+   "security": "ליווינג סטון",
+   "capital_pct": 10.23,
+   "voting_pct": 10.23,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "פאר בועז",
+   "security": "ליווינג סטון",
+   "capital_pct": 9.9,
+   "voting_pct": 9.9,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  },
+  {
+   "name": "זהר שלמה",
+   "security": "ליווינג סטון",
+   "capital_pct": 2.64,
+   "voting_pct": 2.64,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-25"
+  }
+ ],
+ "board": [
+  {
+   "name": "שלמה זהר",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": null,
+     "balance": 4835.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "זכות למניה רגילה",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "ליווינג סטון",
+     "balance": 3859.0,
+     "capital_pct": 2.64,
+     "as_of": "2025-11-25"
+    }
+   ]
+  },
+  {
+   "name": "דניאל רוזובסקי",
+   "positions": [
+    "מנכ\"ל משותף",
+    "דירקטור רגיל",
+    "נושא המשרה הבכירה בתחום הכספים"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": null,
+     "balance": 4835.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "זכות למניה רגילה",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "ליווינג סטון",
+     "balance": 15874.0,
+     "capital_pct": 10.86,
+     "as_of": "2025-11-25"
+    }
+   ]
+  },
+  {
+   "name": "ינון כהן",
+   "positions": [
+    "מנכ\"ל משותף"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": null,
+     "balance": 4835.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "זכות למניה רגילה",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-25"
+    },
+    {
+     "security": "ליווינג סטון",
+     "balance": 17434.0,
+     "capital_pct": 11.92,
+     "as_of": "2025-11-25"
+    }
+   ]
+  },
+  {
+   "name": "עומר קרייזל",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "מיכל בריקמן מרום",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "וילקו יאן ארדמה",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "הרמן לונשטיין",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דנה שפירא בלום",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "פול בראון",
+   "positions": [
+    "דירקטור ומנכ\"ל בחברת התפעול חברת הבת של חברת הניהול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אלמס שימשק",
+   "positions": [
+    "דירקטורית ומנכ\"לית בחברת הניהול ומנכ\"לית במספר תאגידי נכס"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-03-23",
+ "parties_as_of": "2026-11-29"
+}

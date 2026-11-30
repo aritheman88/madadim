@@ -1,0 +1,1099 @@
+{
+ "info": {
+  "maya_id": "1688",
+  "name": "נאוויטס פטרו",
+  "long_name": "נאוויטס פטרוליום, שותפות מוגבלת",
+  "long_name_en": null,
+  "corporate_no": "550263107",
+  "sector": "ריאלי",
+  "branch": "אנרגיה וחיפושי נפט וגז",
+  "sub_branch": "חיפושי נפט וגז",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.navitaspet.com/he",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3003600000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2519122000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3003600000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 3700810000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 822550000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 671024000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 822550000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 483150000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1057345000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 831589000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1057345000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1007374000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 522386000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 350320000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 522386000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 281756000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1423869000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1337213000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1423869000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2411680000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 365203000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 231720000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 133483000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 695450000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 190062000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 126461000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 63601000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 452684000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 163480000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 118403000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 45077000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 420766000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 24125000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 53648000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -29523000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 211768000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 178604000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 216344000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -37740000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 135872000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 167806000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 213812000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -46006000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 135232000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1.57,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -0.44,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1.14,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -150000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 158941000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 115960000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 42981000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 376010000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "הראל-ק.גמל",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 10.0,
+   "voting_pct": 10.0,
+   "market_cap_m": 1370.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "תדמור גדעון אברהם",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 9.24,
+   "voting_pct": 9.24,
+   "market_cap_m": 1266.1,
+   "as_of": "2026-11-23"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 5.6,
+   "voting_pct": 5.6,
+   "market_cap_m": 767.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 5.35,
+   "voting_pct": 5.35,
+   "market_cap_m": 733.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 3.66,
+   "voting_pct": 3.66,
+   "market_cap_m": 501.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 2.72,
+   "voting_pct": 2.72,
+   "market_cap_m": 372.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 2.57,
+   "voting_pct": 2.57,
+   "market_cap_m": 352.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 2.17,
+   "voting_pct": 2.17,
+   "market_cap_m": 297.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "כץ יעקב",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 1.75,
+   "voting_pct": 1.75,
+   "market_cap_m": 240.3,
+   "as_of": "2026-11-23"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 1.16,
+   "voting_pct": 1.16,
+   "market_cap_m": 159.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.4,
+   "voting_pct": 0.4,
+   "market_cap_m": 54.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "קורנהאוזר עמית",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.37,
+   "voting_pct": 0.37,
+   "market_cap_m": 50.8,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.31,
+   "voting_pct": 0.31,
+   "market_cap_m": 42.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "שטרנברג יונתן",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.23,
+   "voting_pct": 0.23,
+   "market_cap_m": 31.0,
+   "as_of": "2026-05-31"
+  },
+  {
+   "name": "תדמור בועז יואל",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.11,
+   "voting_pct": 0.11,
+   "market_cap_m": 15.0,
+   "as_of": "2025-12-25"
+  },
+  {
+   "name": "מגדל-נוסטרו",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 12.3,
+   "as_of": "2025-12-31"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 8.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "תדמור גדעון אברהם",
+   "security": "נאוויטס אפ 2018",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-23"
+  },
+  {
+   "name": "כץ יעקב",
+   "security": "נאוויטס אפ 2018",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-23"
+  },
+  {
+   "name": "קורנהאוזר עמית",
+   "security": "נאוויטס אפ 2018",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-29"
+  },
+  {
+   "name": "ירון-אלדר טלי",
+   "security": "נאוויטס     RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "תדמור בועז יואל",
+   "security": "נאוויטס     RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "שרד טוביאס עירית",
+   "security": "נאוויטס     RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "יריב אסף",
+   "security": "נאוויטס     RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "שטרנברג יונתן",
+   "security": "נאוויטס     RSU",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-31"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "נאוויטס פ אגד-ס",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 12.5,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "נאוויטס פ אגד-ס",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "נאוויטס פ אגד-ס",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.3,
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "נאוויטס פ אגד-ס",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 8.2,
+   "as_of": "2023-12-31"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "יריב אסף",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.3,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "ירון-אלדר טלי",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.3,
+   "as_of": "2025-08-12"
+  },
+  {
+   "name": "מיטב עשיית שוק",
+   "security": "נאוויטס פטר יהש",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.1,
+   "as_of": "2026-09-30"
+  }
+ ],
+ "board": [
+  {
+   "name": "גדעון תדמור",
+   "positions": [
+    "יו\"ר דירקטוריון",
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 11510710.0,
+     "capital_pct": 9.24,
+     "as_of": "2026-11-23"
+    },
+    {
+     "security": "נאוויטס אפ 2018",
+     "balance": 1989225.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "name": "עמית קורנהאוזר",
+   "positions": [
+    "מנכ\"ל ודירקטור"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 462000.0,
+     "capital_pct": 0.37,
+     "as_of": "2026-03-31"
+    },
+    {
+     "security": "נאוויטס אפ 2018",
+     "balance": 226253.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-12-29"
+    }
+   ]
+  },
+  {
+   "name": "יעקב כץ",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון",
+    "דירקטור רגיל",
+    "מנהל בכיר בתחום הפיתוח העסקי"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 2184576.0,
+     "capital_pct": 1.75,
+     "as_of": "2026-11-23"
+    },
+    {
+     "security": "נאוויטס אפ 2018",
+     "balance": 222804.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "name": "אסף יריב",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    }
+   ]
+  },
+  {
+   "name": "טל ירון אלדר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    }
+   ]
+  },
+  {
+   "name": "יונתן שטרנברג",
+   "positions": [
+    "דירקטור רגיל",
+    "מנכ\"ל חברת הבת\nNavitas Petroleum Holdings LLC"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 282324.0,
+     "capital_pct": 0.23,
+     "as_of": "2026-05-31"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 36000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-05-31"
+    }
+   ]
+  },
+  {
+   "name": "עירית שדר טוביאס",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    }
+   ]
+  },
+  {
+   "name": "בעז תדמור",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 137006.0,
+     "capital_pct": 0.11,
+     "as_of": "2025-12-25"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 3270.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-08-12"
+    }
+   ]
+  },
+  {
+   "name": "תמר רוזנברג",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 89008.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-11-17"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 41688.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "name": "דוד ברנהיים",
+   "positions": [
+    "סמנכ\"ל M&A ומסחרי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 215326.0,
+     "capital_pct": 0.17,
+     "as_of": "2026-11-17"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 55836.0,
+     "capital_pct": 0.17,
+     "as_of": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "name": "ריצ'רד מוקסם",
+   "positions": [
+    "סמנכ\"ל תכנון ואסטרטגיה "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "נדב שורק",
+   "positions": [
+    "סמנכ\"ל תפעול ותת-הקרקע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 73223.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-11-23"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 27178.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מיטל הלל אברמוב",
+   "positions": [
+    "סמנכ\"לית ויועצת משפטית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "נאוויטס פטר יהש",
+     "balance": 71221.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-10-19"
+    },
+    {
+     "security": "נאוויטס     RSU",
+     "balance": 11260.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "name": "משה שנקמן",
+   "positions": [
+    "סמנכ\"ל לעניינים בינלאומיים וקשרי ממשל"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "מיכאל גרינברג",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "איאן רמזי",
+   "positions": [
+    "מנכ\"ל חברת הבת Navitas Petroleum Development and Production Ltd."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אוהד זכריה",
+   "positions": [
+    "חשב ראשי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-11-08",
+ "parties_as_of": "2026-11-29"
+}

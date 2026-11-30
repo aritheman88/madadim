@@ -1,0 +1,1018 @@
+{
+ "info": {
+  "maya_id": "2072",
+  "name": "יוניברסל מוטורס",
+  "long_name": "יוניברסל מוטורס ישראל בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "511809071",
+  "sector": "ריאלי",
+  "branch": "מסחר ושרותים",
+  "sub_branch": "מסחר",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.umigroup.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 7542000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 7998000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 7542000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 8887000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2280000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2876000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2280000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2051000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2107000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2467000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2107000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2229000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3860000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3858000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3860000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 4933000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1575000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1673000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1575000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1725000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4869000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1077000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3792000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4088000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 890000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 188000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 702000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 704000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 408000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 75000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 333000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 318000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 332000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 67000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 265000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 245000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 264000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 53000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 211000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 199000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 250000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 50000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 200000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 188000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2.35,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1.97,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1.49,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -532000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -386000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -146000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -85000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 124000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -3000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 127000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -41000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "קומסקו",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 39.68,
+   "voting_pct": 39.68,
+   "market_cap_m": 1397.5,
+   "as_of": "2025-09-21"
+  },
+  {
+   "name": "מזרח אחזקות",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 39.68,
+   "voting_pct": 39.68,
+   "market_cap_m": 1397.5,
+   "as_of": "2025-09-21"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 4.96,
+   "voting_pct": 4.96,
+   "market_cap_m": 174.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 0.53,
+   "voting_pct": 0.53,
+   "market_cap_m": 18.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "חגאי גבאי בנימין",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.5,
+   "as_of": "2025-09-28"
+  },
+  {
+   "name": "רון עמית",
+   "security": "יוניברסל מוטורס",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.5,
+   "as_of": "2025-09-28"
+  },
+  {
+   "name": "רון עמית",
+   "security": "יוניברסל עובדים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-06"
+  },
+  {
+   "name": "חגאי גבאי בנימין",
+   "security": "יוניברסל  אחרים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-11-06"
+  }
+ ],
+ "board": [
+  {
+   "name": "דוד עיני",
+   "positions": [
+    "יו\"ר דירקטוריון",
+    "דירקטור בחברת יו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ, בחברת יוניברסל פתרונות מימון בע\"מ ובחברת יוניברסל משאיות ישראל בע\"מ."
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "בנימין חגאי גבאי",
+   "positions": [
+    "מנכ\"ל משותף",
+    "נושא המשרה הבכיר ביותר בתחום הכספים בחברה, מנכ\"ל משותף ודירקטור ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ, דירקטור בחברת יוניברסל משאיות ישראל בע\"מ, באופיס 3000 בע\"מ ובחברת ג'י וואן פתרונות אבטחה בע\"מ."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לאחרים",
+     "balance": 851509.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל מוטורס",
+     "balance": 18300.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-09-28"
+    },
+    {
+     "security": "יוניברסל  אחרים",
+     "balance": 851509.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    }
+   ]
+  },
+  {
+   "name": "עמית רון",
+   "positions": [
+    "מנכ\"ל משותף",
+    "דירקטור רגיל",
+    "מנכל משותף ודירקטור ביו.טי.אס-יוניברסל פתרונות תחבורה בע\"מ, דירקטור בחברות:אופיס 3000 בע\"מ, יוניברסל פתרונות מימון בע\"מ, יוניברסל משאיות ישראל בע\"מ, ג'י וואן פתרונות אבטחה בע\"מ ודנאל (אדיר יהושע) בע\"מ"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 851509.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל מוטורס",
+     "balance": 18300.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-09-28"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 851509.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    }
+   ]
+  },
+  {
+   "name": "מירב לשם",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דליה שפניר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ערן דנון",
+   "positions": [
+    "דירקטור רגיל",
+    "דירקטור ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ ובחברת יוניברסל משאיות ישראל בע\"מ."
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "מאיר דניאל עיני",
+   "positions": [
+    "דירקטור רגיל",
+    "דירקטור בחברת יו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ ובחברת ג'י וואן פתרונות אבטחה בע\"מ."
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "עדי נוב",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "נועם פרקש",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עינת אסולין",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 43000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 43000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אור קליין",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "שמואל זמיר",
+   "positions": [
+    "סמנכ\"ל מערכות מידע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 45000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 45000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "טל זיקנו",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "חיים ויטלי קפלניקוב",
+   "positions": [
+    "מנכ\"ל  Foreign Investments VIP Rent (אוויס אוקראינה)"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "טל אלון",
+   "positions": [
+    "סמנכ\"לית מכירת רכב מיד ראשונה ומנהלת פעילות תביעות ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "לימור קטן",
+   "positions": [
+    "סמנכ\"לית שירות ותפעול ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ ודירקטורית בפתרונות מימון בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שלומי עטס",
+   "positions": [
+    "סמנכ\"ל, מנכ\"ל יוניברסל פתרונות מימון בע\"מ ומנכ\"ל  יו.אמ.אי. סוכנות לביטוח (1994) בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 43000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 43000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דניאל אסף",
+   "positions": [
+    "סמנכ\"ל כספים ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ וחשבונאי ראשי בחברה",
+    "סמנכ\"ל כספים ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ וחשבונאי ראשי בחברה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 56000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 56000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שי ירון",
+   "positions": [
+    "סמנכ\"ל ליסינג והשכרה  ביו.טי.אס - יוניברסל פתרונות תחבורה בע\"מ "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "חיים אהרונוב",
+   "positions": [
+    "מנכ\"ל אופיס דיפו, סמנכ\"ל בקבוצה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 66000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דורון ליאור",
+   "positions": [
+    "מנכ\"ל חברה כלולה - יוניברסל משאיות ישראל בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "שלמה אסולין",
+   "positions": [
+    "סמנכ\"ל תפעול נכסים ורכש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מניות רגילות",
+     "balance": 0.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-03-31"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אבי עוז",
+   "positions": [
+    "סמנכ\"ל מכירות מוצר"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אפרת חיימי",
+   "positions": [
+    "סמנכ\"לית, יועצת משפטית ראשית ומזכירת חברה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 50000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מרדכי אריה",
+   "positions": [
+    "סמנכ\"ל שירות וחלפים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לעובדים",
+     "balance": 61500.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "יוניברסל עובדים",
+     "balance": 61500.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-09-14",
+ "parties_as_of": "2026-11-29"
+}

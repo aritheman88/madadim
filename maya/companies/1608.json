@@ -1,0 +1,981 @@
+{
+ "info": {
+  "maya_id": "1608",
+  "name": "איידיאיי ביטוח",
+  "long_name": "איי.די.איי. חברה לביטוח בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "513910703",
+  "sector": "פיננסי",
+  "branch": "ביטוח",
+  "sub_branch": "ביטוח",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.555.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6785868000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 6933250000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 6785868000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 6787195000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1267562000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1220476000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1267562000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1337267000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2888000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 778000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2110000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2555000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 560978000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 139333000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 421645000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 463316000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 356945000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 89163000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 267782000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 299371000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 356945000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 89163000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 267782000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 299371000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 24.19,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 18.17,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 20.25,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -235000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -60000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -175000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -220000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 328510000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 299698000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 28812000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 282386000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "ביטוח ישיר",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 40.57,
+   "voting_pct": 40.57,
+   "market_cap_m": 1575.2,
+   "as_of": "2025-12-22"
+  },
+  {
+   "name": "ש.ש אחדות אחז'",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 0.21,
+   "voting_pct": 0.21,
+   "market_cap_m": 8.1,
+   "as_of": "2025-09-29"
+  },
+  {
+   "name": "שניידמן שרה",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 0.18,
+   "voting_pct": 0.18,
+   "market_cap_m": 6.9,
+   "as_of": "2026-10-06"
+  },
+  {
+   "name": "קוצ'יק יוסי",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 1.0,
+   "as_of": "2019-11-26"
+  },
+  {
+   "name": "הבר יעקב",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.6,
+   "as_of": "2025-06-26"
+  },
+  {
+   "name": "שנידמן טום",
+   "security": "איידיאיי ביטוח",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2020-12-17"
+  }
+ ],
+ "board": [
+  {
+   "name": "משה (מוקי) שנידמן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יעקב הבר",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 2376.0,
+     "capital_pct": 0.02,
+     "as_of": "2025-06-26"
+    }
+   ]
+  },
+  {
+   "name": "דורון שנידמן",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "עינת סקורניק",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ראובן קפלן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "הילה בן חיים",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "עודד לוסקי",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "קרנית פלוג",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יוסי קוצ'יק",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 4080.0,
+     "capital_pct": 0.03,
+     "as_of": "2019-11-26"
+    }
+   ]
+  },
+  {
+   "name": "רונית חיוחמו",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 3706.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1124.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2582.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "קרן צבי אריה",
+   "positions": [
+    "עוזרת מנכ\"ל ומנהלת היחידה הכלכלית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 1734.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 1272.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 386.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 886.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 1734.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "קרן אדיר-שמרון",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 1734.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 1218.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 369.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 849.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 1734.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "סיון גבריאל",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "רז בר טוב",
+   "positions": [
+    "סמנכ\"ל מערכות מידע"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 4438.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1346.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 3092.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דפנה קליינר",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 4040.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1225.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2815.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יורם נזרי",
+   "positions": [
+    "סמנכ\"ל ניהול סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 3552.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1077.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2475.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מירי לוין",
+   "positions": [
+    "סמנכ\"ל מכירות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 4231.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1283.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2948.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יוסי אפרתי",
+   "positions": [
+    "סמנכ\"ל השקעות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 3861.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1171.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2690.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מרב קליפר פרץ",
+   "positions": [
+    "סמנכ\"ל שיווק"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 4313.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1308.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 3005.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "טל פריאל-מן",
+   "positions": [
+    "סמנכ\"ל, יועצת משפטית ומזכירת החברה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 3558.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1079.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2479.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אביב אריזון",
+   "positions": [
+    "סמנכ\"ל תביעות ופרויקטים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 4040.0,
+     "capital_pct": 0.01,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 2015.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2815.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נעמה חשמונאי",
+   "positions": [
+    "סמנכ\"ל אקטואריה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות לא רשומות למסחר  איידיאיי עובדים",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "יחידות מניה חסומות איידיאיי RSU",
+     "balance": 3502.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-21"
+    },
+    {
+     "security": "איידיאיי ביטוח",
+     "balance": 1062.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי RSU",
+     "balance": 2440.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איידיאיי אופ עב",
+     "balance": 2890.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-02-02",
+ "parties_as_of": "2026-11-29"
+}

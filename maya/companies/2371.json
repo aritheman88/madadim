@@ -1,0 +1,1002 @@
+{
+ "info": {
+  "maya_id": "2371",
+  "name": "בית וגג",
+  "long_name": "בית וגג יזמות ונדל\"ן בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "516501640",
+  "sector": "ריאלי",
+  "branch": "נדל\"ן ובנייה",
+  "sub_branch": "בנייה",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.baitvegag.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 751410000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 734892000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 751410000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 799698000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 673340000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 666901000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 673340000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 714957000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 241489000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 242357000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 241489000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 225963000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 388514000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 379135000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 388514000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 383796000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 121407000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 113400000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 121407000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 189939000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 109645000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 26582000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 83063000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 84421000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 20185000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 7249000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 12936000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 13395000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -12639000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -1932000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -10707000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -12390000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -18190000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -1821000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -16369000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -21300000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -13773000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -703000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -13070000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -16763000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -13731000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -692000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -13039000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -16741000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -0.25,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -0.24,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -0.3,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -88394000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -13590000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -74804000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -90133000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "שחר נילי",
+   "security": "בית וגג",
+   "capital_pct": 33.38,
+   "voting_pct": 33.38,
+   "market_cap_m": 87.2,
+   "as_of": "2026-07-01"
+  },
+  {
+   "name": "שוובל יוסף (ג'ואי)",
+   "security": "בית וגג",
+   "capital_pct": 22.56,
+   "voting_pct": 22.56,
+   "market_cap_m": 58.9,
+   "as_of": "2026-03-26"
+  },
+  {
+   "name": "שחר יעקב",
+   "security": "בית וגג",
+   "capital_pct": 15.74,
+   "voting_pct": 15.74,
+   "market_cap_m": 41.1,
+   "as_of": "2025-07-16"
+  },
+  {
+   "name": "עקביה רונן",
+   "security": "בית וגג",
+   "capital_pct": 2.79,
+   "voting_pct": 2.79,
+   "market_cap_m": 7.2,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "קליין שחר",
+   "security": "בית וגג",
+   "capital_pct": 2.79,
+   "voting_pct": 2.79,
+   "market_cap_m": 7.2,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "רובינשטיין צביקה",
+   "security": "בית וגג",
+   "capital_pct": 2.6,
+   "voting_pct": 2.6,
+   "market_cap_m": 6.7,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "בר-און אלונה",
+   "security": "בית וגג",
+   "capital_pct": 2.41,
+   "voting_pct": 2.41,
+   "market_cap_m": 6.3,
+   "as_of": "2023-04-04"
+  },
+  {
+   "name": "הוז איתי",
+   "security": "בית וגג",
+   "capital_pct": 1.66,
+   "voting_pct": 1.66,
+   "market_cap_m": 4.3,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "ג'י.וואי.טי.או",
+   "security": "בית וגג",
+   "capital_pct": 1.27,
+   "voting_pct": 1.27,
+   "market_cap_m": 3.3,
+   "as_of": "2025-07-16"
+  },
+  {
+   "name": "שחר רון",
+   "security": "בית וגג",
+   "capital_pct": 1.18,
+   "voting_pct": 1.18,
+   "market_cap_m": 3.0,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "מכמן אהוד",
+   "security": "בית וגג",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-06-28"
+  },
+  {
+   "name": "עקביה רונן",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "בר-און אלונה",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "קליין שחר",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "הוז איתי",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-02-09"
+  },
+  {
+   "name": "שחר רון",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2024-02-09"
+  },
+  {
+   "name": "רובינשטיין צביקה",
+   "security": "בית וגג 03/22_א",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "קוברינסקי שאול",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-03-12"
+  },
+  {
+   "name": "עקביה רונן",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-20"
+  },
+  {
+   "name": "קליין שחר",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-20"
+  },
+  {
+   "name": "הוז איתי",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-20"
+  },
+  {
+   "name": "שחר רון",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-03-19"
+  },
+  {
+   "name": "רובינשטיין צביקה",
+   "security": "בית וגג 03/22_ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-20"
+  }
+ ],
+ "board": [
+  {
+   "name": "שאול קוברינסקי",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 868156.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-03-12"
+    }
+   ]
+  },
+  {
+   "name": "רונן עקביה",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 1539870.5,
+     "capital_pct": 2.79,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 178903.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-02-09"
+    },
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 269496.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "name": "מירב וולקינסון",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "רונן טוב",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אהוד מכמן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 2500.0,
+     "capital_pct": 0.0,
+     "as_of": "2023-06-28"
+    }
+   ]
+  },
+  {
+   "name": "רום שחר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יוסף (ג'ואי) שוובל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 12450761.0,
+     "capital_pct": 22.56,
+     "as_of": "2026-03-26"
+    }
+   ]
+  },
+  {
+   "name": "אלונה בר-און",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 1330491.0,
+     "capital_pct": 2.41,
+     "as_of": "2023-04-04"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 134177.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-02-09"
+    }
+   ]
+  },
+  {
+   "name": "יאיר יעקב טל",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "צביקה רובינשטיין",
+   "positions": [
+    "משנה למנהל כללי",
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 1432569.5,
+     "capital_pct": 2.6,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 178903.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 215597.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "name": "שחר קליין",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 1539870.5,
+     "capital_pct": 2.79,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 178903.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-02-09"
+    },
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 215597.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-20"
+    }
+   ]
+  },
+  {
+   "name": "אייל בן אבי",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "אסתי הלוי",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "מיכאל בריק",
+   "positions": [
+    "סמנכ\"ל הנדסה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 161698.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אילת לוסטיג",
+   "positions": [
+    "סמנכ\"ל שיווק ומכירות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "רון שחר",
+   "positions": [
+    "סמנכ\"ל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 653047.0,
+     "capital_pct": 1.18,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 357805.0,
+     "capital_pct": 0.0,
+     "as_of": "2024-02-09"
+    },
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 242547.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-03-19"
+    }
+   ]
+  },
+  {
+   "name": "איתי הוז",
+   "positions": [
+    "סמנכ\"ל רגולציה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בית וגג",
+     "balance": 913949.5,
+     "capital_pct": 1.66,
+     "as_of": "2025-03-19"
+    },
+    {
+     "security": "בית וגג 03/22_א",
+     "balance": 178903.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-02-09"
+    },
+    {
+     "security": "בית וגג 03/22_ב",
+     "balance": 161698.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-20"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2025-11-23",
+ "parties_as_of": "2026-11-29"
+}

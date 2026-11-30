@@ -1,0 +1,927 @@
+{
+ "info": {
+  "maya_id": "1773",
+  "name": "ישראכרט",
+  "long_name": "ישראכרט בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "510706153",
+  "sector": "פיננסי",
+  "branch": "שרותים פיננסיים",
+  "sub_branch": "שרותים פיננסיים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "digital.isracard.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 27883000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 28485000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 27883000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 30590000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "credit_to_public": {
+   "label_he": "אשראי לציבור",
+   "label_en": "Credit to the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 25650000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 26017000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 25650000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 28011000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3202000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3132000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3202000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 3369000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "public_deposits": {
+   "label_he": "פקדונות הציבור",
+   "label_en": "Deposits from the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 19459000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 20842000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 19459000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 21863000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "net_interest_income": {
+   "label_he": "הכנסות ריבית, נטו",
+   "label_en": "Net interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 992000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 252000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 740000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 750000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "credit_loss_expense": {
+   "label_he": "הוצאות בגין הפסדי אשראי",
+   "label_en": "Credit loss expense",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -227000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -74000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -153000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -231000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "non_interest_income": {
+   "label_he": "הכנסות שאינן מריבית",
+   "label_en": "Non-interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2530000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 640000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1890000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2077000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_expenses": {
+   "label_he": "הוצאות תפעוליות ואחרות",
+   "label_en": "Operating & other expenses",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3303000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 721000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2582000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2451000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -8000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 97000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -105000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 145000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -40000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 69000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -109000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 145000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -0.39,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.12,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.44,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1299000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -1299000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 151000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -10000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 161000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2055000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "דלק-קבוצה",
+   "security": "ישראכרט",
+   "capital_pct": 40.43,
+   "voting_pct": 40.43,
+   "market_cap_m": 1450.3,
+   "as_of": "2026-06-10"
+  },
+  {
+   "name": "יסעור תמר",
+   "security": "ישראכרט",
+   "capital_pct": 0.05,
+   "voting_pct": 0.05,
+   "market_cap_m": 1.8,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "גת נעמה",
+   "security": "ישראכרט",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.2,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "נרקיס דליה",
+   "security": "ישראכרט",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.2,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "הולצבלט צפריר",
+   "security": "ישראכרט",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 0.2,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "פוליקר תמיר",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "קרופיק ראובן",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "פרט לוין ליאורה",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "אקשטיין אבי",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "וולס עידן",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-04"
+  },
+  {
+   "name": "פורמן איתמר",
+   "security": "ישראכרט",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-02-01"
+  },
+  {
+   "name": "פורמן איתמר",
+   "security": "ישראכרט אפ 8/22",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-01"
+  }
+ ],
+ "board": [
+  {
+   "name": "תמר יסעור",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 170315.0,
+     "capital_pct": 0.05,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "איתמר פורמן",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 720.47,
+     "capital_pct": 0.0,
+     "as_of": "2026-02-01"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 864501.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-01"
+    }
+   ]
+  },
+  {
+   "name": "דליה נרקיס",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 24678.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "אברהם אקשטיין",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 800.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "צפריר הולצבלט",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 24678.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "נעמה גת",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 24678.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "אסתר נאוה פשין",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "עידן וולס",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 2290.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "ליאורה פרט לוין",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 800.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "תמיר משה פוליקר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 800.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-04"
+    }
+   ]
+  },
+  {
+   "name": "נועה נוה",
+   "positions": [
+    "יועץ משפטי",
+    "חברת הנהלה, סמנכ\"ל, יועצת משפטית ראשית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 353.18,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 316888.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אייל בן חיים",
+   "positions": [
+    "משנה למנהל כללי",
+    "חבר הנהלה, משנה למנכ\"ל, ראש החטיבה העסקית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 477657.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ליאור רביב",
+   "positions": [
+    "משנה למנהל כללי",
+    "חבר הנהלה, משנה למנכ\"ל, מנהל לקוחות פרטיים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 529836.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יונתן רגב",
+   "positions": [
+    "סמנכ\"ל כספים",
+    "חבר הנהלה, סמנכ\"ל כספים - CFO"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 13653.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 399962.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ניר כרמון",
+   "positions": [
+    "חשבונאי ראשי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 172.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 138388.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוית רוזנבלום",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 151778.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "לימור שאקו מנה",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש",
+    "חברת הנהלה, סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 15425.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 384694.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מנשה (מוני) אברהם",
+   "positions": [
+    "חבר הנהלה, סמנכ\"ל ניהול סיכונים ומנהל סיכונים ראשי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט",
+     "balance": 14889.83,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 601862.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אדר גורן",
+   "positions": [
+    "חברת הנהלה, סמנכ\"ל דאטה, דיגיטל ושווק"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "ישראכרט אפ 8/22",
+     "balance": 228918.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-11-15",
+ "parties_as_of": "2026-11-29"
+}

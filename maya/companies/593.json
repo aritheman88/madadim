@@ -1,0 +1,863 @@
+{
+ "info": {
+  "maya_id": "593",
+  "name": "בינלאומי",
+  "long_name": "הבנק הבינלאומי הראשון לישראל בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520029083",
+  "sector": "פיננסי",
+  "branch": "בנקים",
+  "sub_branch": "בנקים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.fibi.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 277833000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 269499000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 277833000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 285926000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "credit_to_public": {
+   "label_he": "אשראי לציבור",
+   "label_en": "Credit to the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 146374000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 139808000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 146374000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 170851000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 14614000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 14543000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 14614000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 14533000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "public_deposits": {
+   "label_he": "פקדונות הציבור",
+   "label_en": "Deposits from the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 238509000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 233020000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 238509000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 243825000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "net_interest_income": {
+   "label_he": "הכנסות ריבית, נטו",
+   "label_en": "Net interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4822000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1088000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3734000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3428000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "credit_loss_expense": {
+   "label_he": "הוצאות בגין הפסדי אשראי",
+   "label_en": "Credit loss expense",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -19000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -29000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 10000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 47000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "non_interest_income": {
+   "label_he": "הכנסות שאינן מריבית",
+   "label_en": "Non-interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2100000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 497000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1603000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1657000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_expenses": {
+   "label_he": "הוצאות תפעוליות ואחרות",
+   "label_en": "Operating & other expenses",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3190000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 807000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2383000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2431000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3713000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 749000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2964000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2701000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2260000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 512000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1748000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1571000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 22.53,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 17.42,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 15.66,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -1195000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -436000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -759000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -558000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 730000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -339000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1069000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 1630000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "פיבי",
+   "security": "בינלאומי",
+   "capital_pct": 48.35,
+   "voting_pct": 48.35,
+   "market_cap_m": 9960.8,
+   "as_of": "2013-04-03"
+  },
+  {
+   "name": "מור ק.נאמנות",
+   "security": "בינלאומי",
+   "capital_pct": 3.84,
+   "voting_pct": 3.84,
+   "market_cap_m": 791.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ק.גמל",
+   "security": "בינלאומי",
+   "capital_pct": 1.45,
+   "voting_pct": 1.45,
+   "market_cap_m": 298.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "לבקוביץ רון",
+   "security": "בינלאומי",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 4.7,
+   "as_of": "2020-09-15"
+  },
+  {
+   "name": "בינלאומי",
+   "security": "בינלאומי רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-03-12"
+  },
+  {
+   "name": "כהן אליהו",
+   "security": "בינלאומי אפ עבד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-04-02"
+  }
+ ],
+ "board": [
+  {
+   "name": "רון לבקוביץ",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "בינלאומי",
+     "balance": 23000.0,
+     "capital_pct": 0.02,
+     "as_of": "2020-09-15"
+    }
+   ]
+  },
+  {
+   "name": "אליהו כהן",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 3503.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 3503.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    }
+   ]
+  },
+  {
+   "name": "פנינה ביטרמן-כהן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "רונן הראל",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "גיל בינו",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "צדיק בינו",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "צבי אבא לברון",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ארנה דב",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "רוני חזקיהו",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "רוני מיכאל",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אילן בצרי",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "גבריאל טייטל",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ליאורה שכטר",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד",
+    "חברת הנהלה בבנק הבינלאומי. מנכ\"ל החברה הבת: מתף מיחשוב ותפעול פיננסי בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 2770.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רון גריסרו",
+   "positions": [
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד",
+    "ראש החטיבה הבנקאית, סמנכ\"ל, חבר הנהלה.\nיו\"ר דירקטוריון החברה-הבת: בנק מסד בע\"מ."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 4213.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 7820.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אלה גולן",
+   "positions": [
+    "ראש חטיבת משאבים וניהול פיננסי, סמנכ\"ל, \nחברת הנהלה."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 4254.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 7896.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מוריה הופטמן-דורון",
+   "positions": [
+    "ראש מערך הייעוץ המשפטי, סמנכ\"ל, חברת הנהלה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 2759.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ליליה קפלן",
+   "positions": [
+    "מנהלת הסיכונים הראשית \n(CRO), ראש החטיבה לניהול סיכונים, סמנכ\"ל, חברת הנהלה."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 3082.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 6513.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ורד גולן בוסידן",
+   "positions": [
+    "ראש החטיבה העסקית, \nסמנכ\"ל, חברת הנהלה.\n"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 1606.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 5358.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יעל רונן",
+   "positions": [
+    "מבקרת פנימית ראשית, ראש מערך הביקורת הפנימית, סמנכ\"ל, חברת הנהלה."
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 3525.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 6543.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נחמן ניצן",
+   "positions": [
+    "ראש חטיבת החשבונאי הראשי ,CFO, סמנכ\"ל, חבר הנהלה. "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 5254.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי",
+     "balance": 1000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 8599.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יורם סירקיס",
+   "positions": [
+    "ראש החטיבה לניהול נכסי לקוחות, סמנכ\"ל,\nחבר הנהלה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "כתבי אופציות (לא רשומים) לעובדים",
+     "balance": 4878.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-04-02"
+    },
+    {
+     "security": "בינלאומי אפ עבד",
+     "balance": 8566.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-08-12",
+ "parties_as_of": "2026-11-29"
+}

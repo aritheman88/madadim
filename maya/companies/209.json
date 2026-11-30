@@ -1,0 +1,894 @@
+{
+ "info": {
+  "maya_id": "209",
+  "name": "איילון",
+  "long_name": "איילון חברה לביטוח בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520030677",
+  "sector": "פיננסי",
+  "branch": "ביטוח",
+  "sub_branch": "ביטוח",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.ayalon-ins.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 20070364000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 18901385000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 20070364000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 25827289000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1520704000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1458252000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1520704000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1793795000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 12924000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4732000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 8192000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 29896000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 626393000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 160917000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 465476000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 386893000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 426081000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 106207000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 319874000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 269025000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 426071000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 106195000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 319876000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 268987000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 16.57,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 12.69,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 9.71,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -155000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -50000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -105000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -80000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 309667000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3985000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 305682000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 85205000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "ווישור",
+   "security": "איילון",
+   "capital_pct": 59.11,
+   "voting_pct": 59.11,
+   "market_cap_m": 2527.3,
+   "as_of": "2026-01-28"
+  },
+  {
+   "name": "כלל ביטוח-ק.גמל",
+   "security": "איילון",
+   "capital_pct": 7.13,
+   "voting_pct": 7.13,
+   "market_cap_m": 305.0,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "צעיר הרים ניצן",
+   "security": "איילון",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 2.9,
+   "as_of": "2023-12-31"
+  },
+  {
+   "name": "כלל ביטוח-נוסטר",
+   "security": "איילון",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 1.4,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "רייך שרון יהודה",
+   "security": "איילון א עובדים",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-12-10"
+  },
+  {
+   "name": "ווישור",
+   "security": "איילון הת נד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2023-02-08"
+  }
+ ],
+ "board": [
+  {
+   "name": "אביגדור קפלן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "שרון רייך",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איילון א עובדים",
+     "balance": 26700.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-12-10"
+    }
+   ]
+  },
+  {
+   "name": "אמיל ויינשל",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "צבי ברק",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "מיכל מרום בריקמן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "רן כץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "בצלאל צוקר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אברהם פרוכטמן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "שמואל רוזנמן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "אסתר דלל",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יונתן רינות",
+   "positions": [
+    "מנהל סיכונים ראשי "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 15000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 15000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עליזה שרון",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איילון",
+     "balance": 815.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "חגית דהן",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 15000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 15000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "נאווה וייס",
+   "positions": [
+    "סמנכ\"ל , מנהלת מחוז מרכז ותל אביב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "איריס אברהמי",
+   "positions": [
+    "סמנכ\"ל, מנהלת מחוז חיפה והצפון"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עירית מקוב ירושלמי",
+   "positions": [
+    "סמנכ\"ל בכיר, יועצת משפטית ראשית ומזכירת החברה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "גיורא רם",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל אגף פיננסים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "זיו קדרי",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל חטיבת  תביעות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.11,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון",
+     "balance": 500.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עוזית ויינשטיין, עו\"ד",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהלת אגף בריאות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "גיל שלסקי",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל אגף חסכון לטווח ארוך"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עמית גבע",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל חטיבת טכנולוגיות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "איריס טנצר",
+   "positions": [
+    "סמנכ\"ל, מנהלת אגף משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אנדריי גרודנוב",
+   "positions": [
+    "סמנכ\"ל, מנהל אגף תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מירב אורלב",
+   "positions": [
+    "סמנכ\"ל, מנהלת מחוז ירושלים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "תמיר הרשקוביץ",
+   "positions": [
+    "סמנכ\"ל, מנהל אגף השקעות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "יוסף סודרי",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל אגף ביטוח כללי - פרט"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ורד ברזילי",
+   "positions": [
+    "סמנכ\"ל, מנהלת אגף שיווק ותקשורת"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "איילון א עובדים",
+     "balance": 20000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דודי לוי",
+   "positions": [
+    "סמנכ\"ל בכיר, מנהל אגף ביטוח כללי עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רוני גינור",
+   "positions": [
+    "סמנכ\"ל, מנהלת אגף אקטואריה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אופציות (לא רשומות) לעובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-11-06"
+    },
+    {
+     "security": "איילון א עובדים",
+     "balance": 27000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-10-28",
+ "parties_as_of": "2026-11-29"
+}

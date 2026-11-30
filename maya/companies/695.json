@@ -1,0 +1,1185 @@
+{
+ "info": {
+  "maya_id": "695",
+  "name": "מזרחי טפחות",
+  "long_name": "בנק מזרחי טפחות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "520000522",
+  "sector": "פיננסי",
+  "branch": "בנקים",
+  "sub_branch": "בנקים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.mizrahi-tefahot.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 551173000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 525389000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 551173000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 575227000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "credit_to_public": {
+   "label_he": "אשראי לציבור",
+   "label_en": "Credit to the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 400501000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 391875000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 400501000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 436434000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 34765000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 33965000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 34765000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 36667000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "public_deposits": {
+   "label_he": "פקדונות הציבור",
+   "label_en": "Deposits from the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 448397000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 421487000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 448397000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 468192000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "net_interest_income": {
+   "label_he": "הכנסות ריבית, נטו",
+   "label_en": "Net interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 11727000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2689000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 9038000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 8610000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "credit_loss_expense": {
+   "label_he": "הוצאות בגין הפסדי אשראי",
+   "label_en": "Credit loss expense",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -228000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -25000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -203000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -191000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "non_interest_income": {
+   "label_he": "הכנסות שאינן מריבית",
+   "label_en": "Non-interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2861000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 732000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2129000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 2305000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_expenses": {
+   "label_he": "הוצאות תפעוליות ואחרות",
+   "label_en": "Operating & other expenses",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5239000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1267000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 3972000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3895000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 9121000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2129000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 6992000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 6829000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5630000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1404000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4226000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4032000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 21.69,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 16.29,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 15.5,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -2506000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -741000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -1765000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -2035000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 15804000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8274000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 7530000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 3317000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "לין אחזקות",
+   "security": "מזרחי טפחות",
+   "capital_pct": 20.95,
+   "voting_pct": 20.95,
+   "market_cap_m": 11146.1,
+   "as_of": "2026-06-08"
+  },
+  {
+   "name": "אף & דבליו",
+   "security": "מזרחי טפחות",
+   "capital_pct": 13.05,
+   "voting_pct": 13.05,
+   "market_cap_m": 6947.0,
+   "as_of": "2026-03-24"
+  },
+  {
+   "name": "אמ.דבליו.זד",
+   "security": "מזרחי טפחות",
+   "capital_pct": 7.45,
+   "voting_pct": 7.45,
+   "market_cap_m": 3964.7,
+   "as_of": "2026-11-23"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "מזרחי טפחות",
+   "capital_pct": 3.21,
+   "voting_pct": 3.21,
+   "market_cap_m": 1707.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "מזרחי טפחות",
+   "capital_pct": 3.05,
+   "voting_pct": 3.05,
+   "market_cap_m": 1621.1,
+   "as_of": "2024-03-25"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "מזרחי טפחות",
+   "capital_pct": 1.95,
+   "voting_pct": 1.95,
+   "market_cap_m": 1039.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "מזרחי טפחות",
+   "capital_pct": 1.86,
+   "voting_pct": 1.86,
+   "market_cap_m": 989.3,
+   "as_of": "2024-03-25"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "מזרחי טפחות",
+   "capital_pct": 0.07,
+   "voting_pct": 0.07,
+   "market_cap_m": 39.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "משה לארי",
+   "security": "מזטפ אפ 2025",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-05-05"
+  },
+  {
+   "name": "משה לארי",
+   "security": "מזטפ אפ 2026",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-05-06"
+  }
+ ],
+ "board": [
+  {
+   "name": "אברהם זלדמן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "משה לארי",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47105.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 46827.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-05-06"
+    }
+   ]
+  },
+  {
+   "name": "אסתרי גילעז - רן",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "יוסף פלוס",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "חנה פייאר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "גלעד רבינוביץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "חדוה בר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אלי אלרואי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "רון גזית",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "יהונתן קפלן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אילן קרמר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "רחלי פרידמן",
+   "positions": [
+    "יועץ משפטי",
+    "סמנכ\"ל, יועצת משפטית ראשית ומנהלת החטיבה המשפטית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 9912.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 27367.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 36136.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 35107.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 37243.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מיכה ארגמן",
+   "positions": [
+    "מנהל מערך התפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 12141.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "טל בן ארי",
+   "positions": [
+    "מנהל מערך פרויקטים חוצי ארגון"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 12141.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "חנן קיקוזשוילי",
+   "positions": [
+    "מזכיר הבנק ומנהל מטה הבנק",
+    "מזכיר החברה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 5893.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 17128.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 22996.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 22341.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 24208.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "גלית ויזר",
+   "positions": [
+    "מבקר פנימי",
+    "מבקרת פנימית ראשית, מנהלת חטיבת הביקורת הפנימית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 9912.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 27367.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 36136.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 35107.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 37243.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מיטל הרוש",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש",
+    "סמנכ\"ל, מנהלת חטיבת הון אנושי ומשאבים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 11723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מנחם אביב",
+   "positions": [
+    "סמנכ\"ל,חשבונאי ראשי, מנהל חטיבת מידע ודיווח כספי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 9912.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 27367.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 36136.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 35107.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 37243.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "תרי ישכיל",
+   "positions": [
+    "סמנכ\"ל, מנהלת חטיבת שיווק, פרסום ופיתוח עסקים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 13831.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אופיר מורד",
+   "positions": [
+    "סמנכ\"ל, מנהל החטיבה לבנקאות עסקית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 13831.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עדי שחף",
+   "positions": [
+    "סמנכ\"ל, מנהל החטיבה הפיננסית CFO"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 13519.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מאיר אהרוני",
+   "positions": [
+    "סמנכ\"ל, מנהל טכנולוגיית המידע של הבנק ומנכ\"ל חטיבת הטכנולוגיה של מזרחי טפחות בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עופר הורביץ",
+   "positions": [
+    "סמנכ\"ל, מנהל הסיכונים הראשי ומנהל החטיבה לניהול סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 9240.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 27367.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 36136.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 35107.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 37243.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "שבי שמר",
+   "positions": [
+    "סמנכ\"ל, מנהלת החטיבה הקמעונאית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מזטפ אפ 2023",
+     "balance": 13831.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2024",
+     "balance": 37066.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 49668.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-05-05"
+    },
+    {
+     "security": "מזטפ אפ 2025",
+     "balance": 47723.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "מזטפ אפ 2026",
+     "balance": 49928.0,
+     "capital_pct": null,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2025-12-15",
+ "parties_as_of": "2026-11-29"
+}

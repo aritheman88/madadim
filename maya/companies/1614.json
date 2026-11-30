@@ -1,0 +1,1012 @@
+{
+ "info": {
+  "maya_id": "1614",
+  "name": "מגדלי ים תיכון",
+  "long_name": "מגדלי הים התיכון בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "512719485",
+  "sector": "ריאלי",
+  "branch": "נדל\"ן ובנייה",
+  "sub_branch": "נדל\"ן מניב בישראל",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.migdalei.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 7339905000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 7061625000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 7339905000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 7790010000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 403543000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 508766000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 403543000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 249007000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2189646000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 1922378000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2189646000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2151892000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2947992000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3024469000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2947992000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 3342893000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2202267000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2114778000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2202267000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2295225000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 280802000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 75930000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 204872000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 222032000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 124063000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 35128000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 88935000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 100536000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 638833000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 362983000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 275850000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 161767000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 546815000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 370807000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 176008000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 80047000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 414368000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 287260000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 127108000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 52239000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 388203000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 261255000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 126948000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 43566000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2.58,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.84,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.29,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -120000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -20000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -100000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -90000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 220362000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 32039000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 188323000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 73747000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "לוין בוריס",
+   "security": "מגדלי תיכון",
+   "capital_pct": 12.59,
+   "voting_pct": 12.59,
+   "market_cap_m": 285.2,
+   "as_of": "2026-01-05"
+  },
+  {
+   "name": "א.א.ק.מ השקעות",
+   "security": "מגדלי תיכון",
+   "capital_pct": 11.83,
+   "voting_pct": 11.83,
+   "market_cap_m": 268.0,
+   "as_of": "2016-06-27"
+  },
+  {
+   "name": "קירשנבאום מרדכי",
+   "security": "מגדלי תיכון",
+   "capital_pct": 9.9,
+   "voting_pct": 9.9,
+   "market_cap_m": 224.2,
+   "as_of": "2026-01-05"
+  },
+  {
+   "name": "פתאל דוד",
+   "security": "מגדלי תיכון",
+   "capital_pct": 9.0,
+   "voting_pct": 9.0,
+   "market_cap_m": 203.8,
+   "as_of": "2024-03-21"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "מגדלי תיכון",
+   "capital_pct": 7.43,
+   "voting_pct": 7.43,
+   "market_cap_m": 168.4,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "מגדלי תיכון",
+   "capital_pct": 6.22,
+   "voting_pct": 6.22,
+   "market_cap_m": 140.8,
+   "as_of": "2024-12-31"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "מגדלי תיכון",
+   "capital_pct": 6.15,
+   "voting_pct": 6.15,
+   "market_cap_m": 139.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מור ק.נאמנות",
+   "security": "מגדלי תיכון",
+   "capital_pct": 5.03,
+   "voting_pct": 5.03,
+   "market_cap_m": 113.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "למדן חן",
+   "security": "מגדלי תיכון",
+   "capital_pct": 1.86,
+   "voting_pct": 1.86,
+   "market_cap_m": 42.1,
+   "as_of": "2024-03-21"
+  },
+  {
+   "name": "מור ק.גמל",
+   "security": "מגדלי תיכון",
+   "capital_pct": 1.58,
+   "voting_pct": 1.58,
+   "market_cap_m": 35.8,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.92,
+   "voting_pct": 0.92,
+   "market_cap_m": 20.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.66,
+   "voting_pct": 0.66,
+   "market_cap_m": 14.9,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "סרוסי יאיר",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.51,
+   "voting_pct": 0.51,
+   "market_cap_m": 11.5,
+   "as_of": "2024-03-21"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.4,
+   "voting_pct": 0.4,
+   "market_cap_m": 9.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "שטיינמן רן",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.33,
+   "voting_pct": 0.33,
+   "market_cap_m": 7.4,
+   "as_of": "2021-05-11"
+  },
+  {
+   "name": "לאור יוסף",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.33,
+   "voting_pct": 0.33,
+   "market_cap_m": 7.4,
+   "as_of": "2017-05-18"
+  },
+  {
+   "name": "שטיינמן אמיר",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.33,
+   "voting_pct": 0.33,
+   "market_cap_m": 7.4,
+   "as_of": "2021-05-11"
+  },
+  {
+   "name": "שטיינמן יוסף",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.28,
+   "voting_pct": 0.28,
+   "market_cap_m": 6.2,
+   "as_of": "2023-10-16"
+  },
+  {
+   "name": "עונומה ייעוץ",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.14,
+   "voting_pct": 0.14,
+   "market_cap_m": 3.1,
+   "as_of": "2020-12-31"
+  },
+  {
+   "name": "עקה שחר",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 0.5,
+   "as_of": "2023-10-18"
+  },
+  {
+   "name": "כהן שמואל",
+   "security": "מגדלי תיכון",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 0.4,
+   "as_of": "2024-04-16"
+  }
+ ],
+ "board": [
+  {
+   "name": "מרדכי (מוטי) קירשנבאום",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 15051595.0,
+     "capital_pct": 9.9,
+     "as_of": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "name": "דורון ארנון",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "בוריס לוין",
+   "positions": [
+    "סגן יו\"ר הדירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 19143992.0,
+     "capital_pct": 12.59,
+     "as_of": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "name": "נורית שיאון",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "דן ללוז",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "הילה אמסטרדם",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "שחר עקה",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 38103.0,
+     "capital_pct": 0.03,
+     "as_of": "2023-10-18"
+    }
+   ]
+  },
+  {
+   "name": "יאיר סרוסי",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 775288.0,
+     "capital_pct": 0.51,
+     "as_of": "2024-03-21"
+    }
+   ]
+  },
+  {
+   "name": "שמואל כהן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 31952.0,
+     "capital_pct": 0.02,
+     "as_of": "2024-04-16"
+    }
+   ]
+  },
+  {
+   "name": "יוסף שטיינמן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון",
+     "balance": 420000.0,
+     "capital_pct": 0.28,
+     "as_of": "2023-10-16"
+    }
+   ]
+  },
+  {
+   "name": "אופיר רוזנבוים",
+   "positions": [
+    "משנה למנהל כללי",
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "שחר קארו הרלינג",
+   "positions": [
+    "סמנכ\"לית, יועצת משפטית ראשית ומנהלת המחלקה המשפטית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "גיל רוגוזינסקי",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "רונן פיורסקי",
+   "positions": [
+    "חשב"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עומר ברקין",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "בת אל דניאל",
+   "positions": [
+    "סמנכ\"ל שיווק ומכירות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "איציק ברק",
+   "positions": [
+    "סמנכ\"ל תפעול"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון3/18",
+     "balance": 257458.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ליאור הראל",
+   "positions": [
+    "מנהל הבית בכפר סבא"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "גיל אופדיסנו",
+   "positions": [
+    "מנהל הבית בבת ים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "טלי גבאי בר",
+   "positions": [
+    "מנהלת הבית ברמת השרון"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון3/18",
+     "balance": 128729.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "דגן כהן",
+   "positions": [
+    "מנהל בינוי והנדסה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "יעקב טקו",
+   "positions": [
+    "מנהל הבית ברחובות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "נעה ברדוגו-פסטרנק",
+   "positions": [
+    "מנהלת הבית בירושלים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "סיגל גל מגן",
+   "positions": [
+    "מנהלת הבית בצומת סביון"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "סטלה ויינשטיין",
+   "positions": [
+    "מנכ\"לית החיים הטובים חמישים פלוס בע\"מ"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ענבר בן דור",
+   "positions": [
+    "מנהלת הבית בנורדיה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עדי נשרי",
+   "positions": [
+    "מנהלת הבית בגני תקווה"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מגדלי תיכון3/18",
+     "balance": 128729.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ארז ברנוביץ",
+   "positions": [
+    "מנהל תחום בינוי ואחזקה רשתי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  }
+ ],
+ "board_as_of": "2026-11-26",
+ "parties_as_of": "2026-11-29"
+}

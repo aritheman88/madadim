@@ -1,0 +1,1014 @@
+{
+ "info": {
+  "maya_id": "1581",
+  "name": "אנרג'יקס",
+  "long_name": "אנרג'יקס-אנרגיות מתחדשות בע\"מ",
+  "long_name_en": null,
+  "corporate_no": "513901371",
+  "sector": "הייטק",
+  "branch": "טכנולוגיה",
+  "sub_branch": "אנרגיה מתחדשת",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.energix-group.com",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 13207471000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 12784298000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 13207471000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 15365916000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_assets": {
+   "label_he": "נכסים שוטפים",
+   "label_en": "Current assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1610222000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 979012000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1610222000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 1130729000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2597395000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2174895000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2597395000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2664591000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "current_liabilities": {
+   "label_he": "התחייבויות שוטפות",
+   "label_en": "Current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2391721000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2526465000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2391721000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 4652565000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "noncurrent_liabilities": {
+   "label_he": "התחייבויות לא שוטפות",
+   "label_en": "Non-current liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 8218355000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 8082938000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8218355000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 8048760000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "revenue": {
+   "label_he": "הכנסות",
+   "label_en": "Revenue",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 762172000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 197552000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 564620000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 602953000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "gross_profit": {
+   "label_he": "רווח גולמי",
+   "label_en": "Gross profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 254912000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 65867000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 189045000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 408026000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_profit": {
+   "label_he": "רווח תפעולי",
+   "label_en": "Operating profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 156422000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 49277000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 107145000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 237226000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -107100000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -29545000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -77555000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 69739000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit": {
+   "label_he": "רווח נקי",
+   "label_en": "Net profit",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 250426000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 87884000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 162542000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 16713000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 250238000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 87904000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 162334000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 16112000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.45,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.29,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.03,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -220290000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -55176000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -165114000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -173653000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 129386000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 6359000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 123027000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 203195000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "אלוני חץ",
+   "security": "אנרג'יקס",
+   "capital_pct": 49.46,
+   "voting_pct": 49.46,
+   "market_cap_m": 5462.4,
+   "as_of": "2026-09-23"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אנרג'יקס",
+   "capital_pct": 6.25,
+   "voting_pct": 6.25,
+   "market_cap_m": 690.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "אנרג'יקס",
+   "capital_pct": 5.6,
+   "voting_pct": 5.6,
+   "market_cap_m": 618.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "אנרג'יקס",
+   "capital_pct": 4.91,
+   "voting_pct": 4.91,
+   "market_cap_m": 542.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "אנרג'יקס",
+   "capital_pct": 4.88,
+   "voting_pct": 4.88,
+   "market_cap_m": 539.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מגדל-ק.נאמ",
+   "security": "אנרג'יקס",
+   "capital_pct": 2.17,
+   "voting_pct": 2.17,
+   "market_cap_m": 239.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "אנרג'יקס",
+   "capital_pct": 1.39,
+   "voting_pct": 1.39,
+   "market_cap_m": 153.1,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "אנרג'יקס",
+   "capital_pct": 1.34,
+   "voting_pct": 1.34,
+   "market_cap_m": 147.6,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "חץ נתן",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.72,
+   "voting_pct": 0.72,
+   "market_cap_m": 79.0,
+   "as_of": "2025-11-12"
+  },
+  {
+   "name": "מנורה-משתתפות",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.52,
+   "voting_pct": 0.52,
+   "market_cap_m": 57.7,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "לוינגר אסא",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.51,
+   "voting_pct": 0.51,
+   "market_cap_m": 55.9,
+   "as_of": "2026-08-21"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.09,
+   "voting_pct": 0.09,
+   "market_cap_m": 9.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 6.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "ורטהיים אבירם",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 3.2,
+   "as_of": "2025-12-21"
+  },
+  {
+   "name": "שני מאיר",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.02,
+   "voting_pct": 0.02,
+   "market_cap_m": 1.6,
+   "as_of": "2026-04-16"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 1.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "אנרג'יקס",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "לוינגר אסא",
+   "security": "אנרג'קס 8/22עבד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2022-08-16"
+  },
+  {
+   "name": "לוינגר אסא",
+   "security": "אנרגקס 5/24עובד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2024-05-16"
+  },
+  {
+   "name": "שני מאיר",
+   "security": "אנרגקס 5/24 אחר",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-23"
+  },
+  {
+   "name": "צפריר עינת",
+   "security": "אנרגקס 5/24 אחר",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-23"
+  },
+  {
+   "name": "הוזמן בכור אורנה",
+   "security": "אנרגקס 5/24 אחר",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-04-23"
+  },
+  {
+   "name": "לזרוביץ אריאלה",
+   "security": "אנרגקס 5/24 אחר",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-06-09"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 9.3,
+   "as_of": "2026-03-31"
+  },
+  {
+   "name": "מגדל-משתתפות",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 41.8,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "הראל משתתפות",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 14.0,
+   "as_of": "2026-07-01"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 3.2,
+   "as_of": "2026-07-01"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 29.0,
+   "as_of": "2026-07-01"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "אנרג'יקס   אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 28.6,
+   "as_of": "2024-03-31"
+  }
+ ],
+ "board": [
+  {
+   "name": "חץ נתן",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אנרג'יקס",
+     "balance": 4280000.0,
+     "capital_pct": 0.72,
+     "as_of": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "name": "אסא לוינגר",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אנרג'יקס",
+     "balance": 3028353.0,
+     "capital_pct": 0.51,
+     "as_of": "2026-08-21"
+    },
+    {
+     "security": "אנרג'קס 8/22עבד",
+     "balance": 10000000.0,
+     "capital_pct": 0.0,
+     "as_of": "2022-08-16"
+    },
+    {
+     "security": "אנרגקס 524עבדפו",
+     "balance": 213847.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אריאלה לזרוביץ",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24 אחר",
+     "balance": 6037.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-06-09"
+    }
+   ]
+  },
+  {
+   "name": "עינת צפריר",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24 אחר",
+     "balance": 42905.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "name": "אורן פרנקל",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "ורטהים אבירם",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "אנרג'יקס",
+     "balance": 175000.0,
+     "capital_pct": 0.03,
+     "as_of": "2025-12-21"
+    }
+   ]
+  },
+  {
+   "name": "אורנה הוזמן - בכור",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24 אחר",
+     "balance": 42905.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "name": "מאיר שני",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "אנרג'יקס",
+     "balance": 91914.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-04-16"
+    },
+    {
+     "security": "אנרגקס 5/24 אחר",
+     "balance": 42905.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "name": "מרינה וולפסון",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24עובד",
+     "balance": 33471.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אנרגקס 524עבד א",
+     "balance": 331370.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ישראל גבירץ",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "ליה לאור",
+   "positions": [
+    "סמנכ\"ל משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24עובד",
+     "balance": 21316.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אנרגקס 524עבד א",
+     "balance": 333087.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "עומרי דור",
+   "positions": [
+    "סמנכ\"ל פיתוח עסקי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24עובד",
+     "balance": 136750.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אנרגקס 524עבד א",
+     "balance": 631136.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "בת אל לחמי כהן",
+   "positions": [
+    "מנהלת כספים גלובלית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "יניב טובים",
+   "positions": [
+    "חשב ראשי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עדי בירק",
+   "positions": [
+    "סמנכ\"ל משפטית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "אנרגקס 5/24עובד",
+     "balance": 32666.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "אנרגקס 524עבד א",
+     "balance": 349379.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-08-14",
+ "parties_as_of": "2026-11-29"
+}
