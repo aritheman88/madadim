@@ -1,0 +1,1357 @@
+{
+ "info": {
+  "maya_id": "604",
+  "name": "לאומי",
+  "long_name": "בנק לאומי לישראל בע\"מ",
+  "corporate_no": "520018078",
+  "sector": "פיננסי",
+  "branch": "בנקים",
+  "sub_branch": "בנקים",
+  "is_dual": false,
+  "us_ticker": null,
+  "site": "www.leumi.co.il",
+  "sources": [
+   "maya"
+  ],
+  "built": "2026-11-30"
+ },
+ "metrics": {
+  "total_assets": {
+   "label_he": "סך מאזן",
+   "label_en": "Total assets",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 872971000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 827113000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 872971000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 965486000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "credit_to_public": {
+   "label_he": "אשראי לציבור",
+   "label_en": "Credit to the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 519950000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 495387000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 519950000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 586124000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "equity": {
+   "label_he": "הון עצמי",
+   "label_en": "Equity",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 68130000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 67043000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 68130000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 71442000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "public_deposits": {
+   "label_he": "פקדונות הציבור",
+   "label_en": "Deposits from the public",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 686887000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 641123000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 686887000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 738939000000.0,
+     "source": "maya"
+    }
+   ],
+   "ytd": []
+  },
+  "net_interest_income": {
+   "label_he": "הכנסות ריבית, נטו",
+   "label_en": "Net interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 16852000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3824000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 13028000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 12753000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "credit_loss_expense": {
+   "label_he": "הוצאות בגין הפסדי אשראי",
+   "label_en": "Credit loss expense",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -450000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -140000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -310000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -641000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "non_interest_income": {
+   "label_he": "הכנסות שאינן מריבית",
+   "label_en": "Non-interest income",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 5828000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1524000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4304000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 5216000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_expenses": {
+   "label_he": "הוצאות תפעוליות ואחרות",
+   "label_en": "Operating & other expenses",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6648000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1698000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4950000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 4758000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "pretax_profit": {
+   "label_he": "רווח לפני מס",
+   "label_en": "Profit before tax",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 15582000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3510000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 12072000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 12570000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "net_profit_parent": {
+   "label_he": "רווח נקי לבעלי המניות",
+   "label_en": "Net profit to owners",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 10262000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2549000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 7713000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 8164000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "eps": {
+   "label_he": "רווח למניה (בסיסי)",
+   "label_en": "Basic EPS",
+   "kind": "per_share",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6.86,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 5.15,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 5.53,
+     "source": "maya"
+    }
+   ]
+  },
+  "dividend": {
+   "label_he": "דיבידנד ששולם",
+   "label_en": "Dividends paid",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -3924000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -1518000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -2406000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -3376000000.0,
+     "source": "maya"
+    }
+   ]
+  },
+  "operating_cash_flow": {
+   "label_he": "תזרים מפעילות שוטפת",
+   "label_en": "Operating cash flow",
+   "kind": "flow",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 11370000000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4345000000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
+   "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 7025000000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": -3808000000.0,
+     "source": "maya"
+    }
+   ]
+  }
+ },
+ "source_conflicts": [],
+ "interested_parties": [
+  {
+   "name": "מנורה-ק.גמל",
+   "security": "לאומי",
+   "capital_pct": 5.97,
+   "voting_pct": 5.97,
+   "market_cap_m": 6376.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "לאומי",
+   "capital_pct": 5.2,
+   "voting_pct": 5.2,
+   "market_cap_m": 5555.3,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "לאומי",
+   "capital_pct": 4.81,
+   "voting_pct": 4.81,
+   "market_cap_m": 5137.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "לאומי",
+   "capital_pct": 3.54,
+   "voting_pct": 3.54,
+   "market_cap_m": 3778.6,
+   "as_of": "2026-06-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "לאומי",
+   "capital_pct": 1.76,
+   "voting_pct": 1.76,
+   "market_cap_m": 1876.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "לאומי",
+   "capital_pct": 1.74,
+   "voting_pct": 1.74,
+   "market_cap_m": 1861.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "לאומי",
+   "capital_pct": 1.61,
+   "voting_pct": 1.61,
+   "market_cap_m": 1714.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "לאומי",
+   "capital_pct": 0.33,
+   "voting_pct": 0.33,
+   "market_cap_m": 351.8,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "לאומי",
+   "capital_pct": 0.18,
+   "voting_pct": 0.18,
+   "market_cap_m": 194.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "מנורה-נוסטרו",
+   "security": "לאומי",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 68.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "לאומי",
+   "capital_pct": 0.06,
+   "voting_pct": 0.06,
+   "market_cap_m": 65.2,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "פרידמן חנן שמואל",
+   "security": "לאומי",
+   "capital_pct": 0.01,
+   "voting_pct": 0.01,
+   "market_cap_m": 5.7,
+   "as_of": "2020-02-26"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "שפריר בלפר נעמי",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "ששון אליה",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "דויטש אסתר",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "נגן צביקה",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "קולר דן אלכסנדר",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "לאה (שורץ) רות",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "שטרן ידידיה צבי",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "אירית שלומי",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "לאומי",
+   "security": "לאומי רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-27"
+  },
+  {
+   "name": "מיטב עשיית שוק",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 1.5,
+   "as_of": "2026-09-30"
+  },
+  {
+   "name": "בלינקוב רם",
+   "security": "לאומי",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2026-07-22"
+  },
+  {
+   "name": "פרידמן חנן שמואל",
+   "security": "לאומי אפ עובד 2",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "פרידמן חנן שמואל",
+   "security": "לאומי אפ עובד 1",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-11-18"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 15.1,
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 74.5,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 81.3,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 94.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 1.9,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 12.1,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 103.2,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 22.5,
+   "as_of": "2025-03-31"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 9.5,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "לאומי התח נד406",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.1,
+   "as_of": "2024-12-31"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 6.8,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 16.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 34.4,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 5.2,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 61.3,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.2,
+   "as_of": "2024-03-31"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "לאומי התח נד402",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-נוסטרו",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 8.5,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הראל-נוסטרו",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 1.7,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 31.3,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "הראל-ק.נאמ",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 68.3,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-משתתפות",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 3.1,
+   "as_of": "2024-06-30"
+  },
+  {
+   "name": "הפניקס-ק.נאמ",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 58.4,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הראל-ק.גמל",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 285.7,
+   "as_of": "2025-06-30"
+  },
+  {
+   "name": "הפניקס-ק.גמל",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 7.5,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "הפניקס-ע.שוק",
+   "security": "לאומי התח נד405",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2025-09-30"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "לאומי $ 2033 רמ",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 61.9,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "מיטב ק.נאמ",
+   "security": "לאומי התח נד407",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 5.3,
+   "as_of": "2026-04-06"
+  },
+  {
+   "name": "מיטב ק.גמל",
+   "security": "לאומי התח נד407",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 104.0,
+   "as_of": "2026-04-06"
+  }
+ ],
+ "board": [
+  {
+   "name": "אלון אורי",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "פרידמן חנן שמואל",
+   "positions": [
+    "מנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 78384.0,
+     "capital_pct": 0.01,
+     "as_of": "2020-02-26"
+    },
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 72897.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-18"
+    },
+    {
+     "security": "לאומי אפ 9/25",
+     "balance": 29231.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-30"
+    },
+    {
+     "security": "לאומי אפ עובד 2",
+     "balance": 29231.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-09-30"
+    }
+   ]
+  },
+  {
+   "name": "רות (שורץ) לאה",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "נגן צביקה",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "אליה ששון",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": false,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "שפירר בלפר נעמי, ד\"ר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 831.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "שלומי אירית",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "דויטש אסתר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "קולר דן אלכסנדר",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "שטרן ידידיה צבי, פרופ'",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2895.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "בלינקוב רם",
+   "positions": [
+    "דירקטור בלתי תלוי"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 2888.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "name": "זיו עומר",
+   "positions": [
+    "משנה למנכ\"ל, חבר הנהלה, ראש חטיבת שוקי הון "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובדים 3",
+     "balance": 3906250.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-03-31"
+    },
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 129621.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-18"
+    },
+    {
+     "security": "לאומי אפ עובד 3",
+     "balance": 3906250.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מס תמר",
+   "positions": [
+    "סגן מנהל כללי בכיר, חברת הנהלה, ראש חטיבת אסטרטגיה וראש חטיבת משאבי אנוש"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 44601.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "name": "שוב ליאת",
+   "positions": [
+    "סגן מנהל כללי בכיר, חברת הנהלה, ראש החטיבה העסקית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 26324.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 52603.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "name": "ארגוב חגית",
+   "positions": [
+    "סגן מנהל כללי בכיר, חברת הנהלה, החשבונאית הראשית, ראש החטיבה הפיננסית "
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 30175.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "name": "עומר ניר דב",
+   "positions": [
+    "סגן מנהל כללי בכיר, חבר הנהלה, ראש חטיבת סייבר ותשתיות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 10350.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "סנדור ניצן",
+   "positions": [
+    "סגן מנהל כללי בכיר, חברת הנהלה, היועצת המשפטית הראשית וראש חטיבת הייעוץ המשפטי ומנהלת סיכונים משפטיים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 30175.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "בר אור שאול",
+   "positions": [
+    "סגן מנהל כללי בכיר, חבר הנהלה, ראש חטיבת פיתוח טכנולוגי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 10699.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "סמיש מתן",
+   "positions": [
+    "סגן מנהל כללי בכיר, חבר הנהלה, ראש חטיבת המשכנתאות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 25406.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "אפרת איל",
+   "positions": [
+    "סגן מנהל כללי בכיר, חבר הנהלה, ראש החטיבה הבנקאית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 53399.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "מורי רונן",
+   "positions": [
+    "סגן מנהל כללי בכיר, חבר הנהלה, מנהל סיכונים ראשי, ראש חטיבת ניהול סיכונים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 49746.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 111004.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "בן צבי בושמת חנה",
+   "positions": [
+    "סגן מנהל כללי בכיר, מבקרת פנימית ראשית וראש חטיבת הביקורת הפנימית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי",
+     "balance": 22948.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    },
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 135648.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ימין ניר",
+   "positions": [
+    "סגן מנהל כללי, קצין הציות הראשי וראש מערך ציות ואכיפה ומשנה ליועצת המשפטית"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "לאומי אפ עובד 1",
+     "balance": 10789.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "board_as_of": "2026-11-17",
+ "parties_as_of": "2026-11-29"
+}
