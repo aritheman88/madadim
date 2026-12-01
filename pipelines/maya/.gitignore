@@ -1,0 +1,6 @@
+.env
+*.log
+__pycache__/
+data/raw/
+data/site/
+# data/snapshots/ is deliberately NOT ignored: it is the only history for MAYA-only companies.

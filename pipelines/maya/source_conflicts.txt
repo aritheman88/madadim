@@ -1,0 +1,48 @@
+# FIXED = resolved automatically by build.reconcile(); CONFLICT = sources still disagree (shown: higher-priority source)
+CONFLICT  175 איביאי בית השק | revenue 2025-01-01..2025-09-30 {'maya': 1032924000.0, 'ixbrl': 1057775000.0}
+CONFLICT  175 איביאי בית השק | revenue 2025-01-01..2025-12-31 {'maya': 1468957000.0, 'ixbrl': 1501718000.0}
+FIXED     230 בזק | pretax_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-020600 (1,691,000,000, closest to MAYA)
+CONFLICT  249 שיח מדיקל | operating_cash_flow 2026-01-01..2026-09-30 {'maya': 2691000.0, 'ixbrl': 17723000.0}
+CONFLICT  328 פריורטק | revenue 2025-01-01..2025-09-30 {'maya': 2401000.0, 'ixbrl': 40106000.0}
+CONFLICT  328 פריורטק | revenue 2025-01-01..2025-12-31 {'maya': 883000.0, 'ixbrl': 56300000.0}
+FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-06-30: iXBRL filings disagree; kept 2025-01-067166 (1,049,000,000, closest to MAYA)
+FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-037866 (2,201,000,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit
+FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (433,386,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (217,642,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | gross_profit 2025-07-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (118,286,000), skipped suspect filing(s)
+FIXED     731 מלם-תים טכנו' | gross_profit 2026-01-01..2026-09-30: only suspect filing 2026-01-101239 reports it (3,163,562,000); using MAYA (416,871,000)
+FIXED     731 מלם-תים טכנו' | operating_profit 2026-01-01..2026-09-30: filing 2026-01-101239 was wrong elsewhere on this metric/filing (174,204,000); using MAYA (242,667,000)
+FIXED     731 מלם-תים טכנו' | gross_profit 2026-07-01..2026-09-30: only suspect filing 2026-01-101239 reports it (1,154,728,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | operating_profit 2026-07-01..2026-09-30: only sloppy filing 2026-01-101239 reports it (60,174,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | pretax_profit 2026-07-01..2026-09-30: only sloppy filing 2026-01-101239 reports it (51,836,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | net_profit 2026-07-01..2026-09-30: only sloppy filing 2026-01-101239 reports it (41,415,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | net_profit_parent 2026-07-01..2026-09-30: only sloppy filing 2026-01-101239 reports it (40,778,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | operating_cash_flow 2026-07-01..2026-09-30: only sloppy filing 2026-01-101239 reports it (23,510,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | loans None..2026-09-30: only sloppy filing 2026-01-101239 reports it (921,895,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | financial_debt None..2026-09-30: only sloppy filing 2026-01-101239 reports it (921,895,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | lease_liabilities None..2026-09-30: only sloppy filing 2026-01-101239 reports it (16,903,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | cash None..2026-09-30: only sloppy filing 2026-01-101239 reports it (434,056,000); dropped (unconfirmed)
+FIXED     731 מלם-תים טכנו' | net_debt None..2026-09-30: only sloppy filing 2026-01-101239 reports it (487,839,000); dropped (unconfirmed)
+FIXED     765 פרפל ביוטק | eps 2025-01-01..2025-12-31: sec sign flipped to match MAYA (0.027 -> -0.027)
+CONFLICT  1193 דמרי | operating_cash_flow 2025-01-01..2025-09-30 {'maya': -729246000.0, 'ixbrl': -772246000.0}
+CONFLICT  1610 אופקו | revenue 2025-01-01..2025-09-30 {'maya': 458429000.0, 'sec': 159239000.0}
+CONFLICT  1610 אופקו | gross_profit 2025-01-01..2025-09-30 {'maya': 141915000.0, 'sec': 90029000.0}
+CONFLICT  1610 אופקו | operating_profit 2025-01-01..2025-09-30 {'maya': -79092000.0, 'sec': -118916000.0}
+CONFLICT  1610 אופקו | pretax_profit 2026-01-01..2026-09-30 {'maya': -104861000.0, 'sec': -109863000.0}
+CONFLICT  1610 אופקו | pretax_profit 2025-01-01..2025-09-30 {'maya': -194463000.0, 'sec': -238074000.0}
+FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)
+FIXED     1801 דוראל אנרגיה | operating_profit 2026-01-01..2026-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (98,006,000); using MAYA (21,275,000)
+FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (25,427,000); using MAYA (-55,078,000)
+CONFLICT  1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31 {'maya': -105513000.0, 'ixbrl': -95662000.0}
+FIXED     1975 ארבה רובוטיקס | pretax_profit 2025-01-01..2025-12-31: sec sign flipped to match MAYA (46,421,000.0 -> -46,421,000.0)
+CONFLICT  1975 ארבה רובוטיקס | equity None..2025-12-31 {'maya': 40818000.0, 'sec': 39569000.0}
+CONFLICT  1975 ארבה רובוטיקס | noncurrent_liabilities None..2025-12-31 {'maya': 1245000.0, 'sec': 1363000.0}
+CONFLICT  1975 ארבה רובוטיקס | pretax_profit 2025-01-01..2025-12-31 {'maya': -45172000.0, 'sec': -46421000.0}
+CONFLICT  1975 ארבה רובוטיקס | net_profit_parent 2025-01-01..2025-12-31 {'maya': -45172000.0, 'sec': -46421000.0}
+FIXED     2367 אלטשולר שחם פנ | current_assets None..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (459,903,000, closest to MAYA)
+FIXED     2367 אלטשולר שחם פנ | noncurrent_liabilities None..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (294,679,000, closest to MAYA)
+FIXED     2367 אלטשולר שחם פנ | operating_cash_flow 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (172,510,000, closest to MAYA)
+CONFLICT  2409 סיאון | net_profit_parent 2025-01-01..2025-09-30 {'maya': 74741000.0, 'sec': 20489000.0}
+FIXED     2543 אודיסייט | pretax_profit 2025-01-01..2025-12-31: sec sign flipped to match MAYA (17,035,000.0 -> -17,035,000.0)

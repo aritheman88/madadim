@@ -7,6 +7,7 @@
 # Tasks:
 #   \madadim\madadim data refresh   monthly, 5th at 06:00  run_refresh_all.ps1   (all fetchers + lobbyists export)
 #   \madadim\madadim trade refresh  weekly, Sunday 07:00   run_trade_refresh.ps1 (needs the Lobby99-trade checkout)
+#   \madadim\madadim maya refresh   weekly, Sunday 09:00   pipelines\maya\run_weekly.ps1
 #
 # Settings: runs on battery, doesn't stop when unplugged, catches up a missed
 # run, 2-hour limit, runs only while the user is logged on.
@@ -62,5 +63,10 @@ Register-MadadimTask 'madadim trade refresh' 'run_trade_refresh.ps1' @"
   <ScheduleByWeek><DaysOfWeek><Sunday/></DaysOfWeek><WeeksInterval>1</WeeksInterval></ScheduleByWeek></CalendarTrigger>
 "@
 
-Get-ScheduledTask -TaskPath '\madadim\' | Where-Object TaskName -in 'madadim data refresh', 'madadim trade refresh' |
+Register-MadadimTask 'madadim maya refresh' 'pipelines\maya\run_weekly.ps1' @"
+<CalendarTrigger><StartBoundary>${start}T09:00:00</StartBoundary><Enabled>true</Enabled>
+  <ScheduleByWeek><DaysOfWeek><Sunday/></DaysOfWeek><WeeksInterval>1</WeeksInterval></ScheduleByWeek></CalendarTrigger>
+"@
+
+Get-ScheduledTask -TaskPath '\madadim\' | Where-Object TaskName -in 'madadim data refresh', 'madadim trade refresh', 'madadim maya refresh' |
     ForEach-Object { "{0,-24} next run: {1}" -f $_.TaskName, (Get-ScheduledTaskInfo $_).NextRunTime }

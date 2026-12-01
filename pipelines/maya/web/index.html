@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>נתונים כספיים - חברות בבורסה</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-0: #f6f6f4; --surface-1: #ffffff; --border: #e2e2de;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #ececea;
+  --series-1: #257de0; --accent: #257de0; --neg: #ec4647;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+    --series-1: #338ced; --accent: #338ced; --neg: #eb6263;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+  --series-1: #338ced; --accent: #338ced; --neg: #eb6263;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+       font-family: "Segoe UI", Arial, "Noto Sans Hebrew", sans-serif; line-height: 1.45; }
+main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 60px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+a { color: var(--accent); }
+.home { display: inline-block; font-size: .85rem; margin-bottom: 10px; text-decoration: none; }
+.sub { color: var(--text-secondary); margin: 0 0 18px; font-size: .92rem; }
+.search { position: relative; max-width: 520px; }
+.search input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border);
+                border-radius: 8px; background: var(--surface-1); color: var(--text-primary); }
+.results { position: absolute; inset-inline: 0; top: 100%; z-index: 5; background: var(--surface-1);
+           border: 1px solid var(--border); border-radius: 8px; margin-top: 4px; max-height: 320px; overflow: auto; }
+.results button { display: block; width: 100%; text-align: start; padding: 8px 12px; border: 0;
+                  background: none; color: inherit; font: inherit; cursor: pointer; }
+.results button:hover, .results button:focus { background: var(--surface-0); }
+.results small { color: var(--text-secondary); }
+.company { margin-top: 26px; }
+.company h2 { margin: 0; font-size: 1.35rem; }
+.meta { color: var(--text-secondary); font-size: .9rem; margin: 4px 0 14px; }
+.badge { display: inline-block; border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px;
+         font-size: .78rem; margin-inline-end: 6px; color: var(--text-secondary); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 14px; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface-1); color: var(--text-primary); padding: 6px 14px;
+              font: inherit; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px 8px; }
+.card h3 { margin: 0; font-size: 1rem; }
+.card .unit { color: var(--text-secondary); font-size: .8rem; }
+.card svg { display: block; width: 100%; height: auto; overflow: visible; }
+.empty { color: var(--text-secondary); font-size: .85rem; padding: 30px 0; text-align: center; }
+.note { background: var(--surface-1); border: 1px dashed var(--border); border-radius: 8px; padding: 10px 12px;
+        font-size: .88rem; color: var(--text-secondary); margin-bottom: 14px; }
+.tip { position: fixed; pointer-events: none; z-index: 10; background: var(--text-primary); color: var(--surface-1);
+       padding: 6px 9px; border-radius: 6px; font-size: .82rem; line-height: 1.35; white-space: nowrap; display: none; }
+h4 { margin: 26px 0 8px; font-size: 1.05rem; }
+table { width: 100%; border-collapse: collapse; background: var(--surface-1); border: 1px solid var(--border);
+        border-radius: 10px; overflow: hidden; font-size: .88rem; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: start; vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; background: var(--surface-0); }
+td.num { font-variant-numeric: tabular-nums; direction: ltr; text-align: end; }
+.tablewrap { overflow-x: auto; }
+footer { margin-top: 30px; font-size: .8rem; color: var(--text-secondary); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.tile .tl { font-size: .8rem; color: var(--text-secondary); }
+.tile .tv { font-size: 1.35rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tile .tu { font-size: .75rem; color: var(--text-secondary); }
+.ladder { margin-bottom: 14px; }
+.legend-derived { display: inline-flex; align-items: center; gap: 6px; font-size: .82rem; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="/">→ madadim.net</a>
+  <h1>נתונים כספיים של חברות בבורסה</h1>
+  <p class="sub">הכנסות, רווחיות, מאזן וחוב לאורך זמן, לצד בעלי עניין ונושאי משרה. מקורות: דיווחי iXBRL ברשות ניירות ערך (מגנא), SEC (לחברות דואליות), ומאיה.</p>
+  <div class="search">
+    <input id="q" type="search" placeholder="חיפוש חברה לפי שם או מספר תאגיד…" autocomplete="off" aria-label="חיפוש חברה">
+    <div id="results" class="results" hidden></div>
+  </div>
+  <section id="company" class="company"></section>
+  <footer>הנתונים נאספים אוטומטית ממקורות ציבוריים ואינם מהווים ייעוץ השקעות.</footer>
+</main>
+<div id="tip" class="tip" role="tooltip"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="var(--series-1)" opacity=".35"></rect>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="var(--series-1)" stroke-width="2.5"></line>
+    </pattern>
+  </defs>
+</svg>
+<script>
+const CHART_ORDER = {
+  regular: ["revenue", "gross_profit", "operating_profit", "net_profit_parent", "net_profit",
+            "operating_cash_flow", "eps", "total_assets", "equity"],
+  bank: ["net_interest_income", "non_interest_income", "operating_expenses", "credit_loss_expense",
+         "pretax_profit", "net_profit_parent", "eps", "total_assets", "credit_to_public", "public_deposits", "equity"],
+  debt: ["financial_debt", "net_debt", "bonds", "loans", "cash", "lease_liabilities"],
+};
+const SOURCE_HE = { ixbrl: "iXBRL (רשות ני\"ע)", sec: "SEC EDGAR", maya: "מאיה" };
+const CUR = { ILS: "₪", USD: "$" };
+let index = [], current = null, view = "annual";
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function init() {
+  index = (await (await fetch("index.json")).json()).companies;
+  const q = $("#q"), res = $("#results");
+  q.addEventListener("input", () => {
+    const t = q.value.trim().toLowerCase();
+    if (!t) { res.hidden = true; return; }
+    const hits = index.filter(c => [c.name, c.long_name, c.long_name_en, c.corporate_no].some(x => (x || "").toLowerCase().includes(t)))
+      .sort((a, b) => (b.years || 0) - (a.years || 0)).slice(0, 12);
+    res.innerHTML = hits.length ? hits.map(c =>
+      `<button data-id="${c.maya_id}">${esc(c.long_name || c.name)} <small>· ${esc(c.sub_branch || "")}</small></button>`).join("")
+      : `<div class="empty">לא נמצאו חברות</div>`;
+    res.hidden = false;
+  });
+  res.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { res.hidden = true; q.value = ""; load(b.dataset.id); } });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) res.hidden = true; });
+  const id = new URLSearchParams(location.search).get("id") || (index[0] && index[0].maya_id);
+  if (id) load(id);
+}
+
+async function load(id) {
+  current = await (await fetch(`companies/${id}.json`)).json();
+  history.replaceState(null, "", `?id=${id}`);
+  render();
+}
+
+function scaleFor(metric) {
+  if (metric.kind === "per_share") return { div: 1, label: CUR[metric.unit] || metric.unit, digits: 2 };
+  const pts = [...metric.annual, ...metric.quarterly, ...metric.ytd].map(p => Math.abs(p.value));
+  const max = Math.max(...pts, 0);
+  return max >= 1e10 ? { div: 1e9, label: `מיליארד ${CUR[metric.unit] || metric.unit}`, digits: 2 }
+                     : { div: 1e6, label: `מיליון ${CUR[metric.unit] || metric.unit}`, digits: 0 };
+}
+const fmt = (v, d) => v.toLocaleString("he-IL", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+function render() {
+  const c = current, info = c.info, m = c.metrics;
+  const isBank = "net_interest_income" in m;
+  const order = CHART_ORDER[isBank ? "bank" : "regular"].filter(k => m[k]);
+  const maxAnnual = Math.max(0, ...order.map(k => m[k].annual.length));
+  $("#company").innerHTML = `
+    <h2>${esc(info.long_name || info.name)}</h2>
+    <div class="meta">
+      ${info.sub_branch ? `<span class="badge">${esc(info.sub_branch)}</span>` : ""}
+      ${info.is_dual ? `<span class="badge">דואלית${info.us_ticker ? " · " + esc(info.us_ticker) : ""}</span>` : ""}
+      <span class="badge">ח.פ. ${esc(info.corporate_no)}</span>
+      מקורות: ${info.sources.map(s => SOURCE_HE[s] || s).join(", ")} · עודכן ${esc(info.built)}
+      · <a href="https://maya.tase.co.il/he/companies/${info.maya_id}" target="_blank" rel="noopener">עמוד החברה במאיה</a>
+    </div>
+    ${maxAnnual < 3 ? `<div class="note">לחברה זו אין עדיין היסטוריה מובנית (היא אינה מדווחת ב-iXBRL${info.is_dual ? " ונתוני SEC טרם נטענו" : ""}). הנתונים לקוחים מתמונת המצב שבמאיה, וההיסטוריה תתארך בכל רבעון.</div>` : ""}
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="תדירות">
+        <button data-v="annual" aria-pressed="${view === "annual"}">שנתי</button>
+        <button data-v="quarterly" aria-pressed="${view === "quarterly"}">רבעוני</button>
+        <button data-v="ytd" aria-pressed="${view === "ytd"}">מתחילת השנה</button>
+      </div>
+      ${view === "quarterly" ? `<span class="legend-derived"><svg width="14" height="14"><rect width="14" height="14" rx="2" fill="url(#hatch)"/></svg>רבעון מחושב (הפרש בין דוחות מצטברים)</span>` : ""}
+    </div>
+    <div class="grid">${order.map(k => card(k, m[k])).join("")}</div>
+    ${debtSection(c, isBank)}
+    ${peopleTables(c)}`;
+  $("#company").querySelectorAll(".seg button").forEach(b => b.onclick = () => { view = b.dataset.v; render(); });
+  bindTips();
+}
+
+function card(key, metric) {
+  const pts = view === "quarterly" ? metric.quarterly.slice(-12) : view === "ytd" ? metric.ytd.slice(-8) : metric.annual.slice(-10);
+  const sc = scaleFor(metric);
+  const title = `<h3>${esc(metric.label_he)}</h3><div class="unit">${esc(sc.label)}</div>`;
+  if (!pts.length) return `<div class="card">${title}<div class="empty">אין נתונים לתצוגה זו</div></div>`;
+  const W = 320, H = 170, L = 8, R = 46, T = 14, B = 24;   // RTL: value axis on the left side
+  const vals = pts.map(p => p.value / sc.div);
+  let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals);
+  if (hi === lo) hi = lo + 1;
+  const ticks = niceTicks(lo, hi, 4); lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
+  const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+  const plotW = W - L - R, step = plotW / pts.length, bw = Math.min(34, step * 0.62);
+  // chronological order runs right-to-left in an RTL page: oldest at the left, newest at the right
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(metric.label_he)}">`;
+  ticks.forEach(t => {
+    s += `<line x1="${R}" x2="${W - L}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)" stroke-width="1"/>`;
+    s += `<text x="${R - 6}" y="${y(t) + 4}" font-size="10" fill="var(--text-secondary)" text-anchor="end" direction="ltr">${fmt(t, sc.digits && Math.abs(hi) < 10 ? sc.digits : 0)}</text>`;
+  });
+  s += `<line x1="${R}" x2="${W - L}" y1="${y(0)}" y2="${y(0)}" stroke="var(--text-secondary)" stroke-width="1"/>`;
+  const labelEvery = Math.ceil(pts.length / 6);
+  pts.forEach((p, i) => {
+    const v = vals[i], cx = W - L - step * (pts.length - 1 - i) - step / 2;
+    const top = Math.min(y(v), y(0)), h = Math.max(1, Math.abs(y(v) - y(0)));
+    const fill = p.derived ? "url(#hatch)" : "var(--series-1)";
+    // 4px rounded data end, square at baseline
+    const r = Math.min(4, h, bw / 2);
+    const path = v >= 0
+      ? `M${cx - bw / 2},${top + h} V${top + r} Q${cx - bw / 2},${top} ${cx - bw / 2 + r},${top} H${cx + bw / 2 - r} Q${cx + bw / 2},${top} ${cx + bw / 2},${top + r} V${top + h} Z`
+      : `M${cx - bw / 2},${top} V${top + h - r} Q${cx - bw / 2},${top + h} ${cx - bw / 2 + r},${top + h} H${cx + bw / 2 - r} Q${cx + bw / 2},${top + h} ${cx + bw / 2},${top + h - r} V${top} Z`;
+    const tip = `${esc(p.period)}: <b>${fmt(v, sc.digits)}</b> ${esc(sc.label)}<br>מקור: ${esc(SOURCE_HE[p.source] || p.source)}${p.derived ? " · מחושב" : ""}`;
+    s += `<path d="${path}" fill="${fill}"/>`;
+    s += `<rect x="${cx - step / 2}" y="${T}" width="${step}" height="${H - T - B}" fill="transparent" data-tip="${tip.replace(/"/g, "&quot;")}"/>`;
+    if ((pts.length - 1 - i) % labelEvery === 0)
+      s += `<text x="${cx}" y="${H - 6}" font-size="10" fill="var(--text-secondary)" text-anchor="middle">${esc(p.period.replace("-Q", " Q"))}</text>`;
+  });
+  // direct label on the latest bar only
+  const last = vals[vals.length - 1], lx = W - L - step / 2;
+  s += `<text x="${lx}" y="${last >= 0 ? y(last) - 4 : y(last) + 12}" font-size="10.5" font-weight="600" fill="var(--text-primary)" text-anchor="middle" direction="ltr">${fmt(last, sc.digits)}</text>`;
+  return `<div class="card">${title}${s}</svg></div>`;
+}
+
+function debtSection(c, isBank) {
+  const m = c.metrics, order = isBank ? [] : CHART_ORDER.debt.filter(k => m[k]);
+  const b = c.bonds;
+  if (!order.length && !b) return "";
+  let h = `<h4>חוב</h4>`;
+  if (order.length) {
+    h += `<p class="sub">מתוך הדוחות הכספיים (${c.info.sources.filter(s => s !== "maya").map(s => SOURCE_HE[s]).join(", ")}). חוב פיננסי = אג"ח + הלוואות ואשראי, ללא התחייבויות חכירה. נטו = בניכוי מזומנים ושווי מזומנים.</p>
+      <div class="grid">${order.map(k => card(k, m[k])).join("")}</div>`;
+  } else if (!isBank) {
+    h += `<p class="sub">פירוט החוב מהדוחות הכספיים זמין רק לחברות המדווחות ב-iXBRL או ל-SEC. למטה: אגרות החוב של החברה הנסחרות בבורסה.</p>`;
+  }
+  if (b) {
+    const s = b.summary, M = 1e6;
+    const tiles = [
+      ["סדרות נסחרות", s.count, ""],
+      ["ע.נ. במחזור", fmt(s.total_par / M, 0), "מיליון"],
+      ["שווי שוק", fmt(s.total_market_value_m, 0), "מיליון ₪"],
+      ["ריבית שנתית ממוצעת", s.avg_coupon != null ? fmt(s.avg_coupon, 2) + "%" : "–", "משוקלל לפי ע.נ."],
+      ["שנים לפירעון הסופי", s.avg_years_to_final != null ? fmt(s.avg_years_to_final, 1) : "–", "ממוצע משוקלל"],
+    ];
+    h += `<h4>אגרות חוב ונ"ע מסחריים נסחרים <span class="unit">(בורסת תל אביב, נכון ל-${esc(b.series[0]?.price_date || c.info.built)})</span></h4>
+      <div class="tiles">${tiles.map(([l, v, u]) => `<div class="tile"><div class="tl">${l}</div><div class="tv">${v}</div><div class="tu">${u}</div></div>`).join("")}</div>
+      ${ladder(s.final_redemption_by_year)}
+      <div class="tablewrap"><table>
+      <tr><th>סדרה</th><th>סוג</th><th>ע.נ. במחזור (מ')</th><th>שווי שוק (מ' ₪)</th><th>שער</th><th>ריבית</th><th>הצמדה</th><th>פירעון סופי</th></tr>
+      ${b.series.map(r => `<tr><td>${esc(r.name)}<br><small class="unit">${esc(r.symbol || "")}</small></td><td>${esc(r.type)}</td>
+        <td class="num">${r.par != null ? fmt(r.par / M, 1) : ""}</td><td class="num">${r.market_value_m != null ? fmt(r.market_value_m, 1) : ""}</td>
+        <td class="num">${r.price != null ? fmt(r.price, 2) : ""}</td><td class="num">${r.coupon != null ? fmt(r.coupon, 2) + "%" : ""}</td>
+        <td>${esc(r.linkage || "")}</td><td class="num">${esc(r.redemption ? r.redemption.split("-").reverse().join("/") : "")}</td></tr>`).join("")}
+      </table></div>
+      <p class="sub">ע.נ. = ערך נקוב. רוב האג"ח נפרעות בתשלומים, ולכן מועד הפירעון הסופי מאוחר מלוח הסילוקין בפועל. דירוג אשראי ותשואה לפדיון אינם זמינים במקור החינמי.</p>`;
+  }
+  return h;
+}
+
+function ladder(byYear) {
+  const ys = Object.keys(byYear || {});
+  if (ys.length < 2) return "";
+  const vals = ys.map(y => byYear[y] / 1e6), max = Math.max(...vals);
+  const W = 640, H = 150, T = 18, B = 22, step = W / ys.length, bw = Math.min(40, step * 0.6);
+  let s = `<div class="card ladder"><h3>ע.נ. לפי שנת פירעון סופי</h3><div class="unit">מיליון</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="ע.נ. לפי שנת פירעון סופי">`;
+  ys.forEach((y, i) => {
+    const cx = W - step * i - step / 2, h = Math.max(1, vals[i] / max * (H - T - B)), top = H - B - h, r = Math.min(4, h, bw / 2);
+    s += `<path d="M${cx - bw / 2},${H - B} V${top + r} Q${cx - bw / 2},${top} ${cx - bw / 2 + r},${top} H${cx + bw / 2 - r} Q${cx + bw / 2},${top} ${cx + bw / 2},${top + r} V${H - B} Z" fill="var(--series-1)"/>`;
+    s += `<rect x="${cx - step / 2}" y="0" width="${step}" height="${H}" fill="transparent" data-tip="${y}: <b>${fmt(vals[i], 0)}</b> מיליון ע.נ."/>`;
+    s += `<text x="${cx}" y="${H - 6}" font-size="10" fill="var(--text-secondary)" text-anchor="middle">${y}</text>`;
+    s += `<text x="${cx}" y="${top - 4}" font-size="10" fill="var(--text-primary)" text-anchor="middle">${fmt(vals[i], 0)}</text>`;
+  });
+  return s + `</svg></div>`;
+}
+
+function niceTicks(lo, hi, n) {
+  const span = hi - lo, raw = span / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => span / k <= n) || 10 * mag;
+  const out = [];
+  for (let t = Math.floor(lo / step) * step; t <= hi + step * 0.001; t += step) out.push(+t.toFixed(10));
+  if (out[out.length - 1] < hi) out.push(out[out.length - 1] + step);
+  return out;
+}
+
+function peopleTables(c) {
+  let h = "";
+  if (c.interested_parties?.length) {
+    h += `<h4>בעלי עניין <span class="unit">(נכון ל-${esc(c.parties_as_of || "")})</span></h4><div class="tablewrap"><table>
+      <tr><th>שם</th><th>נייר ערך</th><th>% הון</th><th>% הצבעה</th><th>שווי (מ' ₪)</th><th>תאריך יתרה</th></tr>
+      ${c.interested_parties.map(p => `<tr><td>${esc(p.name)}</td><td>${esc(p.security)}</td>
+        <td class="num">${p.capital_pct ?? ""}</td><td class="num">${p.voting_pct ?? ""}</td>
+        <td class="num">${p.market_cap_m != null ? fmt(p.market_cap_m, 1) : ""}</td><td class="num">${esc(p.as_of)}</td></tr>`).join("")}
+    </table></div>`;
+  }
+  if (c.board?.length) {
+    h += `<h4>דירקטוריון והנהלה <span class="unit">(נכון ל-${esc(c.board_as_of || "")})</span></h4><div class="tablewrap"><table>
+      <tr><th>שם</th><th>תפקיד</th><th>מומחיות פיננסית</th><th>ועדת ביקורת</th><th>אחזקות</th></tr>
+      ${c.board.map(b => `<tr><td>${esc(b.name)}</td><td>${esc(b.positions.join(", "))}</td>
+        <td>${b.financial_expert ? "✓" : ""}</td><td>${b.audit_committee ? "✓" : ""}</td>
+        <td>${b.holdings.map(x => `${esc(x.security)}: ${fmt(x.balance || 0, 0)}`).join("<br>")}</td></tr>`).join("")}
+    </table></div>`;
+  } else if (c.info.is_dual) {
+    h += `<h4>דירקטוריון והנהלה</h4><div class="note">חברה דואלית: מאיה אינה מציגה את פרטי נושאי המשרה (החברה מדווחת לפי כללי הבורסה בחו"ל).</div>`;
+  }
+  return h;
+}
+
+function bindTips() {
+  const tip = $("#tip");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", e => {
+      tip.innerHTML = el.dataset.tip; tip.style.display = "block";
+      const w = tip.offsetWidth;
+      tip.style.left = Math.min(window.innerWidth - w - 8, Math.max(8, e.clientX - w / 2)) + "px";
+      tip.style.top = (e.clientY - tip.offsetHeight - 12) + "px";
+    });
+    el.addEventListener("mouseleave", () => tip.style.display = "none");
+  });
+}
+init();
+</script>
+</body>
+</html>

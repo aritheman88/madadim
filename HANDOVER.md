@@ -35,7 +35,7 @@ Then the new owner re-checks Settings → Pages → custom domain.
 | `/worldenergy/` | `worldenergy/energy_data.json` (Our World in Data) | `refresh_all.py`, monthly | active |
 | `/lobbyists/` | `lobbyists/lobbyists_data.json` | `refresh_all.py` runs `pipelines/lobbyists/export_lobbyist_data.py` (reads RDS) | active |
 | `/trade/` | `trade/data/*.json` | `trade_refresh.py`, weekly (needs the Lobby99-trade checkout + RDS) | active |
-| `/maya/` | `maya/` | the maya pipeline, weekly | active; its code still lives outside this repo (`MyPythonScripts/maya`) and is still to be moved in under `pipelines/maya/` |
+| `/maya/` | `maya/` | `pipelines/maya/` (MAYA, ISA iXBRL, SEC), weekly; see its README | active. **Never delete `pipelines/maya/data/snapshots/`**: it is the only history for MAYA-only companies. Optional `pipelines/maya/.env` with `SEC_USER_AGENT` |
 | `/gas/` | `gas/gas_data.json`, `gas/benchmarks.json` | `gas/gas_export.py` and `benchmark exports.py`, by hand | **frozen** (2026-12-01): source DB is not part of the handover; data stays as is |
 | `/isi/` | `isi/*.json` | built from a local SQLite of Standards Institute protocols | **frozen** (2026-12-01) |
 
@@ -52,8 +52,9 @@ Then the new owner re-checks Settings → Pages → custom domain.
    ```
    powershell -ExecutionPolicy Bypass -File register_tasks.ps1 -PythonExe C:\path\to\python.exe
    ```
-   This creates `\madadim\madadim data refresh` (5th of each month, 06:00) and
-   `\madadim\madadim trade refresh` (Sundays 07:00). They run only while you are
+   This creates `\madadim\madadim data refresh` (5th of each month, 06:00),
+   `\madadim\madadim trade refresh` (Sundays 07:00) and `\madadim\madadim maya refresh`
+   (Sundays 09:00). They run only while you are
    logged on, catch up a missed run, and log to `logs/`.
 
 **Only one machine may run the scheduled tasks.** Each run commits and pushes to
