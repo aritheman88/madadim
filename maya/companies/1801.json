@@ -552,7 +552,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 8010000.0,
+     "value": -95662000.0,
      "source": "ixbrl"
     }
    ],
@@ -578,7 +578,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": -17417000.0,
+     "value": -121089000.0,
      "source": "ixbrl",
      "derived": true
     },
@@ -1169,9 +1169,12 @@
    "end": "2025-12-31",
    "values": {
     "maya": -105513000.0,
-    "ixbrl": 8010000.0
+    "ixbrl": -95662000.0
    }
   }
+ ],
+ "data_fixes": [
+  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)"
  ],
  "interested_parties": [
   {

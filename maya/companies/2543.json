@@ -2815,7 +2815,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 17035000.0,
+     "value": -17035000.0,
      "source": "sec"
     }
    ],
@@ -2862,7 +2862,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 29791000.0,
+     "value": -4279000.0,
      "source": "maya",
      "derived": true
     }
@@ -4386,6 +4386,9 @@
   }
  },
  "source_conflicts": [],
+ "data_fixes": [
+  "pretax_profit 2025-01-01..2025-12-31: sec sign flipped to match MAYA (17,035,000.0 -> -17,035,000.0)"
+ ],
  "interested_parties": [
   {
    "name": "ארקין משה",

@@ -1342,7 +1342,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 0.027,
+     "value": -0.027,
      "source": "sec"
     }
    ],
@@ -1515,16 +1515,9 @@
    ]
   }
  },
- "source_conflicts": [
-  {
-   "metric": "eps",
-   "start": "2025-01-01",
-   "end": "2025-12-31",
-   "values": {
-    "maya": -0.03,
-    "sec": 0.027
-   }
-  }
+ "source_conflicts": [],
+ "data_fixes": [
+  "eps 2025-01-01..2025-12-31: sec sign flipped to match MAYA (0.027 -> -0.027)"
  ],
  "interested_parties": [
   {

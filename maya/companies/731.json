@@ -779,7 +779,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 3704618000.0,
+     "value": 433386000.0,
      "source": "ixbrl"
     }
    ],
@@ -849,13 +849,13 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 997821000.0,
+     "value": 118286000.0,
      "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 1006406000.0,
+     "value": 103124000.0,
      "source": "ixbrl",
      "derived": true
     },
@@ -874,8 +874,9 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 1154728000.0,
-     "source": "ixbrl"
+     "value": 138833000.0,
+     "source": "maya",
+     "derived": true
     }
    ],
    "ytd": [
@@ -912,7 +913,7 @@
     {
      "period": "2025 9M",
      "end": "2025-09-30",
-     "value": 2698212000.0,
+     "value": 330262000.0,
      "source": "ixbrl"
     },
     {
@@ -924,8 +925,8 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 3163562000.0,
-     "source": "ixbrl"
+     "value": 416871000.0,
+     "source": "maya"
     }
    ]
   },
@@ -956,7 +957,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 215744000.0,
+     "value": 217642000.0,
      "source": "ixbrl"
     }
    ],
@@ -1032,7 +1033,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 50855000.0,
+     "value": 52753000.0,
      "source": "ixbrl",
      "derived": true
     },
@@ -1907,33 +1908,6 @@
  },
  "source_conflicts": [
   {
-   "metric": "gross_profit",
-   "start": "2026-01-01",
-   "end": "2026-09-30",
-   "values": {
-    "maya": 416871000.0,
-    "ixbrl": 3163562000.0
-   }
-  },
-  {
-   "metric": "gross_profit",
-   "start": "2025-01-01",
-   "end": "2025-09-30",
-   "values": {
-    "maya": 330262000.0,
-    "ixbrl": 2698212000.0
-   }
-  },
-  {
-   "metric": "gross_profit",
-   "start": "2025-01-01",
-   "end": "2025-12-31",
-   "values": {
-    "maya": 433386000.0,
-    "ixbrl": 3704618000.0
-   }
-  },
-  {
    "metric": "operating_profit",
    "start": "2026-01-01",
    "end": "2026-09-30",
@@ -1942,6 +1916,15 @@
     "ixbrl": 174204000.0
    }
   }
+ ],
+ "data_fixes": [
+  "suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit",
+  "gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)",
+  "gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (433,386,000, closest to MAYA)",
+  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (217,642,000, closest to MAYA)",
+  "gross_profit 2025-07-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (118,286,000), skipped suspect filing(s)",
+  "gross_profit 2026-01-01..2026-09-30: only suspect filing 2026-01-101239 reports it (3,163,562,000); using MAYA (416,871,000)",
+  "gross_profit 2026-07-01..2026-09-30: only suspect filing 2026-01-101239 reports it (1,154,728,000); dropped (unconfirmed)"
  ],
  "interested_parties": [
   {

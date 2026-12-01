@@ -176,7 +176,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 457031000.0,
+     "value": 459903000.0,
      "source": "ixbrl"
     }
    ],
@@ -226,7 +226,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 457031000.0,
+     "value": 459903000.0,
      "source": "ixbrl"
     },
     {
@@ -527,7 +527,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 296270000.0,
+     "value": 294679000.0,
      "source": "ixbrl"
     }
    ],
@@ -577,7 +577,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 296270000.0,
+     "value": 294679000.0,
      "source": "ixbrl"
     },
     {
@@ -1884,7 +1884,7 @@
     {
      "period": "2025",
      "end": "2025-12-31",
-     "value": 176016000.0,
+     "value": 172510000.0,
      "source": "ixbrl"
     }
    ],
@@ -1979,7 +1979,7 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": 95545000.0,
+     "value": 92039000.0,
      "source": "ixbrl",
      "derived": true
     },
@@ -2067,6 +2067,11 @@
   }
  },
  "source_conflicts": [],
+ "data_fixes": [
+  "current_assets None..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (459,903,000, closest to MAYA)",
+  "noncurrent_liabilities None..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (294,679,000, closest to MAYA)",
+  "operating_cash_flow 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-024736 (172,510,000, closest to MAYA)"
+ ],
  "interested_parties": [
   {
    "name": "אלטשולר שחם",
