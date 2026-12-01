@@ -38,6 +38,12 @@
      "source": "maya"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 674232000.0,
+     "source": "maya"
+    },
+    {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 671156000.0,
@@ -47,6 +53,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 660939000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 661570000.0,
      "source": "maya"
     }
    ],
@@ -73,6 +85,12 @@
      "source": "maya"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 470846000.0,
+     "source": "maya"
+    },
+    {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 461451000.0,
@@ -82,6 +100,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 442958000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 443772000.0,
      "source": "maya"
     }
    ],
@@ -108,6 +132,12 @@
      "source": "maya"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 197544000.0,
+     "source": "maya"
+    },
+    {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 193083000.0,
@@ -117,6 +147,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 199977000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 209329000.0,
      "source": "maya"
     }
    ],
@@ -143,6 +179,12 @@
      "source": "maya"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 320376000.0,
+     "source": "maya"
+    },
+    {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 316542000.0,
@@ -152,6 +194,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 315923000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 303023000.0,
      "source": "maya"
     }
    ],
@@ -178,6 +226,12 @@
      "source": "maya"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 156312000.0,
+     "source": "maya"
+    },
+    {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 161531000.0,
@@ -187,6 +241,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 145039000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 149218000.0,
      "source": "maya"
     }
    ],
@@ -205,7 +265,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 176555000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 142638000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 164884000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -214,9 +296,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 485639000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 298080000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 462964000.0,
      "source": "maya"
     }
    ]
@@ -234,7 +328,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 32048000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 26715000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 35426000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -243,9 +359,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 86445000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 56162000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 91588000.0,
      "source": "maya"
     }
    ]
@@ -263,7 +391,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 10372000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4598000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 12920000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -272,9 +422,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 19163000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 11888000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 24808000.0,
      "source": "maya"
     }
    ]
@@ -292,7 +454,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 6491000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -240000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 8659000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -301,9 +485,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 8720000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 4048000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 12707000.0,
      "source": "maya"
     }
    ]
@@ -321,7 +517,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4840000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -506000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 6561000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -330,9 +548,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4649000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 1456000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 8017000.0,
      "source": "maya"
     }
    ]
@@ -350,7 +580,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4088000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -381000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 5841000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -359,9 +611,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 5083000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 758000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 6599000.0,
      "source": "maya"
     }
    ]
@@ -388,9 +652,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.33,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 0.05,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 0.43,
      "source": "maya"
     }
    ]
@@ -408,7 +684,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -417,8 +715,20 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -15000000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
+     "value": 0.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
      "value": 0.0,
      "source": "maya"
     }
@@ -437,7 +747,29 @@
      "source": "maya"
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 7340000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 11983000.0,
+     "source": "maya",
+     "derived": true
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": -2739000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
     {
      "period": "2025 6M",
@@ -446,9 +778,21 @@
      "source": "maya"
     },
     {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -29396000.0,
+     "source": "maya"
+    },
+    {
      "period": "2026 6M",
      "end": "2026-06-30",
      "value": 23924000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2026 9M",
+     "end": "2026-09-30",
+     "value": 21185000.0,
      "source": "maya"
     }
    ]
@@ -462,7 +806,7 @@
    "security": "גניגר",
    "capital_pct": 28.33,
    "voting_pct": 28.33,
-   "market_cap_m": 21.7,
+   "market_cap_m": 24.1,
    "as_of": "2017-02-20"
   },
   {
@@ -470,7 +814,7 @@
    "security": "גניגר",
    "capital_pct": 15.15,
    "voting_pct": 15.15,
-   "market_cap_m": 11.6,
+   "market_cap_m": 12.9,
    "as_of": "2017-02-16"
   },
   {
@@ -478,7 +822,7 @@
    "security": "גניגר",
    "capital_pct": 13.46,
    "voting_pct": 13.46,
-   "market_cap_m": 10.3,
+   "market_cap_m": 11.4,
    "as_of": "2026-09-30"
   },
   {
@@ -486,7 +830,7 @@
    "security": "גניגר",
    "capital_pct": 12.81,
    "voting_pct": 12.81,
-   "market_cap_m": 9.8,
+   "market_cap_m": 10.9,
    "as_of": "2006-02-16"
   },
   {
@@ -494,7 +838,7 @@
    "security": "גניגר",
    "capital_pct": 11.13,
    "voting_pct": 11.13,
-   "market_cap_m": 8.5,
+   "market_cap_m": 9.4,
    "as_of": "2018-12-31"
   },
   {
@@ -502,7 +846,7 @@
    "security": "גניגר",
    "capital_pct": 0.96,
    "voting_pct": 0.96,
-   "market_cap_m": 0.7,
+   "market_cap_m": 0.8,
    "as_of": "2026-09-30"
   },
   {
@@ -786,5 +1130,5 @@
   }
  ],
  "board_as_of": "2026-10-11",
- "parties_as_of": "2026-11-29"
+ "parties_as_of": "2026-11-30"
 }
