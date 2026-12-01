@@ -10,7 +10,7 @@ README.md. It:
 
   1. Runs each ``fetch_*.py`` / updater script in turn (repo root), plus
      ``worldenergy/owid_energy_export.py``.
-  2. Runs ``../knesset/lobbyists/export_lobbyist_data.py`` to regenerate
+  2. Runs ``pipelines/lobbyists/export_lobbyist_data.py`` to regenerate
      ``lobbyists/lobbyists_data.json`` here from the Postgres registry. The
      registry itself is kept current by the lobbybot repo's ``lobbyist_registry``
      task (12:00/19:00); this script no longer snapshots it, so that only one
@@ -46,7 +46,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
-LOBBY_DIR = REPO.parent / "knesset" / "lobbyists"
+LOBBY_DIR = REPO / "pipelines" / "lobbyists"
 PY = sys.executable  # same interpreter that launched this script
 
 # Under Task Scheduler our stdout is a redirected file with the OS-default

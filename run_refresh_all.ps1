@@ -8,10 +8,13 @@
 #   2 = git commit/push failed
 #   3 = working tree was dirty before the run - nothing done
 
+# -PythonExe: interpreter to use (register_tasks.ps1 passes it). Default: python on PATH.
+param([string]$PythonExe = 'python')
+
 $ErrorActionPreference = 'Continue'
 
-$dir    = 'C:\Users\Ariel\PycharmProjects\MyPythonScripts\cbs'
-$py     = 'C:\Users\Ariel\anaconda3\python.exe'
+$dir    = $PSScriptRoot            # the folder this script sits in
+$py     = $PythonExe
 $logDir = Join-Path $dir 'logs'
 
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null

@@ -12,6 +12,9 @@ already been tried and rejected, and how to extend it. It's written so a fresh s
 Claude) can pick this up without re-deriving context that took real effort to figure out the
 first time.
 
+**Taking over the site?** Read [HANDOVER.md](HANDOVER.md) first: repos involved, how each page
+is updated, machine setup, scheduled tasks. `gas/` and `isi/` are frozen as of 2026-12-01.
+
 ---
 
 ## How the site is built
@@ -196,7 +199,9 @@ Repo-root `.env` (gitignored, never commit it) holds:
 eia_api = ...      # EIA API key (used by "benchmark exports.py")
 usda_key = ...      # USDA MARS API key
 bls_key = ...      # BLS Public Data API key
+DB_NAME / DB_USER / DB_PASSWORD / DB_HOST / DB_PORT   # RDS, for the lobbyist export
 ```
+`.env.example` lists every key.
 Scripts read it with a small hand-rolled parser (`read_env_value()`, duplicated per-script rather
 than adding a `python-dotenv` dependency — see `fetch_yahoo_futures.py` or `fetch_usda_dairy.py`
 for the pattern).
@@ -231,10 +236,10 @@ failed jobs) and pushed to `main`. It refuses to run if the working tree is dirt
 unrelated gets swept in.
 
 **Scheduled:** Windows Task Scheduler task `\madadim\madadim data refresh` runs
-`run_refresh_all.ps1` (wrapper: per-run log in `logs/`, 90-day prune) on the **5th of each month
-at 06:00** — after the month's CBS / Eurostat / BLS releases are out. It's a sibling of the daily
-`\madadim\Lobbyist registry refresh` task (which only touches the Postgres DB, not the site).
-Runs only while the machine is logged on as Ariel; `StartWhenAvailable` catches a missed run.
+`run_refresh_all.ps1 -PythonExe <python>` (wrapper: per-run log in `logs/`, 90-day prune) on the
+**5th of each month at 06:00**, after the month's CBS / Eurostat / BLS releases are out.
+Create it (and the trade task) with `register_tasks.ps1`; see [HANDOVER.md](HANDOVER.md).
+Runs only while the user is logged on; a missed run is caught up.
 
 ### Running the scripts by hand
 
@@ -254,12 +259,13 @@ python fetch_usda_dairy.py          # needs usda_key in .env
 python fetch_bls_food_cpi.py        # needs bls_key in .env
 python worldenergy/owid_energy_export.py   # standalone page, not the main CATALOG
 ```
-`refresh_all.py` additionally runs `../knesset/lobbyists/export_lobbyist_data.py` →
-`lobbyists/lobbyists_data.json`. The registry tables it reads are kept current by
+`refresh_all.py` additionally runs `pipelines/lobbyists/export_lobbyist_data.py` →
+`lobbyists/lobbyists_data.json` (full registry history; the page filters by date range).
+It needs the `DB_*` keys in `.env`. The registry tables it reads are kept current by
 the `lobbyist_registry` task of the lobbybot repo (github.com/aritheman88/lobbybot).
 
 Dependencies across all scripts: `requests`, `openpyxl`, `beautifulsoup4` (`pip install requests
-openpyxl beautifulsoup4`); the lobbyist pipeline also needs `psycopg2`, `pandas`, `python-dotenv`.
+openpyxl beautifulsoup4`); the lobbyist export also needs `psycopg2`, `python-dotenv`.
 No `requirements.txt` exists yet.
 
 Then `git add` the changed `*.json` files (and any script changes), commit, and `git push origin

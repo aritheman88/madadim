@@ -32,7 +32,10 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
-APP = REPO.parent / "trade" / "israel-import-map"
+# The import-map app is its own repo (github.com/aritheman88/Lobby99-trade).
+# TRADE_APP_DIR = its israel-import-map folder; default: a "trade" checkout
+# next to this repo.
+APP = Path(os.environ.get("TRADE_APP_DIR") or REPO.parent / "trade" / "israel-import-map")
 DATA = "trade/data"
 PY = sys.executable
 
