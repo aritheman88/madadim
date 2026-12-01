@@ -49,6 +49,15 @@ header a.back{margin-left:auto;color:var(--accent);font-family:'IBM Plex Mono',m
 .field label{display:block;font-size:.66rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;}
 .field input[type=text]{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:10px 12px;font-family:'IBM Plex Sans Hebrew',sans-serif;font-size:.88rem;border-radius:4px;outline:none;}
 .field input[type=text]:focus{border-color:var(--accent);}
+.dates{display:flex;gap:8px;}
+.dates > div{flex:1;min-width:0;}
+.dates span{display:block;font-size:.66rem;color:var(--muted);margin-bottom:4px;}
+.field input[type=date]{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:8px 8px;font-family:'IBM Plex Mono',monospace;font-size:.8rem;border-radius:4px;outline:none;color-scheme:dark;}
+.field input[type=date]:focus{border-color:var(--accent);}
+.presets{display:flex;gap:6px;flex-wrap:wrap;}
+.presets .clear-btn{flex:1;}
+.legend-line{width:22px;height:0;border-top:2px solid #888;display:inline-block;flex-shrink:0;}
+.legend-line.dashed{border-top-style:dashed;}
 .field .hint{font-size:.68rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-top:6px;line-height:1.5;}
 .clear-btn{padding:8px 10px;min-height:36px;border-radius:4px;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.7rem;margin-top:8px;}
 .clear-btn:hover{color:var(--text);border-color:var(--muted);}
@@ -63,6 +72,8 @@ header a.back{margin-left:auto;color:var(--accent);font-family:'IBM Plex Mono',m
 .node-detail .ndTitle{font-family:'IBM Plex Sans Hebrew',sans-serif;font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:8px;padding-left:24px;}
 .node-detail .ndRow{font-size:.78rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-bottom:4px;}
 .node-detail .ndLobbyists{font-size:.8rem;color:var(--text);margin-top:8px;line-height:1.6;}
+.node-detail ul{list-style:none;margin-top:8px;font-size:.78rem;line-height:1.7;}
+.node-detail li .d{color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:.7rem;margin-right:6px;}
 
 .legend{display:flex;flex-direction:column;gap:8px;}
 .legend-item{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--text);}
@@ -115,7 +126,7 @@ header a.back{margin-left:auto;color:var(--accent);font-family:'IBM Plex Mono',m
   }
   .side.open{transform:translateX(0);}
 
-  .field input[type=text]{font-size:16px;}
+  .field input[type=text],.field input[type=date]{font-size:16px;}
   .side-close{display:block;margin-bottom:4px;}
 
   .node-detail{left:8px;right:8px;bottom:8px;max-height:55%;}
@@ -203,6 +214,21 @@ function checkPassword(){
   <div class="side" id="side">
     <button class="clear-btn side-close" id="sideClose" onclick="closeSidebar()">✕ סגור</button>
     <div class="field">
+      <label>תקופה</label>
+      <div class="dates">
+        <div><span>מתאריך</span><input type="date" id="fromDate" onchange="onDateChange()"></div>
+        <div><span>עד תאריך</span><input type="date" id="toDate" onchange="onDateChange()"></div>
+      </div>
+      <div class="presets">
+        <button class="clear-btn" onclick="setPreset('today')">היום</button>
+        <button class="clear-btn" onclick="setPreset(30)">30 יום</button>
+        <button class="clear-btn" onclick="setPreset(90)">90 יום</button>
+        <button class="clear-btn" onclick="setPreset('all')">כל התקופה</button>
+      </div>
+      <div class="hint" id="dateHint">מציג כל שדלן וכל קשר שדלן–לקוח שהיו רשומים בפנקס בנקודת זמן כלשהי בתקופה.</div>
+    </div>
+
+    <div class="field">
       <label>חיפוש — שם משרד, שדלן (כולל שדלנים במשרד) או לקוח</label>
       <input type="text" id="searchBox" placeholder="לדוגמה: קבינט, מד״א..." dir="rtl" oninput="onSearchInput()">
       <div class="hint">מציג את הצמתים התואמים וכל הקשרים הישירים שלהם. חיפוש שם שדלן פרטני יציג את המשרד בו הוא עובד. שדה ריק מציג את המפה המלאה.</div>
@@ -216,6 +242,8 @@ function checkPassword(){
         <div class="legend-item"><span class="legend-swatch" style="background:#8E44AD;"></span>שדלן עצמאי</div>
         <div class="legend-item"><span class="legend-swatch" style="background:#E74C3C;"></span>לקוח המיוצג ע״י יותר מגורם אחד</div>
         <div class="legend-item"><span class="legend-swatch" style="background:#7F8C8D;"></span>לקוח (גורם מייצג אחד)</div>
+        <div class="legend-item"><span class="legend-line"></span>קשר שהיה בתוקף לאורך כל התקופה</div>
+        <div class="legend-item"><span class="legend-line dashed"></span>קשר שהתחיל או הסתיים בתוך התקופה</div>
       </div>
     </div>
 
@@ -250,7 +278,7 @@ function checkPassword(){
 <script>
 let DATA = null;
 let entityById = new Map();
-let clientByName = new Map();
+let view = null;            // derived for the current period: {edges, entities, clients}
 let network = null;
 let currentEdges = [];
 let searchTimer = null;
@@ -284,17 +312,118 @@ function showNodeDetail(html){
   document.getElementById('nodeDetailBody').innerHTML = html;
   document.getElementById('nodeDetail').classList.add('show');
 }
-function entityDetailHtml(ent){
-  const lobbyistsHtml = (!ent.is_independent && ent.lobbyists && ent.lobbyists.length)
-    ? `<div class="ndLobbyists">שדלנים: ${esc(ent.lobbyists.join(', '))}</div>` : '';
-  return `<div class="ndTitle">${esc(ent.name)}</div>` +
-    `<div class="ndRow">${ent.client_count} לקוחות</div>` +
-    `<div class="ndRow">${ent.is_independent ? 'שדלן עצמאי' : 'משרד/תאגיד'}</div>` +
-    lobbyistsHtml;
+
+// ---- dates ----
+// Periods are [start, end) ISO strings; end = first sample the link was gone (null = active).
+function fmt(iso){ if(!iso) return ''; const [y,m,d] = iso.split('-'); return `${d}/${m}/${y}`; }
+function addDays(iso, n){
+  const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
 }
-function clientDetailHtml(name, cli){
+function overlaps(p, from, to){ return p[0] <= to && (p[1] === null || p[1] > from); }
+function covers(p, from, to){ return p[0] <= from && (p[1] === null || p[1] > to); }
+function periodText(ps){
+  return ps.map(p => p[1] ? `${fmt(p[0])}–${fmt(p[1])}` : `מ-${fmt(p[0])}`).join(', ');
+}
+function getRange(){
+  let from = document.getElementById('fromDate').value || DATA.data_start;
+  let to = document.getElementById('toDate').value || DATA.data_end;
+  if(from > to) [from, to] = [to, from];
+  return { from, to };
+}
+function setPreset(p){
+  const end = DATA.data_end;
+  let from = DATA.data_start;
+  if(p === 'today') from = end;
+  else if(typeof p === 'number') from = addDays(end, -p);
+  if(from < DATA.data_start) from = DATA.data_start;
+  document.getElementById('fromDate').value = from;
+  document.getElementById('toDate').value = end;
+  onDateChange();
+}
+function onDateChange(){
+  closeNodeDetail();
+  computeView();
+  applyFilter();
+}
+
+// Build the entity/client/edge view for the selected period.
+function computeView(){
+  const { from, to } = getRange();
+  const edgeMap = new Map();     // entity|client -> edge
+  DATA.links.forEach(l => {
+    const ps = l.periods.filter(p => overlaps(p, from, to));
+    if(!ps.length) return;
+    const key = l.entity_id + '\u0001' + l.client_name;
+    let ed = edgeMap.get(key);
+    if(!ed){
+      ed = { entity_id: l.entity_id, client_name: l.client_name, rep: new Set(),
+             lobbyists: new Set(), periods: [], full: false };
+      edgeMap.set(key, ed);
+    }
+    if(l.representation_type) ed.rep.add(l.representation_type);
+    ed.lobbyists.add(l.lobbyist);
+    ed.periods.push(...ps);
+    if(ps.some(p => covers(p, from, to))) ed.full = true;
+  });
+  const edges = [...edgeMap.values()].map(ed => {
+    ed.periods.sort((a, b) => a[0] < b[0] ? -1 : 1);
+    // merge overlapping periods (several lobbyists of one firm, same client)
+    const merged = [];
+    ed.periods.forEach(p => {
+      const last = merged[merged.length - 1];
+      if(last && (last[1] === null || last[1] >= p[0])){
+        if(last[1] !== null && (p[1] === null || p[1] > last[1])) last[1] = p[1];
+      } else merged.push([p[0], p[1]]);
+    });
+    ed.periods = merged;
+    if(merged.length === 1 && covers(merged[0], from, to)) ed.full = true;
+    ed.representation_type = ed.rep.has('קבוע') ? 'קבוע' : (ed.rep.has('זמני') ? 'זמני' : '');
+    ed.lobbyists = [...ed.lobbyists].sort();
+    return ed;
+  });
+
+  const entities = new Map();
+  const clients = new Map();
+  edges.forEach(ed => {
+    if(!entities.has(ed.entity_id)) entities.set(ed.entity_id, { clients: new Set(), lobbyists: new Set() });
+    entities.get(ed.entity_id).clients.add(ed.client_name);
+    if(!clients.has(ed.client_name)) clients.set(ed.client_name, new Set());
+    clients.get(ed.client_name).add(ed.entity_id);
+  });
+  // every permit holder at the firm during the period (incl. those without clients)
+  DATA.lobbyists.forEach(l => {
+    const ent = entities.get(l.entity_id);
+    if(ent && l.periods.some(p => overlaps(p, from, to))) ent.lobbyists.add(l.name);
+  });
+  entities.forEach(e => { e.client_count = e.clients.size; e.lobbyists = [...e.lobbyists].sort(); });
+  clients.forEach((set, name) => clients.set(name, { entity_count: set.size }));
+
+  view = { from, to, edges, entities, clients };
+
+  const label = from === to ? `ב-${fmt(from)}` : `${fmt(from)} – ${fmt(to)}`;
+  document.getElementById('genDate').textContent =
+    `${entities.size} גופים מייצגים · ${clients.size} לקוחות · ${label}`;
+}
+
+function entityDetailHtml(id){
+  const ent = entityById.get(id), v = view.entities.get(id);
+  const lobbyistsHtml = (!ent.is_independent && v.lobbyists.length)
+    ? `<div class="ndLobbyists">שדלנים בתקופה: ${esc(v.lobbyists.join(', '))}</div>` : '';
+  const list = view.edges.filter(ed => ed.entity_id === id)
+    .sort((a, b) => a.client_name.localeCompare(b.client_name, 'he'))
+    .map(ed => `<li>${esc(ed.client_name)}<span class="d">${periodText(ed.periods)}</span></li>`).join('');
+  return `<div class="ndTitle">${esc(ent.name)}</div>` +
+    `<div class="ndRow">${v.client_count} לקוחות בתקופה · ${ent.is_independent ? 'שדלן עצמאי' : 'משרד/תאגיד'}</div>` +
+    lobbyistsHtml + `<ul>${list}</ul>`;
+}
+function clientDetailHtml(name){
+  const cli = view.clients.get(name);
+  const list = view.edges.filter(ed => ed.client_name === name)
+    .map(ed => `<li>${esc(entityById.get(ed.entity_id).name)}<span class="d">${periodText(ed.periods)}${ed.representation_type ? ' · ' + ed.representation_type : ''}</span></li>`).join('');
   return `<div class="ndTitle">${esc(name)}</div>` +
-    `<div class="ndRow">מיוצג ע״י ${cli.entity_count} ${cli.entity_count > 1 ? 'גופים' : 'גוף'}</div>`;
+    `<div class="ndRow">מיוצג ע״י ${cli.entity_count} ${cli.entity_count > 1 ? 'גופים' : 'גוף'} בתקופה</div>` +
+    `<ul>${list}</ul>`;
 }
 
 async function init(){
@@ -309,13 +438,20 @@ async function init(){
   }
 
   DATA.entities.forEach(e => entityById.set(e.id, e));
-  DATA.clients.forEach(c => clientByName.set(c.name, c));
 
-  document.getElementById('genDate').textContent =
-    `${DATA.entities.length} גופים מייצגים · ${DATA.clients.length} לקוחות · נתוני ${DATA.snapshot_date}`;
+  ['fromDate', 'toDate'].forEach(id => {
+    const el = document.getElementById(id);
+    el.min = DATA.data_start; el.max = DATA.data_end;
+  });
+  document.getElementById('fromDate').value = DATA.data_start;
+  document.getElementById('toDate').value = DATA.data_end;
+  document.getElementById('dateHint').textContent =
+    `מציג כל קשר שדלן–לקוח שהיה רשום בפנקס בנקודת זמן כלשהי בתקופה. הנתונים מ-${fmt(DATA.data_start)} עד ${fmt(DATA.data_end)}. ` +
+    `התאריכים הם מועדי הדגימה של הפנקס (פעמיים ביום מאז 02/09/2026; בין 04/08 ל-02/09 אין דגימות).`;
   document.getElementById('sideFooter').textContent = `עודכן: ${DATA.generated}`;
 
   document.getElementById('xlsxBtn').disabled = false;
+  computeView();
   applyFilter();
 }
 
@@ -334,23 +470,20 @@ function clearSearch(){
 }
 
 function applyFilter(){
-  if(!DATA) return;
+  if(!view) return;
   const q = document.getElementById('searchBox').value.trim();
   let edgesToShow;
 
   if(!q){
-    edgesToShow = DATA.edges;
+    edgesToShow = view.edges;
   } else {
-    const matchedEntityIds = new Set(
-      DATA.entities.filter(e =>
-        e.name.includes(q) || (e.lobbyists && e.lobbyists.some(l => l.includes(q)))
-      ).map(e => e.id)
-    );
-    const matchedClientNames = new Set(
-      DATA.clients.filter(c => c.name.includes(q)).map(c => c.name)
-    );
-    edgesToShow = DATA.edges.filter(ed =>
-      matchedEntityIds.has(ed.entity_id) || matchedClientNames.has(ed.client_name)
+    const matchedEntityIds = new Set();
+    view.entities.forEach((v, id) => {
+      const e = entityById.get(id);
+      if(e.name.includes(q) || v.lobbyists.some(l => l.includes(q))) matchedEntityIds.add(id);
+    });
+    edgesToShow = view.edges.filter(ed =>
+      matchedEntityIds.has(ed.entity_id) || ed.client_name.includes(q)
     );
   }
 
@@ -365,8 +498,9 @@ function updateStatusBar(q, edgesToShow){
   const emptyEl = document.getElementById('emptyState');
 
   if(edgesToShow.length === 0){
-    setStatus('error', q ? `אין תוצאות עבור "${q}"` : 'אין נתונים');
-    emptyEl.textContent = q ? `אין תוצאות עבור "${q}"` : '';
+    const msg = q ? `אין תוצאות עבור "${q}" בתקופה` : 'אין נתונים בתקופה';
+    setStatus('error', msg);
+    emptyEl.textContent = msg;
   } else {
     const scope = q ? `תוצאות חיפוש עבור "${q}"` : 'המפה המלאה';
     setStatus('ok', `${scope} — ${entityIds.size} גופים · ${clientNames.size} לקוחות · ${edgesToShow.length} קשרים`);
@@ -381,14 +515,14 @@ function buildNodesEdges(edgeList){
   edgeList.forEach(ed => {
     const eId = 'E:' + ed.entity_id;
     if(!added.has(eId)){
-      const ent = entityById.get(ed.entity_id);
+      const ent = entityById.get(ed.entity_id), v = view.entities.get(ed.entity_id);
       nodes.push({
         id: eId,
         label: ent.name,
-        title: `${ent.name}\n${ent.client_count} לקוחות\n${ent.is_independent ? 'שדלן עצמאי' : 'משרד/תאגיד'}${!ent.is_independent && ent.lobbyists && ent.lobbyists.length ? '\nשדלנים: ' + ent.lobbyists.join(', ') : ''}`,
+        title: `${ent.name}\n${v.client_count} לקוחות\n${ent.is_independent ? 'שדלן עצמאי' : 'משרד/תאגיד'}${!ent.is_independent && v.lobbyists.length ? '\nשדלנים: ' + v.lobbyists.join(', ') : ''}`,
         color: ent.is_independent ? '#8E44AD' : '#4C9BE8',
         shape: 'dot',
-        size: 10 + Math.min(ent.client_count, 40),
+        size: 10 + Math.min(v.client_count, 40),
         font: { color: '#e2e8f0', face: 'IBM Plex Sans Hebrew' },
       });
       added.add(eId);
@@ -396,7 +530,7 @@ function buildNodesEdges(edgeList){
 
     const cId = 'C:' + ed.client_name;
     if(!added.has(cId)){
-      const cli = clientByName.get(ed.client_name);
+      const cli = view.clients.get(ed.client_name);
       const isMulti = cli.entity_count > 1;
       nodes.push({
         id: cId,
@@ -416,7 +550,8 @@ function buildNodesEdges(edgeList){
     from: 'E:' + ed.entity_id,
     to: 'C:' + ed.client_name,
     color: { color: '#555555', highlight: '#4ade80' },
-    title: ed.representation_type || '',
+    dashes: !ed.full,
+    title: [ed.representation_type, periodText(ed.periods)].filter(Boolean).join('\n'),
   }));
 
   return { nodes, edgesOut };
@@ -469,13 +604,10 @@ function renderGraph(edgeList){
     if(params.nodes.length){
       const nodeId = params.nodes[0];
       const node = data.nodes.get(nodeId);
-      if(nodeId.startsWith('E:')){
-        showNodeDetail(entityDetailHtml(entityById.get(nodeId.slice(2))));
-      } else {
-        showNodeDetail(clientDetailHtml(node.label, clientByName.get(node.label)));
-      }
+      const html = nodeId.startsWith('E:') ? entityDetailHtml(nodeId.slice(2)) : clientDetailHtml(node.label);
       document.getElementById('searchBox').value = node.label;
       applyFilter();
+      showNodeDetail(html);
     } else {
       closeNodeDetail();
     }
@@ -484,20 +616,24 @@ function renderGraph(edgeList){
 
 function downloadXlsx(){
   if(!currentEdges.length) return;
-  const rows = currentEdges.map(ed => {
+  const rows = [];
+  currentEdges.forEach(ed => {
     const ent = entityById.get(ed.entity_id);
-    return {
+    ed.periods.forEach(p => rows.push({
       'גוף מייצג': ent.name,
       'סוג גוף': ent.is_independent ? 'שדלן עצמאי' : 'משרד/תאגיד',
       'לקוח': ed.client_name,
       'סוג ייצוג': ed.representation_type || '',
-    };
+      'שדלנים': ed.lobbyists.join(', '),
+      'נצפה לראשונה': fmt(p[0]),
+      'נעלם מהפנקס': p[1] ? fmt(p[1]) : 'פעיל',
+    }));
   });
   const ws = XLSX.utils.json_to_sheet(rows);
   const wb = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, ws, 'שדלנים');
   const q = document.getElementById('searchBox').value.trim();
-  const suffix = q ? '_' + q.replace(/[^֐-׿a-zA-Z0-9]+/g, '_') : '_all';
+  const suffix = (q ? '_' + q.replace(/[^֐-׿a-zA-Z0-9]+/g, '_') : '_all') + `_${view.from}_${view.to}`;
   XLSX.writeFile(wb, `lobbyists${suffix}.xlsx`);
 }
 
