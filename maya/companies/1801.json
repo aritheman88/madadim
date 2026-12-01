@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-11-30"
+  "built": "2026-12-01"
  },
  "metrics": {
   "total_assets": {
@@ -578,8 +578,8 @@
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
-     "value": -121089000.0,
-     "source": "ixbrl",
+     "value": -40584000.0,
+     "source": "maya",
      "derived": true
     },
     {
@@ -611,8 +611,8 @@
     {
      "period": "2025 9M",
      "end": "2025-09-30",
-     "value": 25427000.0,
-     "source": "ixbrl"
+     "value": -55078000.0,
+     "source": "maya"
     },
     {
      "period": "2026 6M",
@@ -623,8 +623,8 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 98006000.0,
-     "source": "ixbrl"
+     "value": 21275000.0,
+     "source": "maya"
     }
    ]
   },
@@ -1147,24 +1147,6 @@
  "source_conflicts": [
   {
    "metric": "operating_profit",
-   "start": "2026-01-01",
-   "end": "2026-09-30",
-   "values": {
-    "maya": 21275000.0,
-    "ixbrl": 98006000.0
-   }
-  },
-  {
-   "metric": "operating_profit",
-   "start": "2025-01-01",
-   "end": "2025-09-30",
-   "values": {
-    "maya": -55078000.0,
-    "ixbrl": 25427000.0
-   }
-  },
-  {
-   "metric": "operating_profit",
    "start": "2025-01-01",
    "end": "2025-12-31",
    "values": {
@@ -1174,7 +1156,9 @@
   }
  ],
  "data_fixes": [
-  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)"
+  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)",
+  "operating_profit 2026-01-01..2026-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (98,006,000); using MAYA (21,275,000)",
+  "operating_profit 2025-01-01..2025-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (25,427,000); using MAYA (-55,078,000)"
  ],
  "interested_parties": [
   {
