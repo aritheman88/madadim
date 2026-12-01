@@ -680,5 +680,39 @@
   }
  ],
  "board_as_of": "2026-08-21",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1209014,
+    "isin": "IL0012090143",
+    "symbol": "ארשי.ק5",
+    "name": "אורשי אגח ה",
+    "type": "אג\"ח",
+    "par": 136324000,
+    "market_value_m": 141.0,
+    "price": 103.43,
+    "coupon": 7.05055,
+    "linkage": "לא צמוד",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 136324000,
+   "total_market_value_m": 141.0,
+   "avg_coupon": 7.05055,
+   "avg_years_to_final": 1.08145106091718,
+   "final_redemption_by_year": {
+    "2027": 136324000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 136324000
+   }
+  ]
+ }
 }

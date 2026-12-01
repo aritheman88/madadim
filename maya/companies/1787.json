@@ -742,5 +742,83 @@
   }
  ],
  "board_as_of": "2026-11-14",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1186865,
+    "isin": "IL0011868655",
+    "symbol": "מלרן.ק4",
+    "name": "מלרן אגח ד",
+    "type": "אג\"ח",
+    "par": 50732604,
+    "market_value_m": 52.255,
+    "price": 103.0,
+    "coupon": 7.85,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1212679,
+    "isin": "IL0012126798",
+    "symbol": "מלרן.ק5",
+    "name": "מלרן אגח ה",
+    "type": "אג\"ח",
+    "par": 140926793,
+    "market_value_m": 149.27,
+    "price": 105.92,
+    "coupon": 8.95,
+    "linkage": "לא צמוד",
+    "redemption": "2029-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1219310,
+    "isin": "IL0012193103",
+    "symbol": "מלרן.ק6",
+    "name": "מלרן אגח ו",
+    "type": "אג\"ח",
+    "par": 222981000,
+    "market_value_m": 225.211,
+    "price": 101.1,
+    "coupon": 7.95,
+    "linkage": "לא צמוד",
+    "redemption": "2029-10-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1238617,
+    "isin": "IL0012386178",
+    "symbol": "מלרן.ק7",
+    "name": "מלרן אגח ז",
+    "type": "אג\"ח",
+    "par": 104384000,
+    "market_value_m": 100.282,
+    "price": 96.07,
+    "coupon": 7.66,
+    "linkage": "לא צמוד",
+    "redemption": "2032-09-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 519024397,
+   "total_market_value_m": 527.018,
+   "avg_coupon": 8.153424296064449,
+   "avg_years_to_final": 3.2506391718213683,
+   "final_redemption_by_year": {
+    "2027": 50732604,
+    "2029": 363907793,
+    "2032": 104384000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 519024397
+   }
+  ]
+ }
 }

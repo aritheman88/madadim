@@ -565,5 +565,54 @@
   }
  ],
  "board_as_of": "2026-10-16",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1178797,
+    "isin": "IL0011787970",
+    "symbol": "מישר.ק9",
+    "name": "מישורים אגח ט",
+    "type": "אג\"ח",
+    "par": 177974923,
+    "market_value_m": 199.67,
+    "price": 112.19,
+    "coupon": 3.37,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1212547,
+    "isin": "IL0012125477",
+    "symbol": "מישר.ק10",
+    "name": "מישורים אגח י",
+    "type": "אג\"ח",
+    "par": 221473998,
+    "market_value_m": 214.763,
+    "price": 96.97,
+    "coupon": 5.1,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 399448921,
+   "total_market_value_m": 414.433,
+   "avg_coupon": 4.329196524003128,
+   "avg_years_to_final": 3.191643165497198,
+   "final_redemption_by_year": {
+    "2028": 177974923,
+    "2030": 221473998
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 399448921
+   }
+  ]
+ }
 }

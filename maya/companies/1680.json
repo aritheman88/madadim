@@ -789,5 +789,39 @@
   }
  ],
  "board_as_of": "2026-08-14",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1220540,
+    "isin": "IL0012205402",
+    "symbol": "לסכו.ק2",
+    "name": "לסיכו אגח ב",
+    "type": "אג\"ח",
+    "par": 80000000,
+    "market_value_m": 83.2,
+    "price": 104.0,
+    "coupon": 6.4,
+    "linkage": "לא צמוד",
+    "redemption": "2031-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 80000000,
+   "total_market_value_m": 83.2,
+   "avg_coupon": 6.4,
+   "avg_years_to_final": 4.577686516084873,
+   "final_redemption_by_year": {
+    "2031": 80000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 80000000
+   }
+  ]
+ }
 }

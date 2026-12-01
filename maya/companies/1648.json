@@ -609,5 +609,54 @@
   }
  ],
  "board_as_of": "2024-12-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1224070,
+    "isin": "IL0012240706",
+    "symbol": "קפלן.ק5",
+    "name": "קופרליין אגח ה",
+    "type": "אג\"ח",
+    "par": 164500000,
+    "market_value_m": 163.678,
+    "price": 99.5,
+    "coupon": 6.01616,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1204718,
+    "isin": "IL0012047184",
+    "symbol": "קפלן.ק4",
+    "name": "קופרליין אגח ד",
+    "type": "אג\"ח",
+    "par": 309200580,
+    "market_value_m": 269.005,
+    "price": 87.0,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2030-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 473700580,
+   "total_market_value_m": 432.683,
+   "avg_coupon": 6.984713149390697,
+   "avg_years_to_final": 2.721689715177934,
+   "final_redemption_by_year": {
+    "2028": 164500000,
+    "2030": 309200580
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 473700580
+   }
+  ]
+ }
 }

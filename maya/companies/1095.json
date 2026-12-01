@@ -703,5 +703,69 @@
   }
  ],
  "board_as_of": "2026-11-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1217389,
+    "isin": "IL0012173899",
+    "symbol": "דלקב.ק40",
+    "name": "דלק קב אגח מ",
+    "type": "אג\"ח",
+    "par": 1809857000,
+    "market_value_m": 1926.412,
+    "price": 106.44,
+    "coupon": 5.69,
+    "linkage": "לא צמוד",
+    "redemption": "2033-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1228618,
+    "isin": "IL0012286188",
+    "symbol": "דלקב.ק41",
+    "name": "דלק קב אגח מא",
+    "type": "אג\"ח",
+    "par": 1915945000,
+    "market_value_m": 2012.509,
+    "price": 105.04,
+    "coupon": 5.68,
+    "linkage": "לא צמוד",
+    "redemption": "2035-04-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1238633,
+    "isin": "IL0012386335",
+    "symbol": "דלקב.ק42",
+    "name": "דלק קב אגח מב",
+    "type": "אג\"ח",
+    "par": 1021049000,
+    "market_value_m": 1033.404,
+    "price": 101.21,
+    "coupon": 5.08,
+    "linkage": "לא צמוד",
+    "redemption": "2036-09-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 4746851000,
+   "total_market_value_m": 4972.325,
+   "avg_coupon": 5.55475258229087,
+   "avg_years_to_final": 7.985924076956041,
+   "final_redemption_by_year": {
+    "2033": 1809857000,
+    "2035": 1915945000,
+    "2036": 1021049000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 4746851000
+   }
+  ]
+ }
 }

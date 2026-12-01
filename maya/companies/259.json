@@ -914,5 +914,99 @@
   }
  ],
  "board_as_of": "2026-05-20",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 2590578,
+    "isin": "IL0025905782",
+    "symbol": "בזן.ק12",
+    "name": "בזן אגח יב",
+    "type": "אג\"ח",
+    "par": 871514769,
+    "market_value_m": 888.335,
+    "price": 101.93,
+    "coupon": 5.0,
+    "linkage": "לא צמוד",
+    "redemption": "2029-09-25",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 2590511,
+    "isin": "IL0025905113",
+    "symbol": "בזן.ק10",
+    "name": "בזן אגח י",
+    "type": "אג\"ח",
+    "par": 241905546,
+    "market_value_m": 232.931,
+    "price": 96.29,
+    "coupon": 2.7,
+    "linkage": "לא צמוד",
+    "redemption": "2031-09-25",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1195346,
+    "isin": "IL0011953465",
+    "symbol": "בזן.ק13",
+    "name": "בזן אגח יג",
+    "type": "אג\"ח",
+    "par": 493500000,
+    "market_value_m": 518.323,
+    "price": 105.03,
+    "coupon": 5.75,
+    "linkage": "לא צמוד",
+    "redemption": "2032-09-26",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1211986,
+    "isin": "IL0012119868",
+    "symbol": "בזן.ק15",
+    "name": "בזן אגח טו",
+    "type": "אג\"ח",
+    "par": 657232000,
+    "market_value_m": 689.371,
+    "price": 104.89,
+    "coupon": 5.25,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-25",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1242585,
+    "isin": "IL0012425851",
+    "symbol": "בזן.ק17",
+    "name": "בזן אגח יז",
+    "type": "אג\"ח",
+    "par": 400000000,
+    "market_value_m": 392.64,
+    "price": 98.16,
+    "coupon": 4.05,
+    "linkage": "לא צמוד",
+    "redemption": "2036-09-25",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 2664152315,
+   "total_market_value_m": 2721.6,
+   "avg_coupon": 4.8491265857673005,
+   "avg_years_to_final": 5.900930435502142,
+   "final_redemption_by_year": {
+    "2029": 871514769,
+    "2031": 241905546,
+    "2032": 493500000,
+    "2034": 657232000,
+    "2036": 400000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2664152315
+   }
+  ]
+ }
 }

@@ -614,5 +614,39 @@
   }
  ],
  "board_as_of": "2024-11-27",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1213834,
+    "isin": "IL0012138348",
+    "symbol": "גרסט.ק1",
+    "name": "גרייסטון אגח א",
+    "type": "אג\"ח",
+    "par": 1167261000,
+    "market_value_m": 1145.9,
+    "price": 98.17,
+    "coupon": 6.35,
+    "linkage": "לא צמוד",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 1167261000,
+   "total_market_value_m": 1145.9,
+   "avg_coupon": 6.35,
+   "avg_years_to_final": 3.082819986310746,
+   "final_redemption_by_year": {
+    "2029": 1167261000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1167261000
+   }
+  ]
+ }
 }

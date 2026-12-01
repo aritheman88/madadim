@@ -822,5 +822,69 @@
   }
  ],
  "board_as_of": "2026-07-13",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 5760301,
+    "isin": "IL0057603016",
+    "symbol": "חל.ק14",
+    "name": "חברהלישראלאגח14",
+    "type": "אג\"ח",
+    "par": 650250000,
+    "market_value_m": 644.658,
+    "price": 99.14,
+    "coupon": 2.2,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 5760327,
+    "isin": "IL0057603271",
+    "symbol": "חל.ק15",
+    "name": "חברהלישראלאגח15",
+    "type": "אג\"ח",
+    "par": 600000000,
+    "market_value_m": 584.64,
+    "price": 97.44,
+    "coupon": 2.74,
+    "linkage": "לא צמוד",
+    "redemption": "2030-07-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1250356,
+    "isin": "IL0012503566",
+    "symbol": "חל.ק16",
+    "name": "חברהלישראלאגח16",
+    "type": "אג\"ח",
+    "par": 501368000,
+    "market_value_m": 501.4,
+    "price": 100.0,
+    "coupon": 4.91,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1751618000,
+   "total_market_value_m": 1730.6979999999999,
+   "avg_coupon": 3.1606588194457923,
+   "avg_years_to_final": 4.154613967088072,
+   "final_redemption_by_year": {
+    "2028": 650250000,
+    "2030": 600000000,
+    "2034": 501368000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1751618000
+   }
+  ]
+ }
 }

@@ -655,5 +655,39 @@
   }
  ],
  "board_as_of": "2026-02-08",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1222157,
+    "isin": "IL0012221573",
+    "symbol": "דסטנ.ק1",
+    "name": "דסטיני אגח א",
+    "type": "אג\"ח",
+    "par": 184353740,
+    "market_value_m": 191.046,
+    "price": 103.63,
+    "coupon": 5.19,
+    "linkage": "לא צמוד",
+    "redemption": "2028-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 184353740,
+   "total_market_value_m": 191.046,
+   "avg_coupon": 5.19,
+   "avg_years_to_final": 2.083504449007529,
+   "final_redemption_by_year": {
+    "2028": 184353740
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 184353740
+   }
+  ]
+ }
 }

@@ -448,5 +448,96 @@
   }
  ],
  "board_as_of": "2026-06-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1249457,
+    "isin": "IL0012494576",
+    "symbol": "מיפק.ק5",
+    "name": "מיכל פק אגח ה",
+    "type": "אג\"ח מובנית",
+    "par": 1154000000,
+    "market_value_m": 1161.501,
+    "price": 100.65,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-11-04",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1241942,
+    "isin": "IL0012419425",
+    "symbol": "מיפק.ק1",
+    "name": "מיכל פק אגח א",
+    "type": "אג\"ח מובנית",
+    "par": 4155000000,
+    "market_value_m": 4245.579,
+    "price": 102.18,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2037-02-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1243351,
+    "isin": "IL0012433517",
+    "symbol": "מיפק.ק2",
+    "name": "מיכל פק אגח ב",
+    "type": "אג\"ח מובנית",
+    "par": 1198105000,
+    "market_value_m": 1220.51,
+    "price": 101.87,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2037-02-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1244938,
+    "isin": "IL0012449380",
+    "symbol": "מיפק.ק3",
+    "name": "מיכל פק אגח ג",
+    "type": "אג\"ח מובנית",
+    "par": 600000000,
+    "market_value_m": 609.36,
+    "price": 101.56,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2037-02-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1246347,
+    "isin": "IL0012463472",
+    "symbol": "מיפק.ק4",
+    "name": "מיכל פק אגח ד",
+    "type": "אג\"ח מובנית",
+    "par": 827585000,
+    "market_value_m": 840.826,
+    "price": 101.6,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2037-02-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 7934690000,
+   "total_market_value_m": 8077.776,
+   "avg_coupon": null,
+   "avg_years_to_final": 10.13567715007658,
+   "final_redemption_by_year": {
+    "2036": 1154000000,
+    "2037": 6780690000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 7934690000
+   }
+  ]
+ }
 }

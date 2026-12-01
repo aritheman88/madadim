@@ -1015,5 +1015,111 @@
   }
  ],
  "board_as_of": "2026-09-14",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1236009,
+    "isin": "IL0012360090",
+    "symbol": "יוני.נ2",
+    "name": "יוניברסל מסחרי2",
+    "type": "נייר ערך מסחרי",
+    "par": 282153000,
+    "market_value_m": 290.618,
+    "price": 1030.0,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-02-05",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1160670,
+    "isin": "IL0011606709",
+    "symbol": "יומי.ק3",
+    "name": "יוניברסל אגח ג",
+    "type": "אג\"ח",
+    "par": 137366264,
+    "market_value_m": 161.543,
+    "price": 117.6,
+    "coupon": 1.05,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-08-10",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1172253,
+    "isin": "IL0011722530",
+    "symbol": "יומי.ק4",
+    "name": "יוניברסל אגח ד",
+    "type": "אג\"ח",
+    "par": 171295770,
+    "market_value_m": 167.613,
+    "price": 97.85,
+    "coupon": 2.18,
+    "linkage": "לא צמוד",
+    "redemption": "2029-02-11",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1192608,
+    "isin": "IL0011926081",
+    "symbol": "יומי.ק5",
+    "name": "יוניברסל אגח ה",
+    "type": "אג\"ח",
+    "par": 220851104,
+    "market_value_m": 244.836,
+    "price": 110.86,
+    "coupon": 2.2,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-02-10",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1192616,
+    "isin": "IL0011926164",
+    "symbol": "יומי.ק6",
+    "name": "יוניברסל אגח ו",
+    "type": "אג\"ח",
+    "par": 690519094,
+    "market_value_m": 694.041,
+    "price": 100.51,
+    "coupon": 4.68,
+    "linkage": "לא צמוד",
+    "redemption": "2031-02-10",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1189729,
+    "isin": "IL0011897290",
+    "symbol": "יומי.נ1ל",
+    "name": "יוניברסל נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 400000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 6,
+   "total_par": 1902185232,
+   "total_market_value_m": 1558.651,
+   "avg_coupon": 3.4713518491042614,
+   "avg_years_to_final": 2.8924470349132765,
+   "final_redemption_by_year": {
+    "2027": 419519264,
+    "2029": 171295770,
+    "2031": 911370198
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1902185232
+   }
+  ]
+ }
 }

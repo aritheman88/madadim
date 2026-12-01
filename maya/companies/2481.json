@@ -612,5 +612,39 @@
   }
  ],
  "board_as_of": "2025-09-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1223320,
+    "isin": "IL0012233206",
+    "symbol": "אלמכ.ק1",
+    "name": "אלמוג אגח א",
+    "type": "אג\"ח",
+    "par": 90000000,
+    "market_value_m": 92.034,
+    "price": 102.26,
+    "coupon": 6.07,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 90000000,
+   "total_market_value_m": 92.034,
+   "avg_coupon": 6.07,
+   "avg_years_to_final": 1.5797399041752225,
+   "final_redemption_by_year": {
+    "2028": 90000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 90000000
+   }
+  ]
+ }
 }

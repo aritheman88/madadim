@@ -625,5 +625,53 @@
   }
  ],
  "board_as_of": "2026-03-31",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1223197,
+    "isin": "IL0012231978",
+    "symbol": "רסדר.ק1",
+    "name": "רייסדור אגח א",
+    "type": "אג\"ח",
+    "par": 195158000,
+    "market_value_m": 201.598,
+    "price": 103.3,
+    "coupon": 6.35,
+    "linkage": "לא צמוד",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1237734,
+    "isin": "IL0012377342",
+    "symbol": "רסדר.ק2",
+    "name": "רייסדור אגח ב",
+    "type": "אג\"ח",
+    "par": 314800000,
+    "market_value_m": 322.481,
+    "price": 102.44,
+    "coupon": 4.92,
+    "linkage": "לא צמוד",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 509958000,
+   "total_market_value_m": 524.079,
+   "avg_coupon": 5.4672527933672965,
+   "avg_years_to_final": 3.889347723362995,
+   "final_redemption_by_year": {
+    "2030": 509958000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 509958000
+   }
+  ]
+ }
 }

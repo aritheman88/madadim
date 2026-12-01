@@ -831,5 +831,69 @@
   }
  ],
  "board_as_of": "2025-06-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1234491,
+    "isin": "IL0012344912",
+    "symbol": "אזרט.ק4",
+    "name": "ריט אזורים אגחד",
+    "type": "אג\"ח",
+    "par": 265000000,
+    "market_value_m": 272.182,
+    "price": 102.71,
+    "coupon": 2.59,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1216118,
+    "isin": "IL0012161183",
+    "symbol": "אזרט.ק3",
+    "name": "ריט אזורים אגחג",
+    "type": "אג\"ח",
+    "par": 349918000,
+    "market_value_m": 369.338,
+    "price": 105.55,
+    "coupon": 3.59,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1175769,
+    "isin": "IL0011757692",
+    "symbol": "אזרט.ק1",
+    "name": "ריט אזורים אגחא",
+    "type": "אג\"ח",
+    "par": 298918632,
+    "market_value_m": 329.647,
+    "price": 110.28,
+    "coupon": 0.64,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 913836632,
+   "total_market_value_m": 971.167,
+   "avg_coupon": 2.3350601953982513,
+   "avg_years_to_final": 2.9551284618701876,
+   "final_redemption_by_year": {
+    "2028": 265000000,
+    "2029": 349918000,
+    "2030": 298918632
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 913836632
+   }
+  ]
+ }
 }

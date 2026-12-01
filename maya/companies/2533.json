@@ -467,5 +467,39 @@
   }
  ],
  "board_as_of": "2026-03-12",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1237171,
+    "isin": "IL0012371717",
+    "symbol": "אליס.ק1",
+    "name": "אלעד יואס אגח א",
+    "type": "אג\"ח",
+    "par": 247395000,
+    "market_value_m": 245.812,
+    "price": 99.36,
+    "coupon": 7.75,
+    "linkage": "לא צמוד",
+    "redemption": "2031-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 247395000,
+   "total_market_value_m": 245.812,
+   "avg_coupon": 7.75,
+   "avg_years_to_final": 4.328542094455853,
+   "final_redemption_by_year": {
+    "2031": 247395000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 247395000
+   }
+  ]
+ }
 }

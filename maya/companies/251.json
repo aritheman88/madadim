@@ -686,5 +686,141 @@
   }
  ],
  "board_as_of": "2026-11-23",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 2510204,
+    "isin": "IL0025102042",
+    "symbol": "אשנכ.ק10",
+    "name": "אשטרום נכ אגח10",
+    "type": "אג\"ח",
+    "par": 143776499,
+    "market_value_m": 176.083,
+    "price": 122.47,
+    "coupon": 3.34,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-01-02",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 2510238,
+    "isin": "IL0025102380",
+    "symbol": "אשנכ.ק11",
+    "name": "אשטרום נכ אגח11",
+    "type": "אג\"ח",
+    "par": 234000000,
+    "market_value_m": 277.969,
+    "price": 118.79,
+    "coupon": 1.83,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-10-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 2510279,
+    "isin": "IL0025102794",
+    "symbol": "אשנכ.ק12",
+    "name": "אשטרום נכ אגח12",
+    "type": "אג\"ח",
+    "par": 483995400,
+    "market_value_m": 571.695,
+    "price": 118.12,
+    "coupon": 1.53,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 2510170,
+    "isin": "IL0025101705",
+    "symbol": "אשנכ.ק9",
+    "name": "אשטרום נכ אגח 9",
+    "type": "אג\"ח",
+    "par": 226927739,
+    "market_value_m": 232.238,
+    "price": 102.34,
+    "coupon": 5.01,
+    "linkage": "לא צמוד",
+    "redemption": "2029-10-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 2510303,
+    "isin": "IL0025103032",
+    "symbol": "אשנכ.ק13",
+    "name": "אשטרום נכ אגח13",
+    "type": "אג\"ח",
+    "par": 373500000,
+    "market_value_m": 420.15,
+    "price": 112.49,
+    "coupon": 1.3,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1201896,
+    "isin": "IL0012018961",
+    "symbol": "אשנכ.ק14",
+    "name": "אשטרום נכ אגח14",
+    "type": "אג\"ח",
+    "par": 659689000,
+    "market_value_m": 739.05,
+    "price": 112.03,
+    "coupon": 3.68,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247493,
+    "isin": "IL0012474933",
+    "symbol": "אשנכ.ק15",
+    "name": "אשטרום נכ אגח15",
+    "type": "אג\"ח",
+    "par": 391550000,
+    "market_value_m": 391.55,
+    "price": 100.0,
+    "coupon": 4.8,
+    "linkage": "לא צמוד",
+    "redemption": "2036-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1243716,
+    "isin": "IL0012437161",
+    "symbol": "אשנכ.נמ1",
+    "name": "אשטרום נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 100000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 8,
+   "total_par": 2613438638,
+   "total_market_value_m": 2808.735,
+   "avg_coupon": 3.015191955145714,
+   "avg_years_to_final": 5.030497920460716,
+   "final_redemption_by_year": {
+    "2028": 377776499,
+    "2029": 710923139,
+    "2030": 373500000,
+    "2034": 659689000,
+    "2036": 391550000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2613438638
+   }
+  ]
+ }
 }

@@ -614,5 +614,69 @@
   }
  ],
  "board_as_of": "2026-01-25",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1210483,
+    "isin": "IL0012104837",
+    "symbol": "גסאפ.ק2",
+    "name": "ג'י.אס.אי אגח ב",
+    "type": "אג\"ח מובנית",
+    "par": 2200000000,
+    "market_value_m": 2441.56,
+    "price": 110.98,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2032-08-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1200922,
+    "isin": "IL0012009226",
+    "symbol": "גסאפ.ק1",
+    "name": "ג'י.אס.אי אגח א",
+    "type": "אג\"ח מובנית",
+    "par": 2025839000,
+    "market_value_m": 2340.047,
+    "price": 115.51,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2033-11-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1226117,
+    "isin": "IL0012261173",
+    "symbol": "גסאפ.ק3",
+    "name": "ג'י.אס.אי אגח ג",
+    "type": "אג\"ח מובנית",
+    "par": 366812000,
+    "market_value_m": 391.572,
+    "price": 106.75,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-07-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 4592651000,
+   "total_market_value_m": 5173.179,
+   "avg_coupon": null,
+   "avg_years_to_final": 6.532634516513611,
+   "final_redemption_by_year": {
+    "2032": 2200000000,
+    "2033": 2025839000,
+    "2035": 366812000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 4592651000
+   }
+  ]
+ }
 }

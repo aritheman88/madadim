@@ -3341,6 +3341,890 @@
      "source": "maya"
     }
    ]
+  },
+  "financial_debt": {
+   "label_he": "חוב פיננסי (ללא חכירות)",
+   "label_en": "Financial debt (excl. leases)",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2016",
+     "end": "2016-12-31",
+     "value": 3552000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017",
+     "end": "2017-12-31",
+     "value": 3968000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": 1140000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 1492000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 548000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 3786000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 34818444.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 14996000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 10181000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 9923000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2016-Q4",
+     "end": "2016-12-31",
+     "value": 3552000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017-Q4",
+     "end": "2017-12-31",
+     "value": 3968000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": 1140000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 1492000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q3",
+     "end": "2020-09-30",
+     "value": 370000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 548000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 66000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 52000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 3786000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 20021000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 19634000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 18518.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 34818444.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q1",
+     "end": "2023-03-31",
+     "value": 16341710.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 40262000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q3",
+     "end": "2023-09-30",
+     "value": 15989000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 14996000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q1",
+     "end": "2024-03-31",
+     "value": 12980000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 12610000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q3",
+     "end": "2024-09-30",
+     "value": 9480000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 10181000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 12950000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 9850000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 10585000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 9923000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": 28000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 3981000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 3593000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 3160000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 2177000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 7438000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 11062000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 11561000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": 28000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 3981000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q3",
+     "end": "2020-09-30",
+     "value": 3589000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 3593000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 3401000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 3283000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 3160000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 3056000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 2492000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 2414.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 2177000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q1",
+     "end": "2023-03-31",
+     "value": 4992000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 4972000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q3",
+     "end": "2023-09-30",
+     "value": 4717.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 7438000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q1",
+     "end": "2024-03-31",
+     "value": 8745000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 8559000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q3",
+     "end": "2024-09-30",
+     "value": 11160000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 11062000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 11098000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 11415000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 11470000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 11561000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2014",
+     "end": "2014-12-31",
+     "value": 14546000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2015",
+     "end": "2015-12-31",
+     "value": 5047000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2016",
+     "end": "2016-12-31",
+     "value": 9968000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017",
+     "end": "2017-12-31",
+     "value": 12681000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": 18093000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 42662000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 70197000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 18587000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 34258000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 55641000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 78435000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 75469000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2014-Q4",
+     "end": "2014-12-31",
+     "value": 14546000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2015-Q4",
+     "end": "2015-12-31",
+     "value": 5047000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2016-Q4",
+     "end": "2016-12-31",
+     "value": 9968000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017-Q4",
+     "end": "2017-12-31",
+     "value": 12681000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": 18093000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 42662000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q3",
+     "end": "2020-09-30",
+     "value": 52487000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 70197000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 68416000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 99840000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 18587000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 21967000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 29933000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 31252.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 34258000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q1",
+     "end": "2023-03-31",
+     "value": 27121.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 21788000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q3",
+     "end": "2023-09-30",
+     "value": 52603000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 55641000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q1",
+     "end": "2024-03-31",
+     "value": 48194000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": 56547000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q3",
+     "end": "2024-09-30",
+     "value": 72001000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 78435000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 76250000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 65985000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 71997000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 75469000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "net_debt": {
+   "label_he": "חוב פיננסי נטו",
+   "label_en": "Net financial debt",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2016",
+     "end": "2016-12-31",
+     "value": -6416000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017",
+     "end": "2017-12-31",
+     "value": -8713000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": -16953000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": -41170000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": -69649000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": -14801000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 560444.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": -40645000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": -68254000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -65546000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2016-Q4",
+     "end": "2016-12-31",
+     "value": -6416000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2017-Q4",
+     "end": "2017-12-31",
+     "value": -8713000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": -16953000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": -41170000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q3",
+     "end": "2020-09-30",
+     "value": -52117000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": -69649000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": -68350000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": -99788000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": -14801000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": -1946000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": -10299000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": -12734.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 560444.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q1",
+     "end": "2023-03-31",
+     "value": 16314589.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q2",
+     "end": "2023-06-30",
+     "value": 18474000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q3",
+     "end": "2023-09-30",
+     "value": -36614000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": -40645000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q1",
+     "end": "2024-03-31",
+     "value": -35214000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q2",
+     "end": "2024-06-30",
+     "value": -43937000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q3",
+     "end": "2024-09-30",
+     "value": -62521000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": -68254000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": -63300000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": -56135000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": -61412000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -65546000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [],
@@ -3405,5 +4289,6 @@
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": null
 }

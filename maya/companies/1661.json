@@ -636,5 +636,69 @@
   }
  ],
  "board_as_of": "2025-11-12",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1141852,
+    "isin": "IL0011418527",
+    "symbol": "פתאר.ק3",
+    "name": "פתאל אירו אגח ג",
+    "type": "אג\"ח",
+    "par": 204850366,
+    "market_value_m": 203.724,
+    "price": 99.45,
+    "coupon": 2.65,
+    "linkage": "לא צמוד",
+    "redemption": "2027-08-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1198886,
+    "isin": "IL0011988867",
+    "symbol": "פתאר.ק5",
+    "name": "פתאל אירו אגח ה",
+    "type": "אג\"ח",
+    "par": 416852000,
+    "market_value_m": 438.653,
+    "price": 105.23,
+    "coupon": 6.37,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1219286,
+    "isin": "IL0012192865",
+    "symbol": "פתאר.ק6",
+    "name": "פתאל אירו אגח ו",
+    "type": "אג\"ח",
+    "par": 699093000,
+    "market_value_m": 726.008,
+    "price": 103.85,
+    "coupon": 5.59,
+    "linkage": "לא צמוד",
+    "redemption": "2034-10-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1320795366,
+   "total_market_value_m": 1368.385,
+   "avg_coupon": 5.380190423760163,
+   "avg_years_to_final": 5.076309507633705,
+   "final_redemption_by_year": {
+    "2027": 204850366,
+    "2029": 416852000,
+    "2034": 699093000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1320795366
+   }
+  ]
+ }
 }

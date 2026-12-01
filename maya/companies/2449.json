@@ -671,5 +671,39 @@
   }
  ],
  "board_as_of": "2026-11-23",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1214626,
+    "isin": "IL0012146267",
+    "symbol": "מייט.ק1",
+    "name": "מיי טאון אגח א",
+    "type": "אג\"ח",
+    "par": 52700000,
+    "market_value_m": 48.837,
+    "price": 92.67,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2028-10-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 52700000,
+   "total_market_value_m": 48.837,
+   "avg_coupon": 7.5,
+   "avg_years_to_final": 1.834360027378508,
+   "final_redemption_by_year": {
+    "2028": 52700000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 52700000
+   }
+  ]
+ }
 }

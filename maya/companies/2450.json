@@ -706,5 +706,39 @@
   }
  ],
  "board_as_of": "2025-01-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1212455,
+    "isin": "IL0012124553",
+    "symbol": "בלדי.ק1",
+    "name": "בלדי אגח 1",
+    "type": "אג\"ח",
+    "par": 300000000,
+    "market_value_m": 329.91,
+    "price": 109.97,
+    "coupon": 4.25,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 300000000,
+   "total_market_value_m": 329.91,
+   "avg_coupon": 4.25,
+   "avg_years_to_final": 3.0855578370978782,
+   "final_redemption_by_year": {
+    "2030": 300000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 300000000
+   }
+  ]
+ }
 }

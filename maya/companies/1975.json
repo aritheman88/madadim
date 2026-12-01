@@ -1800,6 +1800,172 @@
      "source": "maya"
     }
    ]
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 2857000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 100811000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 54171000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 28587000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 13488000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4028000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 2857000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 100811000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 54171000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 28587000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q3",
+     "end": "2024-09-30",
+     "value": 18788000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 13488000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 6904000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 6604000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4008000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4028000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 381000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 1742000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 2008000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 2030000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 381000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 1742000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 2008000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 2030000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [
@@ -1919,5 +2085,39 @@
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1207489,
+    "isin": "IL0012074899",
+    "symbol": "ארב.ה1",
+    "name": "ארבה אג א",
+    "type": "אג\"ח להמרה",
+    "par": 88300973,
+    "market_value_m": 80.354,
+    "price": 91.0,
+    "coupon": 4.533,
+    "linkage": "דולר",
+    "redemption": "2028-05-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 88300973,
+   "total_market_value_m": 80.354,
+   "avg_coupon": 4.533,
+   "avg_years_to_final": 1.4948665297741273,
+   "final_redemption_by_year": {
+    "2028": 88300973
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 88300973
+   }
+  ]
+ }
 }

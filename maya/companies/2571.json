@@ -615,5 +615,39 @@
   }
  ],
  "board_as_of": "2026-06-03",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1242932,
+    "isin": "IL0012429325",
+    "symbol": "ילסט.ק1",
+    "name": "יילוסטון אגח א",
+    "type": "אג\"ח",
+    "par": 600000000,
+    "market_value_m": 603.72,
+    "price": 100.62,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 600000000,
+   "total_market_value_m": 603.72,
+   "avg_coupon": 7.5,
+   "avg_years_to_final": 3.578370978781656,
+   "final_redemption_by_year": {
+    "2030": 600000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 600000000
+   }
+  ]
+ }
 }

@@ -914,5 +914,97 @@
   }
  ],
  "board_as_of": "2026-04-12",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1138973,
+    "isin": "IL0011389736",
+    "symbol": "סלענד.ק3",
+    "name": "סלע נדלן אגח ג",
+    "type": "אג\"ח",
+    "par": 858819414,
+    "market_value_m": 1029.982,
+    "price": 117.0,
+    "coupon": 1.96,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-04-13",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1167147,
+    "isin": "IL0011671471",
+    "symbol": "סלענד.ק4",
+    "name": "סלע נדלן אגח ד",
+    "type": "אג\"ח",
+    "par": 1102771354,
+    "market_value_m": 1255.064,
+    "price": 113.81,
+    "coupon": 1.58,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2033-03-27",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1205087,
+    "isin": "IL0012050873",
+    "symbol": "סלענד.ק5",
+    "name": "סלע נדלן אגח ה",
+    "type": "אג\"ח",
+    "par": 1067512955,
+    "market_value_m": 1150.672,
+    "price": 107.79,
+    "coupon": 3.0,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2037-04-10",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1157189,
+    "isin": "IL0011571895",
+    "symbol": "סלענ.נמ1",
+    "name": "סלע נדלן נעמ1_ל",
+    "type": "נייר ערך מסחרי",
+    "par": 120000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   },
+   {
+    "id": 1203975,
+    "isin": "IL0012039751",
+    "symbol": "סלענ.נמ2",
+    "name": "סלע נדלן נעמ2-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 130000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 3279103723,
+   "total_market_value_m": 3435.718,
+   "avg_coupon": 2.188173222802513,
+   "avg_years_to_final": 6.621248463256937,
+   "final_redemption_by_year": {
+    "2029": 858819414,
+    "2033": 1102771354,
+    "2037": 1067512955
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3279103723
+   }
+  ]
+ }
 }

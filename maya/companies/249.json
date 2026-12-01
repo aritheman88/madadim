@@ -1202,6 +1202,385 @@
      "source": "ixbrl"
     }
    ]
+  },
+  "loans": {
+   "label_he": "הלוואות ואשראי",
+   "label_en": "Loans and credit",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 3973000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4215000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 3973000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 3768000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 4131000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3843000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4215000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q1",
+     "end": "2026-03-31",
+     "value": 2065000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 2247000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2090000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "financial_debt": {
+   "label_he": "חוב פיננסי (ללא חכירות)",
+   "label_en": "Financial debt (excl. leases)",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 3973000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4215000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 3973000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 3768000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 4131000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 3843000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4215000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q1",
+     "end": "2026-03-31",
+     "value": 2065000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 2247000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 2090000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 15770000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 12626000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 15770000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 15380000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 14719000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 13214000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 12626000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q1",
+     "end": "2026-03-31",
+     "value": 12073000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 11222000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 11504000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 21638000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 9825000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 7167000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 8113000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 21638000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 9825000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 7167000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": 6099000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": 11937000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 5891000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 8113000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q1",
+     "end": "2026-03-31",
+     "value": 9751000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": 8462000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 12788000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "net_debt": {
+   "label_he": "חוב פיננסי נטו",
+   "label_en": "Net financial debt",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": -3489000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -3898000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": -3489000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q1",
+     "end": "2025-03-31",
+     "value": -2331000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q2",
+     "end": "2025-06-30",
+     "value": -8232000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": -2048000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -3898000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q1",
+     "end": "2026-03-31",
+     "value": -8149000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q2",
+     "end": "2026-06-30",
+     "value": -6822000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": -10698000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [
@@ -1507,5 +1886,6 @@
   }
  ],
  "board_as_of": "2025-07-02",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": null
 }

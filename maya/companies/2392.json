@@ -622,5 +622,54 @@
   }
  ],
  "board_as_of": "2026-10-14",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1191170,
+    "isin": "IL0011911703",
+    "symbol": "רייק.ק1",
+    "name": "רייק אספן אגח א",
+    "type": "אג\"ח",
+    "par": 57499750,
+    "market_value_m": 58.765,
+    "price": 102.2,
+    "coupon": 8.4288,
+    "linkage": "לא צמוד",
+    "redemption": "2027-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1226984,
+    "isin": "IL0012269846",
+    "symbol": "רייק.ק2",
+    "name": "רייק אספן אגח ב",
+    "type": "אג\"ח",
+    "par": 59762000,
+    "market_value_m": 54.377,
+    "price": 90.99,
+    "coupon": 7.9,
+    "linkage": "לא צמוד",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 117261750,
+   "total_market_value_m": 113.142,
+   "avg_coupon": 8.159299113308474,
+   "avg_years_to_final": 1.7322492314637183,
+   "final_redemption_by_year": {
+    "2027": 57499750,
+    "2029": 59762000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 117261750
+   }
+  ]
+ }
 }

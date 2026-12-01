@@ -749,5 +749,39 @@
   }
  ],
  "board_as_of": "2026-08-30",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1243468,
+    "isin": "IL0012434689",
+    "symbol": "רמא.ק1",
+    "name": "רם מוג אר אגח א",
+    "type": "אג\"ח",
+    "par": 76000000,
+    "market_value_m": 76.927,
+    "price": 101.22,
+    "coupon": 6.95,
+    "linkage": "לא צמוד",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 76000000,
+   "total_market_value_m": 76.927,
+   "avg_coupon": 6.95,
+   "avg_years_to_final": 3.578370978781656,
+   "final_redemption_by_year": {
+    "2030": 76000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 76000000
+   }
+  ]
+ }
 }

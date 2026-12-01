@@ -667,5 +667,67 @@
   }
  ],
  "board_as_of": "2026-09-02",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1223999,
+    "isin": "IL0012239997",
+    "symbol": "פננס.ק4",
+    "name": "פנינסולה אגח ד",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 203.62,
+    "price": 101.81,
+    "coupon": 5.4,
+    "linkage": "לא צמוד",
+    "redemption": "2029-04-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 3330255,
+    "isin": "IL0033302550",
+    "symbol": "פנינ.נמ2",
+    "name": "פנינסולה.נמ2-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 100000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   },
+   {
+    "id": 1209030,
+    "isin": "IL0012090309",
+    "symbol": "פנינ.נמ4",
+    "name": "פנינסולה.נמ4-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 200000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 500000000,
+   "total_market_value_m": 203.62,
+   "avg_coupon": 5.4,
+   "avg_years_to_final": 2.3326488706365502,
+   "final_redemption_by_year": {
+    "2029": 200000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 500000000
+   }
+  ]
+ }
 }

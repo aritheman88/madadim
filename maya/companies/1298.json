@@ -727,5 +727,39 @@
   }
  ],
  "board_as_of": "2026-05-04",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1183714,
+    "isin": "IL0011837148",
+    "symbol": "נקסט.ק3",
+    "name": "נקסטקום אגח ג",
+    "type": "אג\"ח",
+    "par": 49700000,
+    "market_value_m": 49.203,
+    "price": 99.0,
+    "coupon": 3.5,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 49700000,
+   "total_market_value_m": 49.203,
+   "avg_coupon": 3.5,
+   "avg_years_to_final": 1.5797399041752223,
+   "final_redemption_by_year": {
+    "2028": 49700000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 49700000
+   }
+  ]
+ }
 }

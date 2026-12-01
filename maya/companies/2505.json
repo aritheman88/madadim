@@ -905,5 +905,39 @@
   }
  ],
  "board_as_of": "2025-11-27",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1228535,
+    "isin": "IL0012285354",
+    "symbol": "פקהל.ק1",
+    "name": "פיקהיל אגח א",
+    "type": "אג\"ח",
+    "par": 863451000,
+    "market_value_m": 820.106,
+    "price": 94.98,
+    "coupon": 6.34,
+    "linkage": "לא צמוד",
+    "redemption": "2031-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 863451000,
+   "total_market_value_m": 820.106,
+   "avg_coupon": 6.34,
+   "avg_years_to_final": 4.328542094455853,
+   "final_redemption_by_year": {
+    "2031": 863451000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 863451000
+   }
+  ]
+ }
 }

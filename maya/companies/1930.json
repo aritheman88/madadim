@@ -782,5 +782,54 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1198571,
+    "isin": "IL0011985715",
+    "symbol": "שובא.ק1",
+    "name": "שוב אנרגיה אגחא",
+    "type": "אג\"ח",
+    "par": 600000000,
+    "market_value_m": 658.98,
+    "price": 109.83,
+    "coupon": 6.77,
+    "linkage": "לא צמוד",
+    "redemption": "2034-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229046,
+    "isin": "IL0012290461",
+    "symbol": "שובא.ק2",
+    "name": "שוב אנרגיה אגחב",
+    "type": "אג\"ח",
+    "par": 575180270,
+    "market_value_m": 599.05,
+    "price": 104.15,
+    "coupon": 5.66,
+    "linkage": "לא צמוד",
+    "redemption": "2037-09-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 1175180270,
+   "total_market_value_m": 1258.03,
+   "avg_coupon": 6.226721563492553,
+   "avg_years_to_final": 9.170307348590924,
+   "final_redemption_by_year": {
+    "2034": 600000000,
+    "2037": 575180270
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1175180270
+   }
+  ]
+ }
 }

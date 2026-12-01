@@ -645,6 +645,100 @@
      "source": "maya"
     }
    ]
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 644000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 1406000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 644000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 1406000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": 9416000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 12592000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 35137000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 124412000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": 9416000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 12592000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 35137000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 124412000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [],
@@ -1090,5 +1184,6 @@
   }
  ],
  "board_as_of": "2026-03-30",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": null
 }

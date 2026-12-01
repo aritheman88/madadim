@@ -606,5 +606,39 @@
   }
  ],
  "board_as_of": "2025-08-21",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1222116,
+    "isin": "IL0012221169",
+    "symbol": "נארב.ק1",
+    "name": "נץ יואסאי אגח א",
+    "type": "אג\"ח",
+    "par": 360000000,
+    "market_value_m": 336.636,
+    "price": 93.51,
+    "coupon": 6.97,
+    "linkage": "לא צמוד",
+    "redemption": "2031-06-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 360000000,
+   "total_market_value_m": 336.636,
+   "avg_coupon": 6.97,
+   "avg_years_to_final": 4.498288843258043,
+   "final_redemption_by_year": {
+    "2031": 360000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 360000000
+   }
+  ]
+ }
 }

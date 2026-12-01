@@ -951,5 +951,98 @@
   }
  ],
  "board_as_of": "2026-11-10",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1136753,
+    "isin": "IL0011367534",
+    "symbol": "ריט1.ק5",
+    "name": "ריט 1 אגח ה",
+    "type": "אג\"ח",
+    "par": 481276509,
+    "market_value_m": 593.414,
+    "price": 123.3,
+    "coupon": 4.0,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-09-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1138544,
+    "isin": "IL0011385445",
+    "symbol": "ריט1.ק6",
+    "name": "ריט 1 אגח ו",
+    "type": "אג\"ח",
+    "par": 615078203,
+    "market_value_m": 773.215,
+    "price": 125.71,
+    "coupon": 3.5,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-09-21",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1171271,
+    "isin": "IL0011712713",
+    "symbol": "ריט1.ק7",
+    "name": "ריט 1 אגח ז",
+    "type": "אג\"ח",
+    "par": 1349485575,
+    "market_value_m": 1608.857,
+    "price": 119.22,
+    "coupon": 2.5,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2034-09-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1224096,
+    "isin": "IL0012240961",
+    "symbol": "ריט1.ק8",
+    "name": "ריט 1 אגח ח",
+    "type": "אג\"ח",
+    "par": 1000508000,
+    "market_value_m": 1105.061,
+    "price": 110.45,
+    "coupon": 4.0,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2038-09-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1156553,
+    "isin": "IL0011565533",
+    "symbol": "ריט.נ5-ל",
+    "name": "ריט 1 נעמ ה-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 450000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 3896348287,
+   "total_market_value_m": 4080.547,
+   "avg_coupon": 3.323409223381258,
+   "avg_years_to_final": 7.591363956718393,
+   "final_redemption_by_year": {
+    "2028": 481276509,
+    "2031": 615078203,
+    "2034": 1349485575,
+    "2038": 1000508000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3896348287
+   }
+  ]
+ }
 }

@@ -730,5 +730,54 @@
   }
  ],
  "board_as_of": "2026-11-23",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1233634,
+    "isin": "IL0012336348",
+    "symbol": "קגבא.ק2",
+    "name": "גבאי קב אגח ב",
+    "type": "אג\"ח",
+    "par": 395500000,
+    "market_value_m": 402.935,
+    "price": 101.88,
+    "coupon": 5.43,
+    "linkage": "לא צמוד",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1224013,
+    "isin": "IL0012240136",
+    "symbol": "קגבא.ק1",
+    "name": "גבאי קב אגח א",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 193.6,
+    "price": 96.8,
+    "coupon": 7.35,
+    "linkage": "לא צמוד",
+    "redemption": "2030-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 595500000,
+   "total_market_value_m": 596.535,
+   "avg_coupon": 6.074836272040303,
+   "avg_years_to_final": 3.1655761813877867,
+   "final_redemption_by_year": {
+    "2029": 395500000,
+    "2030": 200000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 595500000
+   }
+  ]
+ }
 }

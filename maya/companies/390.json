@@ -1345,6 +1345,456 @@
      "source": "maya"
     }
    ]
+  },
+  "bonds": {
+   "label_he": "אגרות חוב",
+   "label_en": "Bonds",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 11211608000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 12522792000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 11211608000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 11268705000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 11564201000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 11148844000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 12522792000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 12596813000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 13140258000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 13268081000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "loans": {
+   "label_he": "הלוואות ואשראי",
+   "label_en": "Loans and credit",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 2393959000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 3590686000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 2393959000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 2685734000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 2728385000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 4109098000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 3590686000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 3721455000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 3920711000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 3454690000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "financial_debt": {
+   "label_he": "חוב פיננסי (ללא חכירות)",
+   "label_en": "Financial debt (excl. leases)",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 13605567000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 16113478000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 13605567000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 13954439000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 14292586000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 15257942000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 16113478000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 16318268000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 17060969000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 16722771000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 227528000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 383810000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 227528000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 257877000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 304688000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 326760000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 383810000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 421565000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 435901000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 425044000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2018",
+     "end": "2018-12-31",
+     "value": 1014115000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 771749000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 2214781000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 1163289000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2018-Q4",
+     "end": "2018-12-31",
+     "value": 1014115000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 771749000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 2214781000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 1658123000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 1962185000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 613041000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 1163289000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 1575990000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 1615636000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 1276252000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
+  "net_debt": {
+   "label_he": "חוב פיננסי נטו",
+   "label_en": "Net financial debt",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 11390786000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 14950189000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 11390786000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q1",
+     "end": "2021-03-31",
+     "value": 12296316000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q2",
+     "end": "2021-06-30",
+     "value": 12330401000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 14644901000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 14950189000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 14742278000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 15445333000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 15446519000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [],
@@ -1855,5 +2305,140 @@
   }
  ],
  "board_as_of": "2025-10-22",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 3900354,
+    "isin": "IL0039003541",
+    "symbol": "אלחץ.ק9",
+    "name": "אלוני חץ אגח ט",
+    "type": "אג\"ח",
+    "par": 155864273,
+    "market_value_m": 160.306,
+    "price": 102.85,
+    "coupon": 3.85,
+    "linkage": "לא צמוד",
+    "redemption": "2027-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 3900362,
+    "isin": "IL0039003624",
+    "symbol": "אלחץ.ק10",
+    "name": "אלוני חץ אגח י",
+    "type": "אג\"ח",
+    "par": 200054745,
+    "market_value_m": 200.235,
+    "price": 100.09,
+    "coupon": 5.5,
+    "linkage": "לא צמוד",
+    "redemption": "2027-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 3900487,
+    "isin": "IL0039004879",
+    "symbol": "אלחץ.ק11",
+    "name": "אלוני חץ אגח יא",
+    "type": "אג\"ח משלם במניות",
+    "par": 160745600,
+    "market_value_m": 156.213,
+    "price": 97.18,
+    "coupon": 2.66,
+    "linkage": "לא צמוד",
+    "redemption": "2031-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 3900495,
+    "isin": "IL0039004952",
+    "symbol": "אלחץ.ק12",
+    "name": "אלוני חץ אגח יב",
+    "type": "אג\"ח",
+    "par": 2054942764,
+    "market_value_m": 1985.486,
+    "price": 96.62,
+    "coupon": 2.41,
+    "linkage": "לא צמוד",
+    "redemption": "2031-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1189414,
+    "isin": "IL0011894149",
+    "symbol": "אלחץ.ק15",
+    "name": "אלוני חץ אגח טו",
+    "type": "אג\"ח",
+    "par": 1050480000,
+    "market_value_m": 1153.427,
+    "price": 109.8,
+    "coupon": 2.56,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2037-03-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1189406,
+    "isin": "IL0011894065",
+    "symbol": "אלחץ.ק13",
+    "name": "אלוני חץ אגח יג",
+    "type": "אג\"ח",
+    "par": 1861029248,
+    "market_value_m": 1928.771,
+    "price": 103.64,
+    "coupon": 4.94,
+    "linkage": "לא צמוד",
+    "redemption": "2037-03-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229384,
+    "isin": "IL0012293846",
+    "symbol": "אלחץ.ק16",
+    "name": "אלוני חץ אגח טז",
+    "type": "אג\"ח",
+    "par": 480394000,
+    "market_value_m": 504.99,
+    "price": 105.12,
+    "coupon": 3.68,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2040-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229392,
+    "isin": "IL0012293929",
+    "symbol": "אלחץ.ק17",
+    "name": "אלוני חץ אגח יז",
+    "type": "אג\"ח",
+    "par": 531120000,
+    "market_value_m": 566.599,
+    "price": 106.68,
+    "coupon": 5.7,
+    "linkage": "לא צמוד",
+    "redemption": "2040-02-28",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 8,
+   "total_par": 6494630630,
+   "total_market_value_m": 6656.027,
+   "avg_coupon": 3.658148163371379,
+   "avg_years_to_final": 8.117679641169957,
+   "final_redemption_by_year": {
+    "2027": 355919018,
+    "2031": 2215688364,
+    "2037": 2911509248,
+    "2040": 1011514000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 6494630630
+   }
+  ]
+ }
 }

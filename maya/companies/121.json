@@ -772,5 +772,39 @@
   }
  ],
  "board_as_of": "2026-08-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1210202,
+    "isin": "IL0012102021",
+    "symbol": "קריש.ק5",
+    "name": "קרדן אגח ה",
+    "type": "אג\"ח",
+    "par": 50222376,
+    "market_value_m": 49.625,
+    "price": 98.81,
+    "coupon": 2.97,
+    "linkage": "לא צמוד",
+    "redemption": "2027-05-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 50222376,
+   "total_market_value_m": 49.625,
+   "avg_coupon": 2.97,
+   "avg_years_to_final": 0.49555099247091033,
+   "final_redemption_by_year": {
+    "2027": 50222376
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 50222376
+   }
+  ]
+ }
 }

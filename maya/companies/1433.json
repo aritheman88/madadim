@@ -753,5 +753,54 @@
   }
  ],
  "board_as_of": "2026-11-25",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1161348,
+    "isin": "IL0011613481",
+    "symbol": "מדפר.ק2",
+    "name": "מדיפאואר אגח ב",
+    "type": "אג\"ח",
+    "par": 29880221,
+    "market_value_m": 30.182,
+    "price": 101.01,
+    "coupon": 4.16575,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1230739,
+    "isin": "IL0012307398",
+    "symbol": "מדפר.ק3",
+    "name": "מדיפאואר אגח ג",
+    "type": "אג\"ח",
+    "par": 280000000,
+    "market_value_m": 285.74,
+    "price": 102.05,
+    "coupon": 5.36,
+    "linkage": "לא צמוד",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 309880221,
+   "total_market_value_m": 315.922,
+   "avg_coupon": 5.244844364012345,
+   "avg_years_to_final": 6.410252372915862,
+   "final_redemption_by_year": {
+    "2026": 29880221,
+    "2034": 280000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 309880221
+   }
+  ]
+ }
 }

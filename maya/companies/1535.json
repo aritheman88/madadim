@@ -724,5 +724,67 @@
   }
  ],
  "board_as_of": "2025-08-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1162544,
+    "isin": "IL0011625444",
+    "symbol": "טממש.ק3",
+    "name": "טמפו משק אגח ג",
+    "type": "אג\"ח",
+    "par": 66680000,
+    "market_value_m": 64.526,
+    "price": 96.77,
+    "coupon": 1.58,
+    "linkage": "לא צמוד",
+    "redemption": "2029-04-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1207695,
+    "isin": "IL0012076951",
+    "symbol": "טמפו.נמ1",
+    "name": "טמפו משק נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 50000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   },
+   {
+    "id": 1223528,
+    "isin": "IL0012235284",
+    "symbol": "טמפונמ2ל",
+    "name": "טמפו נעמ2-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 50000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 166680000,
+   "total_market_value_m": 64.526,
+   "avg_coupon": 1.58,
+   "avg_years_to_final": 2.3326488706365502,
+   "final_redemption_by_year": {
+    "2029": 66680000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 166680000
+   }
+  ]
+ }
 }

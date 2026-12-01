@@ -809,5 +809,39 @@
   }
  ],
  "board_as_of": "2026-11-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1247170,
+    "isin": "IL0012471707",
+    "symbol": "נומד.ק2",
+    "name": "ניו-מד אנ אגח ב",
+    "type": "אג\"ח",
+    "par": 2201596000,
+    "market_value_m": 2191.028,
+    "price": 99.52,
+    "coupon": 4.54,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 2201596000,
+   "total_market_value_m": 2191.028,
+   "avg_coupon": 4.54,
+   "avg_years_to_final": 8.082135523613964,
+   "final_redemption_by_year": {
+    "2034": 2201596000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2201596000
+   }
+  ]
+ }
 }

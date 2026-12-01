@@ -775,5 +775,54 @@
   }
  ],
  "board_as_of": "2026-05-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1143379,
+    "isin": "IL0011433799",
+    "symbol": "אורן.ק2",
+    "name": "אוריין אגח ב",
+    "type": "אג\"ח",
+    "par": 21813750,
+    "market_value_m": 22.283,
+    "price": 102.15,
+    "coupon": 3.25,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1234889,
+    "isin": "IL0012348897",
+    "symbol": "אורן.ק3",
+    "name": "אוריין אגח ג",
+    "type": "אג\"ח",
+    "par": 90000000,
+    "market_value_m": 85.851,
+    "price": 95.39,
+    "coupon": 3.8,
+    "linkage": "לא צמוד",
+    "redemption": "2032-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 111813750,
+   "total_market_value_m": 108.134,
+   "avg_coupon": 3.6927004728845962,
+   "avg_years_to_final": 4.30667317040518,
+   "final_redemption_by_year": {
+    "2026": 21813750,
+    "2032": 90000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 111813750
+   }
+  ]
+ }
 }

@@ -675,5 +675,39 @@
   }
  ],
  "board_as_of": "2025-03-09",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1213537,
+    "isin": "IL0012135377",
+    "symbol": "שוהם.ק5",
+    "name": "שוהם ביזנס אגחה",
+    "type": "אג\"ח",
+    "par": 288109600,
+    "market_value_m": 289.925,
+    "price": 100.63,
+    "coupon": 6.89,
+    "linkage": "לא צמוד",
+    "redemption": "2028-07-02",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 288109600,
+   "total_market_value_m": 289.925,
+   "avg_coupon": 6.89,
+   "avg_years_to_final": 1.5852156057494866,
+   "final_redemption_by_year": {
+    "2028": 288109600
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 288109600
+   }
+  ]
+ }
 }

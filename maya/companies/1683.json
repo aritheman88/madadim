@@ -533,5 +533,68 @@
   }
  ],
  "board_as_of": "2026-02-06",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1188739,
+    "isin": "IL0011887390",
+    "symbol": "אקרפ.ק3",
+    "name": "אנקור פרופ אגחג",
+    "type": "אג\"ח",
+    "par": 64736765,
+    "market_value_m": 67.948,
+    "price": 104.96,
+    "coupon": 8.5,
+    "linkage": "לא צמוד",
+    "redemption": "2027-07-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1240589,
+    "isin": "IL0012405895",
+    "symbol": "אקרפ.ק6",
+    "name": "אנקור פרופ אגחו",
+    "type": "אג\"ח",
+    "par": 130000000,
+    "market_value_m": 131.157,
+    "price": 100.89,
+    "coupon": 6.8,
+    "linkage": "לא צמוד",
+    "redemption": "2030-01-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1226844,
+    "isin": "IL0012268442",
+    "symbol": "אקרפ.ק5",
+    "name": "אנקור פרופ אגחה",
+    "type": "אג\"ח",
+    "par": 382336343,
+    "market_value_m": 320.398,
+    "price": 83.5,
+    "coupon": 8.3,
+    "linkage": "לא צמוד",
+    "redemption": "2030-07-15",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 577073108,
+   "total_market_value_m": 519.503,
+   "avg_coupon": 7.98452411925596,
+   "avg_years_to_final": 3.1711831723843207,
+   "final_redemption_by_year": {
+    "2027": 64736765,
+    "2030": 512336343
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 577073108
+   }
+  ]
+ }
 }

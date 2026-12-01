@@ -774,5 +774,83 @@
   }
  ],
  "board_as_of": "2026-11-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1141951,
+    "isin": "IL0011419517",
+    "symbol": "שפהנ.ק2",
+    "name": "שפיר הנדס אגח ב",
+    "type": "אג\"ח",
+    "par": 287566215,
+    "market_value_m": 281.556,
+    "price": 97.91,
+    "coupon": 2.62,
+    "linkage": "לא צמוד",
+    "redemption": "2030-07-05",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1178417,
+    "isin": "IL0011784175",
+    "symbol": "שפהנ.ק3",
+    "name": "שפיר הנדס אגח ג",
+    "type": "אג\"ח",
+    "par": 877174569,
+    "market_value_m": 777.264,
+    "price": 88.61,
+    "coupon": 2.34,
+    "linkage": "לא צמוד",
+    "redemption": "2037-11-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1226331,
+    "isin": "IL0012263310",
+    "symbol": "שפהנ.ק4",
+    "name": "שפיר הנדס אגח ד",
+    "type": "אג\"ח",
+    "par": 815000000,
+    "market_value_m": 844.748,
+    "price": 103.65,
+    "coupon": 5.22,
+    "linkage": "לא צמוד",
+    "redemption": "2040-10-03",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1242858,
+    "isin": "IL0012428582",
+    "symbol": "שפירנמ1ל",
+    "name": "שפיר נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 150000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 2129740784,
+   "total_market_value_m": 1903.568,
+   "avg_coupon": 3.566281016090842,
+   "avg_years_to_final": 11.092129101411645,
+   "final_redemption_by_year": {
+    "2030": 287566215,
+    "2037": 877174569,
+    "2040": 815000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2129740784
+   }
+  ]
+ }
 }

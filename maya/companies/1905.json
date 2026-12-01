@@ -643,5 +643,39 @@
   }
  ],
  "board_as_of": "2026-01-21",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1226018,
+    "isin": "IL0012260183",
+    "symbol": "גמאי.ק3",
+    "name": "גלעד מאי אגח ג",
+    "type": "אג\"ח",
+    "par": 85414000,
+    "market_value_m": 82.86,
+    "price": 97.01,
+    "coupon": 6.38,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 85414000,
+   "total_market_value_m": 82.86,
+   "avg_coupon": 6.38,
+   "avg_years_to_final": 2.5817932922655715,
+   "final_redemption_by_year": {
+    "2029": 85414000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 85414000
+   }
+  ]
+ }
 }

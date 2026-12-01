@@ -1009,5 +1009,84 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1168517,
+    "isin": "IL0011685174",
+    "symbol": "מגתכ.ק5",
+    "name": "מגדלי תיכוןאגחה",
+    "type": "אג\"ח",
+    "par": 256502395,
+    "market_value_m": 254.553,
+    "price": 99.24,
+    "coupon": 3.04,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1199124,
+    "isin": "IL0011991242",
+    "symbol": "מגתכ.ק6",
+    "name": "מגדלי תיכוןאגחו",
+    "type": "אג\"ח",
+    "par": 300000000,
+    "market_value_m": 320.25,
+    "price": 106.75,
+    "coupon": 5.48,
+    "linkage": "לא צמוד",
+    "redemption": "2032-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1217694,
+    "isin": "IL0012176942",
+    "symbol": "מגתכ.ק7",
+    "name": "מגדלי תיכוןאגחז",
+    "type": "אג\"ח",
+    "par": 549524000,
+    "market_value_m": 580.627,
+    "price": 105.66,
+    "coupon": 5.29,
+    "linkage": "לא צמוד",
+    "redemption": "2035-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1248798,
+    "isin": "IL0012487984",
+    "symbol": "מגתכ.ק8",
+    "name": "מגדלי תיכוןאגחח",
+    "type": "אג\"ח",
+    "par": 284826000,
+    "market_value_m": 284.342,
+    "price": 99.83,
+    "coupon": 4.89,
+    "linkage": "לא צמוד",
+    "redemption": "2037-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 1390852395,
+   "total_market_value_m": 1439.772,
+   "avg_coupon": 4.834120719761927,
+   "avg_years_to_final": 7.339371579624404,
+   "final_redemption_by_year": {
+    "2029": 256502395,
+    "2032": 300000000,
+    "2035": 549524000,
+    "2037": 284826000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1390852395
+   }
+  ]
+ }
 }

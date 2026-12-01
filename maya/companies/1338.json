@@ -825,5 +825,68 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1162825,
+    "isin": "IL0011628257",
+    "symbol": "אפמג.ק5",
+    "name": "אפריקה מג אגח ה",
+    "type": "אג\"ח",
+    "par": 107138680,
+    "market_value_m": 107.139,
+    "price": 100.0,
+    "coupon": 2.4,
+    "linkage": "לא צמוד",
+    "redemption": "2027-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1235878,
+    "isin": "IL0012358789",
+    "symbol": "אפמג.ק6",
+    "name": "אפריקה מג אגח ו",
+    "type": "אג\"ח",
+    "par": 250000000,
+    "market_value_m": 248.85,
+    "price": 99.54,
+    "coupon": 4.4,
+    "linkage": "לא צמוד",
+    "redemption": "2031-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1205194,
+    "isin": "IL0012051947",
+    "symbol": "אפמג.נמ3",
+    "name": "אפריקה מג נמ3-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 130000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 487138680,
+   "total_market_value_m": 355.989,
+   "avg_coupon": 3.800016374591517,
+   "avg_years_to_final": 3.4792976315242354,
+   "final_redemption_by_year": {
+    "2027": 107138680,
+    "2031": 250000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 487138680
+   }
+  ]
+ }
 }

@@ -714,5 +714,69 @@
   }
  ],
  "board_as_of": "2026-11-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1145564,
+    "isin": "IL0011455644",
+    "symbol": "חני.ק1",
+    "name": "נמלי ישראל אגחא",
+    "type": "אג\"ח",
+    "par": 218420448,
+    "market_value_m": 263.371,
+    "price": 120.58,
+    "coupon": 0.83,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1145572,
+    "isin": "IL0011455727",
+    "symbol": "חני.ק2",
+    "name": "נמלי ישראל אגחב",
+    "type": "אג\"ח",
+    "par": 2115624000,
+    "market_value_m": 2525.632,
+    "price": 119.38,
+    "coupon": 1.65,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1175033,
+    "isin": "IL0011750333",
+    "symbol": "חני.ק4",
+    "name": "נמלי ישר אגחד",
+    "type": "אג\"ח",
+    "par": 1091784062,
+    "market_value_m": 1029.225,
+    "price": 94.27,
+    "coupon": 0.96,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2045-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 3425828510,
+   "total_market_value_m": 3818.228,
+   "avg_coupon": 1.3778218196216716,
+   "avg_years_to_final": 9.224833795383253,
+   "final_redemption_by_year": {
+    "2026": 218420448,
+    "2031": 2115624000,
+    "2045": 1091784062
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3425828510
+   }
+  ]
+ }
 }

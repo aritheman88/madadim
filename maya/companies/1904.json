@@ -749,5 +749,69 @@
   }
  ],
  "board_as_of": "2026-11-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1182187,
+    "isin": "IL0011821878",
+    "symbol": "קסטנ.ק1",
+    "name": "קיסטון אינ אגחא",
+    "type": "אג\"ח",
+    "par": 536000000,
+    "market_value_m": 596.032,
+    "price": 111.2,
+    "coupon": 0.75,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1215078,
+    "isin": "IL0012150780",
+    "symbol": "קסטנ.ק2",
+    "name": "קיסטון אינ אגחב",
+    "type": "אג\"ח",
+    "par": 930422000,
+    "market_value_m": 994.528,
+    "price": 106.89,
+    "coupon": 5.88,
+    "linkage": "לא צמוד",
+    "redemption": "2032-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247725,
+    "isin": "IL0012477258",
+    "symbol": "קסטנ.ק3",
+    "name": "קיסטון אינ אגחג",
+    "type": "אג\"ח",
+    "par": 313072000,
+    "market_value_m": 309.941,
+    "price": 99.0,
+    "coupon": 4.82,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1779494000,
+   "total_market_value_m": 1900.501,
+   "avg_coupon": 4.148307552596412,
+   "avg_years_to_final": 5.869905075500675,
+   "final_redemption_by_year": {
+    "2031": 536000000,
+    "2032": 930422000,
+    "2034": 313072000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1779494000
+   }
+  ]
+ }
 }

@@ -616,5 +616,112 @@
   }
  ],
  "board_as_of": "2025-01-06",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1184308,
+    "isin": "IL0011843088",
+    "symbol": "אמדג.ק4",
+    "name": "אמ.די.ג'י אגח ד",
+    "type": "אג\"ח",
+    "par": 87268048,
+    "market_value_m": 88.603,
+    "price": 101.53,
+    "coupon": 8.0,
+    "linkage": "לא צמוד",
+    "redemption": "2027-02-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1211655,
+    "isin": "IL0012116559",
+    "symbol": "אמדג.ק8",
+    "name": "אמ.די.ג'י אגח ח",
+    "type": "אג\"ח",
+    "par": 135000000,
+    "market_value_m": 138.969,
+    "price": 102.94,
+    "coupon": 9.3,
+    "linkage": "לא צמוד",
+    "redemption": "2027-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1209170,
+    "isin": "IL0012091703",
+    "symbol": "אמדג.ק7",
+    "name": "אמ.די.ג'י אגח ז",
+    "type": "אג\"ח",
+    "par": 172660000,
+    "market_value_m": 180.43,
+    "price": 104.5,
+    "coupon": 7.95,
+    "linkage": "לא צמוד",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218023,
+    "isin": "IL0012180233",
+    "symbol": "אמדג.ק10",
+    "name": "אמ.די.ג'י אגח י",
+    "type": "אג\"ח",
+    "par": 274000000,
+    "market_value_m": 275.014,
+    "price": 100.37,
+    "coupon": 6.0,
+    "linkage": "לא צמוד",
+    "redemption": "2028-02-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1234327,
+    "isin": "IL0012343278",
+    "symbol": "אמדג.ק11",
+    "name": "אמ.די.ג'י אגחיא",
+    "type": "אג\"ח",
+    "par": 330000000,
+    "market_value_m": 330.363,
+    "price": 100.11,
+    "coupon": 7.4,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1215243,
+    "isin": "IL0012152430",
+    "symbol": "אמדג.ק9",
+    "name": "אמ.די.ג'י אגח ט",
+    "type": "אג\"ח",
+    "par": 299006100,
+    "market_value_m": 264.68,
+    "price": 88.52,
+    "coupon": 8.6,
+    "linkage": "לא צמוד",
+    "redemption": "2032-12-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 6,
+   "total_par": 1297934148,
+   "total_market_value_m": 1278.059,
+   "avg_coupon": 7.692026486385347,
+   "avg_years_to_final": 2.545498140765053,
+   "final_redemption_by_year": {
+    "2027": 394928048,
+    "2028": 274000000,
+    "2029": 330000000,
+    "2032": 299006100
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1297934148
+   }
+  ]
+ }
 }

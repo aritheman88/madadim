@@ -706,5 +706,54 @@
   }
  ],
  "board_as_of": "2025-05-28",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1210442,
+    "isin": "IL0012104423",
+    "symbol": "מדע.ה2",
+    "name": "מודיעין אג ב",
+    "type": "אג\"ח להמרה",
+    "par": 114564694,
+    "market_value_m": 107.691,
+    "price": 94.0,
+    "coupon": 7.0,
+    "linkage": "דולר",
+    "redemption": "2028-10-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1217215,
+    "isin": "IL0012172156",
+    "symbol": "מדע.ק3",
+    "name": "מודיעין אגח ג",
+    "type": "אג\"ח",
+    "par": 152015200,
+    "market_value_m": 147.044,
+    "price": 96.73,
+    "coupon": 7.8,
+    "linkage": "לא צמוד",
+    "redemption": "2030-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 266579894,
+   "total_market_value_m": 254.735,
+   "avg_coupon": 7.456194044401563,
+   "avg_years_to_final": 2.6867965374512437,
+   "final_redemption_by_year": {
+    "2028": 114564694,
+    "2030": 152015200
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 266579894
+   }
+  ]
+ }
 }

@@ -735,5 +735,69 @@
   }
  ],
  "board_as_of": "2026-08-20",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1157700,
+    "isin": "IL0011577009",
+    "symbol": "דראל.ק7",
+    "name": "דור אלון אגח ז",
+    "type": "אג\"ח",
+    "par": 238479716,
+    "market_value_m": 239.052,
+    "price": 100.24,
+    "coupon": 3.29,
+    "linkage": "לא צמוד",
+    "redemption": "2027-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1175199,
+    "isin": "IL0011751992",
+    "symbol": "דראל.ק8",
+    "name": "דור אלון אגח ח",
+    "type": "אג\"ח",
+    "par": 631015455,
+    "market_value_m": 697.777,
+    "price": 110.58,
+    "coupon": 0.6,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1236934,
+    "isin": "IL0012369349",
+    "symbol": "דראל.ק9",
+    "name": "דור אלון אגח ט",
+    "type": "אג\"ח",
+    "par": 336795000,
+    "market_value_m": 337.906,
+    "price": 100.33,
+    "coupon": 4.5,
+    "linkage": "לא צמוד",
+    "redemption": "2035-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1206290171,
+   "total_market_value_m": 1274.7350000000001,
+   "avg_coupon": 2.2206804822253665,
+   "avg_years_to_final": 5.881841813523987,
+   "final_redemption_by_year": {
+    "2027": 238479716,
+    "2032": 631015455,
+    "2035": 336795000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1206290171
+   }
+  ]
+ }
 }

@@ -960,5 +960,54 @@
   }
  ],
  "board_as_of": "2026-11-11",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 6270193,
+    "isin": "IL0062701938",
+    "symbol": "דלתג.ק6",
+    "name": "דלתא גליל אגח ו",
+    "type": "אג\"ח",
+    "par": 54935823,
+    "market_value_m": 50.936,
+    "price": 92.72,
+    "coupon": 3.85,
+    "linkage": "דולר",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 6270144,
+    "isin": "IL0062701441",
+    "symbol": "דלתג.ק1",
+    "name": "דלתא גליל אגח א",
+    "type": "אג\"ח",
+    "par": 111587941,
+    "market_value_m": 114.333,
+    "price": 102.46,
+    "coupon": 5.0,
+    "linkage": "לא צמוד",
+    "redemption": "2028-08-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 166523764,
+   "total_market_value_m": 165.269,
+   "avg_coupon": 4.620617532702419,
+   "avg_years_to_final": 1.199431187491054,
+   "final_redemption_by_year": {
+    "2026": 54935823,
+    "2028": 111587941
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 166523764
+   }
+  ]
+ }
 }

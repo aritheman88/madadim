@@ -957,5 +957,53 @@
   }
  ],
  "board_as_of": "2026-08-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1230580,
+    "isin": "IL0012305806",
+    "symbol": "מרהש.ק2",
+    "name": "מור השקעות אגחב",
+    "type": "אג\"ח",
+    "par": 175000000,
+    "market_value_m": 166.408,
+    "price": 95.09,
+    "coupon": 2.5,
+    "linkage": "לא צמוד",
+    "redemption": "2033-07-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1211325,
+    "isin": "IL0012113259",
+    "symbol": "מרהש.נ1ל",
+    "name": "מור השקע נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 30000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 205000000,
+   "total_market_value_m": 166.408,
+   "avg_coupon": 2.5,
+   "avg_years_to_final": 6.663928815879534,
+   "final_redemption_by_year": {
+    "2033": 175000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 205000000
+   }
+  ]
+ }
 }

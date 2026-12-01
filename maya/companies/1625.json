@@ -623,5 +623,39 @@
   }
  ],
  "board_as_of": "2026-09-09",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1178144,
+    "isin": "IL0011781445",
+    "symbol": "רצומ.ק4",
+    "name": "רציו מימון אגחד",
+    "type": "אג\"ח",
+    "par": 212447368,
+    "market_value_m": 211.194,
+    "price": 99.41,
+    "coupon": 5.7,
+    "linkage": "דולר",
+    "redemption": "2029-10-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 212447368,
+   "total_market_value_m": 211.194,
+   "avg_coupon": 5.700000000000001,
+   "avg_years_to_final": 2.9158110882956882,
+   "final_redemption_by_year": {
+    "2029": 212447368
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 212447368
+   }
+  ]
+ }
 }

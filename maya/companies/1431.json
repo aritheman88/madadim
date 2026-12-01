@@ -596,5 +596,128 @@
   }
  ],
  "board_as_of": "2025-03-17",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1143411,
+    "isin": "IL0011434110",
+    "symbol": "מנמה.ק5",
+    "name": "מנורה הון התח ה",
+    "type": "אג\"ח",
+    "par": 303880000,
+    "market_value_m": 303.515,
+    "price": 99.88,
+    "coupon": 3.43,
+    "linkage": "לא צמוד",
+    "redemption": "2032-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1184191,
+    "isin": "IL0011841918",
+    "symbol": "מנמה.ק7",
+    "name": "מנורה הון התח ז",
+    "type": "אג\"ח",
+    "par": 392542172,
+    "market_value_m": 377.704,
+    "price": 96.22,
+    "coupon": 2.98,
+    "linkage": "לא צמוד",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1219369,
+    "isin": "IL0012193699",
+    "symbol": "מנמה.ק9",
+    "name": "מנורה הון התח ט",
+    "type": "אג\"ח",
+    "par": 400000000,
+    "market_value_m": 413.84,
+    "price": 103.46,
+    "coupon": 5.02,
+    "linkage": "לא צמוד",
+    "redemption": "2035-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1199470,
+    "isin": "IL0011994709",
+    "symbol": "מנמה.ק8",
+    "name": "מנורה הון התח ח",
+    "type": "אג\"ח",
+    "par": 300000000,
+    "market_value_m": 319.35,
+    "price": 106.45,
+    "coupon": 5.28,
+    "linkage": "לא צמוד",
+    "redemption": "2036-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247295,
+    "isin": "IL0012472952",
+    "symbol": "מנמה.ק11",
+    "name": "מנורה הון התחיא",
+    "type": "אג\"ח",
+    "par": 500000000,
+    "market_value_m": 492.9,
+    "price": 98.58,
+    "coupon": 4.32,
+    "linkage": "לא צמוד",
+    "redemption": "2037-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229004,
+    "isin": "IL0012290040",
+    "symbol": "מנמה.ק10",
+    "name": "מנורה הון התח י",
+    "type": "אג\"ח הוני (ניתן למחיקה)",
+    "par": 800000000,
+    "market_value_m": 810.32,
+    "price": 101.29,
+    "coupon": 5.18,
+    "linkage": "לא צמוד",
+    "redemption": "2074-11-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1131911,
+    "isin": "IL0011319113",
+    "symbol": "מנמה.ג-ל",
+    "name": "מנורה התח ג-ל",
+    "type": "אג\"ח",
+    "par": 203000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 7,
+   "total_par": 2899422172,
+   "total_market_value_m": 2717.629,
+   "avg_coupon": 4.490425942306782,
+   "avg_years_to_final": 20.284954489498055,
+   "final_redemption_by_year": {
+    "2032": 303880000,
+    "2034": 392542172,
+    "2035": 400000000,
+    "2036": 300000000,
+    "2037": 500000000,
+    "2074": 800000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2899422172
+   }
+  ]
+ }
 }

@@ -769,5 +769,54 @@
   }
  ],
  "board_as_of": "2026-08-11",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1198175,
+    "isin": "IL0011981755",
+    "symbol": "אנשי.ק1",
+    "name": "אנשי העיר אגח א",
+    "type": "אג\"ח",
+    "par": 17100000,
+    "market_value_m": 17.832,
+    "price": 104.28,
+    "coupon": 8.9,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1231232,
+    "isin": "IL0012312323",
+    "symbol": "אנשי.ק2",
+    "name": "אנשי העיר אגח ב",
+    "type": "אג\"ח",
+    "par": 91129000,
+    "market_value_m": 77.122,
+    "price": 84.63,
+    "coupon": 5.5,
+    "linkage": "לא צמוד",
+    "redemption": "2030-09-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 108229000,
+   "total_market_value_m": 94.95400000000001,
+   "avg_coupon": 6.037194282493601,
+   "avg_years_to_final": 3.2380569531475296,
+   "final_redemption_by_year": {
+    "2026": 17100000,
+    "2030": 91129000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 108229000
+   }
+  ]
+ }
 }

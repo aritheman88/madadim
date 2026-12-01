@@ -1008,5 +1008,39 @@
   }
  ],
  "board_as_of": "2026-05-28",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1216746,
+    "isin": "IL0012167461",
+    "symbol": "ברקת.ק1",
+    "name": "ברקת קפ אגח א",
+    "type": "אג\"ח",
+    "par": 99430690,
+    "market_value_m": 99.6,
+    "price": 100.17,
+    "coupon": 7.0,
+    "linkage": "לא צמוד",
+    "redemption": "2030-01-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 99430690,
+   "total_market_value_m": 99.6,
+   "avg_coupon": 7.0,
+   "avg_years_to_final": 3.167693360711841,
+   "final_redemption_by_year": {
+    "2030": 99430690
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 99430690
+   }
+  ]
+ }
 }

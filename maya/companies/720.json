@@ -1015,6 +1015,314 @@
      "source": "maya"
     }
    ]
+  },
+  "financial_debt": {
+   "label_he": "חוב פיננסי (ללא חכירות)",
+   "label_en": "Financial debt (excl. leases)",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 1534961000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 1839036000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 2347575000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 2687339000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4516792000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 1534961000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 1839036000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 2347575000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 2687339000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4516792000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 105646000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 99623000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 127595000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 222181000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 243531000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 105646000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 99623000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 127595000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 222181000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 243531000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "cash": {
+   "label_he": "מזומנים ושווי מזומנים",
+   "label_en": "Cash and equivalents",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2019",
+     "end": "2019-12-31",
+     "value": 197675000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020",
+     "end": "2020-12-31",
+     "value": 99330000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 265933000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 193869000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 403805000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 387427000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 528497000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2019-Q4",
+     "end": "2019-12-31",
+     "value": 197675000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2020-Q4",
+     "end": "2020-12-31",
+     "value": 99330000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 265933000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 193869000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 403805000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 387427000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 528497000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
+  },
+  "net_debt": {
+   "label_he": "חוב פיננסי נטו",
+   "label_en": "Net financial debt",
+   "kind": "stock",
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 1269028000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022",
+     "end": "2022-12-31",
+     "value": 1645167000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023",
+     "end": "2023-12-31",
+     "value": 1943770000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024",
+     "end": "2024-12-31",
+     "value": 2299912000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3988295000.0,
+     "source": "sec"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 1269028000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2022-Q4",
+     "end": "2022-12-31",
+     "value": 1645167000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2023-Q4",
+     "end": "2023-12-31",
+     "value": 1943770000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2024-Q4",
+     "end": "2024-12-31",
+     "value": 2299912000.0,
+     "source": "sec"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3988295000.0,
+     "source": "sec"
+    }
+   ],
+   "ytd": []
   }
  },
  "source_conflicts": [],
@@ -1215,5 +1523,83 @@
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 7200249,
+    "isin": "IL0072002491",
+    "symbol": "אנלט.ה3",
+    "name": "אנלייט אנר אג ג",
+    "type": "אג\"ח להמרה",
+    "par": 504780624,
+    "market_value_m": 570.402,
+    "price": 113.0,
+    "coupon": 0.75,
+    "linkage": "לא צמוד",
+    "redemption": "2028-09-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7200256,
+    "isin": "IL0072002566",
+    "symbol": "אנלט.ק4",
+    "name": "אנלייט אנ אגח ד",
+    "type": "אג\"ח",
+    "par": 1176986000,
+    "market_value_m": 1126.729,
+    "price": 95.73,
+    "coupon": 1.5,
+    "linkage": "לא צמוד",
+    "redemption": "2029-09-02",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218130,
+    "isin": "IL0012181306",
+    "symbol": "אנלט.ה8",
+    "name": "אנלייט אנ אג ח",
+    "type": "אג\"ח להמרה",
+    "par": 395023027,
+    "market_value_m": 1114.36,
+    "price": 282.1,
+    "coupon": 4.0,
+    "linkage": "לא צמוד",
+    "redemption": "2033-09-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218122,
+    "isin": "IL0012181223",
+    "symbol": "אנלט.ק7",
+    "name": "אנלייט אנר אגחז",
+    "type": "אג\"ח",
+    "par": 1444960000,
+    "market_value_m": 1486.286,
+    "price": 102.86,
+    "coupon": 5.0,
+    "linkage": "לא צמוד",
+    "redemption": "2033-09-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 3521749651,
+   "total_market_value_m": 4297.777,
+   "avg_coupon": 3.10895369092776,
+   "avg_years_to_final": 4.699071830445862,
+   "final_redemption_by_year": {
+    "2028": 504780624,
+    "2029": 1176986000,
+    "2033": 1839983027
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3521749651
+   }
+  ]
+ }
 }

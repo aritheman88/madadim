@@ -1182,5 +1182,54 @@
   }
  ],
  "board_as_of": "2025-12-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1234848,
+    "isin": "IL0012348483",
+    "symbol": "מזט.ק$2מ",
+    "name": "מזרחיטפ אג$ב-רמ",
+    "type": "אג\"ח",
+    "par": 700000000,
+    "market_value_m": 2163.7,
+    "price": 309.1,
+    "coupon": 5.049,
+    "linkage": "לא צמוד",
+    "redemption": "2031-01-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1233808,
+    "isin": "IL0012338088",
+    "symbol": "מזט.3-רמ",
+    "name": "מזרחיטפ 2036$רמ",
+    "type": "אג\"ח הוני (ניתן למחיקה)",
+    "par": 750000000,
+    "market_value_m": 2367.0,
+    "price": 315.6,
+    "coupon": 5.8367,
+    "linkage": "לא צמוד",
+    "redemption": "2036-04-15",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 1450000000,
+   "total_market_value_m": 4530.7,
+   "avg_coupon": 5.456431034482758,
+   "avg_years_to_final": 6.8551063277396205,
+   "final_redemption_by_year": {
+    "2031": 700000000,
+    "2036": 750000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1450000000
+   }
+  ]
+ }
 }

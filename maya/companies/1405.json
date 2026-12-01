@@ -621,5 +621,54 @@
   }
  ],
  "board_as_of": "2025-11-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1186246,
+    "isin": "IL0011862468",
+    "symbol": "פאסא.ק2",
+    "name": "פאוורג'ן אגח ב",
+    "type": "אג\"ח",
+    "par": 198029832,
+    "market_value_m": 230.21,
+    "price": 116.25,
+    "coupon": 2.95,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1231331,
+    "isin": "IL0012313313",
+    "symbol": "פאסא.ק3",
+    "name": "פאוורג'ן אגח ג",
+    "type": "אג\"ח",
+    "par": 361000000,
+    "market_value_m": 364.682,
+    "price": 101.02,
+    "coupon": 3.42,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 559029832,
+   "total_market_value_m": 594.892,
+   "avg_coupon": 3.2535079530424773,
+   "avg_years_to_final": 3.0191778672990233,
+   "final_redemption_by_year": {
+    "2027": 198029832,
+    "2030": 361000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 559029832
+   }
+  ]
+ }
 }

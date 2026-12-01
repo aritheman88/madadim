@@ -879,5 +879,69 @@
   }
  ],
  "board_as_of": "2026-09-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1183730,
+    "isin": "IL0011837304",
+    "symbol": "סלאר.ק1",
+    "name": "סולאיר אגח א",
+    "type": "אג\"ח",
+    "par": 54240000,
+    "market_value_m": 63.19,
+    "price": 116.5,
+    "coupon": 2.3,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1214832,
+    "isin": "IL0012148321",
+    "symbol": "סלאר.ק2",
+    "name": "סולאיר אגח ב",
+    "type": "אג\"ח",
+    "par": 700000000,
+    "market_value_m": 748.65,
+    "price": 106.95,
+    "coupon": 4.9,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1248640,
+    "isin": "IL0012486408",
+    "symbol": "סלאר.ק3",
+    "name": "סולאיר אגח ג",
+    "type": "אג\"ח",
+    "par": 306113000,
+    "market_value_m": 308.837,
+    "price": 100.89,
+    "coupon": 6.82,
+    "linkage": "לא צמוד",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1060353000,
+   "total_market_value_m": 1120.677,
+   "avg_coupon": 5.321287024226837,
+   "avg_years_to_final": 4.463135349151509,
+   "final_redemption_by_year": {
+    "2027": 54240000,
+    "2030": 700000000,
+    "2034": 306113000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1060353000
+   }
+  ]
+ }
 }

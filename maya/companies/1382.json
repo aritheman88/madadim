@@ -702,5 +702,125 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1158740,
+    "isin": "IL0011587404",
+    "symbol": "אלבר.ק18",
+    "name": "אלבר אגח יח",
+    "type": "אג\"ח",
+    "par": 41736524,
+    "market_value_m": 41.845,
+    "price": 100.26,
+    "coupon": 3.25,
+    "linkage": "לא צמוד",
+    "redemption": "2027-01-13",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1158732,
+    "isin": "IL0011587321",
+    "symbol": "אלבר.ק17",
+    "name": "אלבר אגח יז",
+    "type": "אג\"ח",
+    "par": 56724722,
+    "market_value_m": 66.708,
+    "price": 117.6,
+    "coupon": 1.85,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-01-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1191824,
+    "isin": "IL0011918245",
+    "symbol": "אלבר.ק19",
+    "name": "אלבר אגח יט",
+    "type": "אג\"ח",
+    "par": 329118765,
+    "market_value_m": 366.572,
+    "price": 111.38,
+    "coupon": 3.2,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-05-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1191832,
+    "isin": "IL0011918328",
+    "symbol": "אלבר.ק20",
+    "name": "אלבר אגח כ",
+    "type": "אג\"ח",
+    "par": 659548174,
+    "market_value_m": 675.114,
+    "price": 102.36,
+    "coupon": 5.7,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1216027,
+    "isin": "IL0012160276",
+    "symbol": "אלבר.ק21",
+    "name": "אלבר אגח כא",
+    "type": "אג\"ח",
+    "par": 632572601,
+    "market_value_m": 664.011,
+    "price": 104.97,
+    "coupon": 3.15,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2032-10-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1216035,
+    "isin": "IL0012160359",
+    "symbol": "אלבר.ק22",
+    "name": "אלבר אגח כב",
+    "type": "אג\"ח",
+    "par": 970018943,
+    "market_value_m": 996.112,
+    "price": 102.69,
+    "coupon": 5.45,
+    "linkage": "לא צמוד",
+    "redemption": "2032-10-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1207943,
+    "isin": "IL0012079435",
+    "symbol": "אלב.נמ8ל",
+    "name": "אלבר נעמ 8-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 270000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 7,
+   "total_par": 2959719729,
+   "total_market_value_m": 2810.362,
+   "avg_coupon": 4.585011545267957,
+   "avg_years_to_final": 4.0704872374350645,
+   "final_redemption_by_year": {
+    "2027": 98461246,
+    "2028": 988666939,
+    "2032": 1602591544
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2959719729
+   }
+  ]
+ }
 }

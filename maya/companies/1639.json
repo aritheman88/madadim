@@ -886,5 +886,54 @@
   }
  ],
  "board_as_of": "2024-07-22",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1202647,
+    "isin": "IL0012026477",
+    "symbol": "גיאפ.ק5",
+    "name": "ג'י.אף.אי אגח ה",
+    "type": "אג\"ח",
+    "par": 170000000,
+    "market_value_m": 48.45,
+    "price": 28.5,
+    "coupon": 9.95582,
+    "linkage": "לא צמוד",
+    "redemption": "2027-01-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218767,
+    "isin": "IL0012187675",
+    "symbol": "גיאפ.ק6",
+    "name": "ג'י.אף.אי אגח ו",
+    "type": "אג\"ח",
+    "par": 91834000,
+    "market_value_m": 20.203,
+    "price": 22.0,
+    "coupon": 10.0,
+    "linkage": "לא צמוד",
+    "redemption": "2031-02-28",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 261834000,
+   "total_market_value_m": 68.653,
+   "avg_coupon": 9.971315413582651,
+   "avg_years_to_final": 1.5435029327195653,
+   "final_redemption_by_year": {
+    "2027": 170000000,
+    "2031": 91834000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 261834000
+   }
+  ]
+ }
 }

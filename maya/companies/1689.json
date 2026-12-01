@@ -727,5 +727,39 @@
   }
  ],
  "board_as_of": "2026-08-12",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1141332,
+    "isin": "IL0011413320",
+    "symbol": "תמרפ.ק1",
+    "name": "תמר פטרו אגח א",
+    "type": "אג\"ח",
+    "par": 1097732757,
+    "market_value_m": 1018.916,
+    "price": 92.82,
+    "coupon": 4.69,
+    "linkage": "דולר",
+    "redemption": "2028-08-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 1097732757,
+   "total_market_value_m": 1018.916,
+   "avg_coupon": 4.69,
+   "avg_years_to_final": 1.7467488021902806,
+   "final_redemption_by_year": {
+    "2028": 1097732757
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1097732757
+   }
+  ]
+ }
 }

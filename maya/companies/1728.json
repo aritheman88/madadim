@@ -1038,5 +1038,39 @@
   }
  ],
  "board_as_of": "2026-09-27",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1143585,
+    "isin": "IL0011435851",
+    "symbol": "עמדר.ק1",
+    "name": "עמידר אגח א",
+    "type": "אג\"ח",
+    "par": 150000000,
+    "market_value_m": 147.87,
+    "price": 98.58,
+    "coupon": 1.44,
+    "linkage": "לא צמוד",
+    "redemption": "2028-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 150000000,
+   "total_market_value_m": 147.87,
+   "avg_coupon": 1.44,
+   "avg_years_to_final": 1.3305954825462012,
+   "final_redemption_by_year": {
+    "2028": 150000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 150000000
+   }
+  ]
+ }
 }

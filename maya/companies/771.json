@@ -605,5 +605,82 @@
   }
  ],
  "board_as_of": "2025-08-14",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 7710262,
+    "isin": "IL0077102627",
+    "symbol": "גבמנ.ק12",
+    "name": "גבאי מניבאגח יב",
+    "type": "אג\"ח",
+    "par": 26666666,
+    "market_value_m": 26.539,
+    "price": 99.52,
+    "coupon": 4.19,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7710296,
+    "isin": "IL0077102965",
+    "symbol": "גבמנ.ק13",
+    "name": "גבאי מניבאגח יג",
+    "type": "אג\"ח",
+    "par": 24787000,
+    "market_value_m": 24.539,
+    "price": 99.0,
+    "coupon": 6.25,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1193176,
+    "isin": "IL0011931768",
+    "symbol": "גבמנ.ק14",
+    "name": "גבאי מניבאגח יד",
+    "type": "אג\"ח",
+    "par": 177988462,
+    "market_value_m": 183.328,
+    "price": 103.0,
+    "coupon": 6.3,
+    "linkage": "לא צמוד",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1211796,
+    "isin": "IL0012117961",
+    "symbol": "גבמנ.ק15",
+    "name": "גבאי מניבאגח טו",
+    "type": "אג\"ח",
+    "par": 127500000,
+    "market_value_m": 130.917,
+    "price": 102.68,
+    "coupon": 8.14,
+    "linkage": "לא צמוד",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 356942128,
+   "total_market_value_m": 365.323,
+   "avg_coupon": 6.79614200972097,
+   "avg_years_to_final": 1.7237232596060277,
+   "final_redemption_by_year": {
+    "2027": 229442128,
+    "2029": 127500000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 356942128
+   }
+  ]
+ }
 }

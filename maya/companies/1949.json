@@ -1084,5 +1084,39 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1209824,
+    "isin": "IL0012098245",
+    "symbol": "בריח.ה1",
+    "name": "רב בריח אג א",
+    "type": "אג\"ח להמרה",
+    "par": 41523958,
+    "market_value_m": 59.213,
+    "price": 142.6,
+    "coupon": 5.5,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 41523958,
+   "total_market_value_m": 59.213,
+   "avg_coupon": 5.5,
+   "avg_years_to_final": 2.5817932922655715,
+   "final_redemption_by_year": {
+    "2029": 41523958
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 41523958
+   }
+  ]
+ }
 }

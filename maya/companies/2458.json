@@ -764,5 +764,54 @@
   }
  ],
  "board_as_of": "2026-05-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1216373,
+    "isin": "IL0012163734",
+    "symbol": "מגדו.ק1",
+    "name": "מגידו אגח א",
+    "type": "אג\"ח",
+    "par": 123000000,
+    "market_value_m": 125.743,
+    "price": 102.23,
+    "coupon": 5.73,
+    "linkage": "לא צמוד",
+    "redemption": "2028-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1234590,
+    "isin": "IL0012345901",
+    "symbol": "מגדו.ק2",
+    "name": "מגידו אגח ב",
+    "type": "אג\"ח",
+    "par": 233135000,
+    "market_value_m": 228.775,
+    "price": 98.13,
+    "coupon": 5.17,
+    "linkage": "לא צמוד",
+    "redemption": "2032-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 356135000,
+   "total_market_value_m": 354.51800000000003,
+   "avg_coupon": 5.36340980246255,
+   "avg_years_to_final": 4.372228817127821,
+   "final_redemption_by_year": {
+    "2028": 123000000,
+    "2032": 233135000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 356135000
+   }
+  ]
+ }
 }

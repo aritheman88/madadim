@@ -782,5 +782,37 @@
   }
  ],
  "board_as_of": "2026-03-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1243286,
+    "isin": "IL0012432865",
+    "symbol": "רמלנע1-ל",
+    "name": "רמי לוי נדנמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 250000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 250000000,
+   "total_market_value_m": 0,
+   "avg_coupon": null,
+   "avg_years_to_final": null,
+   "final_redemption_by_year": {}
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 250000000
+   }
+  ]
+ }
 }

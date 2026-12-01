@@ -597,5 +597,54 @@
   }
  ],
  "board_as_of": "2024-05-09",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1206622,
+    "isin": "IL0012066226",
+    "symbol": "אנהז.ק2",
+    "name": "אנקור הזד אגח ב",
+    "type": "אג\"ח",
+    "par": 274500000,
+    "market_value_m": 283.229,
+    "price": 103.18,
+    "coupon": 9.4,
+    "linkage": "לא צמוד",
+    "redemption": "2029-01-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1220482,
+    "isin": "IL0012204827",
+    "symbol": "אנהז.ק3",
+    "name": "אנקור הזד אגח ג",
+    "type": "אג\"ח",
+    "par": 514277784,
+    "market_value_m": 503.478,
+    "price": 97.9,
+    "coupon": 7.7,
+    "linkage": "לא צמוד",
+    "redemption": "2031-01-15",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 788777784,
+   "total_market_value_m": 786.707,
+   "avg_coupon": 8.291611489909812,
+   "avg_years_to_final": 3.4143270950712243,
+   "final_redemption_by_year": {
+    "2029": 274500000,
+    "2031": 514277784
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 788777784
+   }
+  ]
+ }
 }

@@ -868,5 +868,54 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 5780168,
+    "isin": "IL0057801685",
+    "symbol": "אפהח.ק4",
+    "name": "אפקון החז אגח ד",
+    "type": "אג\"ח",
+    "par": 181611110,
+    "market_value_m": 220.331,
+    "price": 121.32,
+    "coupon": 2.88,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-04-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1225838,
+    "isin": "IL0012258385",
+    "symbol": "אפהח.ק5",
+    "name": "אפקון החז אגח ה",
+    "type": "אג\"ח",
+    "par": 160000000,
+    "market_value_m": 162.512,
+    "price": 101.57,
+    "coupon": 4.5,
+    "linkage": "לא צמוד",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 341611110,
+   "total_market_value_m": 382.84299999999996,
+   "avg_coupon": 3.6387575240161247,
+   "avg_years_to_final": 4.089432754332127,
+   "final_redemption_by_year": {
+    "2029": 181611110,
+    "2032": 160000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 341611110
+   }
+  ]
+ }
 }

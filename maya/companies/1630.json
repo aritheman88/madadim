@@ -626,5 +626,98 @@
   }
  ],
  "board_as_of": "2025-11-17",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1204296,
+    "isin": "IL0012042961",
+    "symbol": "לטסט.ק4",
+    "name": "לייטסטון אגח ד",
+    "type": "אג\"ח",
+    "par": 633750000,
+    "market_value_m": 650.988,
+    "price": 102.72,
+    "coupon": 5.9,
+    "linkage": "לא צמוד",
+    "redemption": "2028-02-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1190099,
+    "isin": "IL0011900995",
+    "symbol": "לטסט.ק3",
+    "name": "לייטסטון אגח ג",
+    "type": "אג\"ח",
+    "par": 594000000,
+    "market_value_m": 595.485,
+    "price": 100.25,
+    "coupon": 5.75,
+    "linkage": "לא צמוד",
+    "redemption": "2028-04-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1216514,
+    "isin": "IL0012165143",
+    "symbol": "לטסט.ק6",
+    "name": "לייטסטון אגח ו",
+    "type": "אג\"ח",
+    "par": 1039600000,
+    "market_value_m": 1044.902,
+    "price": 100.51,
+    "coupon": 5.53,
+    "linkage": "לא צמוד",
+    "redemption": "2029-08-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1212588,
+    "isin": "IL0012125881",
+    "symbol": "לטסט.ק5",
+    "name": "לייטסטון אגח ה",
+    "type": "אג\"ח",
+    "par": 1000000000,
+    "market_value_m": 961.7,
+    "price": 96.17,
+    "coupon": 7.07,
+    "linkage": "לא צמוד",
+    "redemption": "2031-04-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1236553,
+    "isin": "IL0012365537",
+    "symbol": "לטסט.ק7",
+    "name": "לייטסטון אגח ז",
+    "type": "אג\"ח",
+    "par": 406415707,
+    "market_value_m": 370.407,
+    "price": 91.14,
+    "coupon": 6.56,
+    "linkage": "לא צמוד",
+    "redemption": "2034-04-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 3673765707,
+   "total_market_value_m": 3623.482,
+   "avg_coupon": 6.1625323560460785,
+   "avg_years_to_final": 3.222642374865996,
+   "final_redemption_by_year": {
+    "2028": 1227750000,
+    "2029": 1039600000,
+    "2031": 1000000000,
+    "2034": 406415707
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3673765707
+   }
+  ]
+ }
 }

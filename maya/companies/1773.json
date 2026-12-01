@@ -924,5 +924,69 @@
   }
  ],
  "board_as_of": "2026-11-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1249986,
+    "isin": "IL0012499864",
+    "symbol": "ישכט.נ6",
+    "name": "ישראכרט מסחרי 6",
+    "type": "נייר ערך מסחרי",
+    "par": 854800000,
+    "market_value_m": 854.971,
+    "price": 1000.2,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-11-22",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1205129,
+    "isin": "IL0012051293",
+    "symbol": "ישכט.ק2",
+    "name": "ישראכרט אגח ב",
+    "type": "אג\"ח",
+    "par": 224400800,
+    "market_value_m": 227.699,
+    "price": 101.47,
+    "coupon": 4.45,
+    "linkage": "לא צמוד",
+    "redemption": "2028-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1228337,
+    "isin": "IL0012283375",
+    "symbol": "ישכט.ק3מ",
+    "name": "ישראכרט אגחג-רמ",
+    "type": "אג\"ח הוני (ניתן למחיקה)",
+    "par": 313267000,
+    "market_value_m": 328.93,
+    "price": 105.0,
+    "coupon": 3.84,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2036-09-10",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1392467800,
+   "total_market_value_m": 1411.6,
+   "avg_coupon": 4.094589335645542,
+   "avg_years_to_final": 3.0122836569108307,
+   "final_redemption_by_year": {
+    "2027": 854800000,
+    "2028": 224400800,
+    "2036": 313267000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1392467800
+   }
+  ]
+ }
 }

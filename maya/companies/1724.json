@@ -654,5 +654,53 @@
   }
  ],
  "board_as_of": "2026-03-20",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1213750,
+    "isin": "IL0012137506",
+    "symbol": "רמות.ק3",
+    "name": "רמות בעיר אגח ג",
+    "type": "אג\"ח",
+    "par": 80000000,
+    "market_value_m": 76.24,
+    "price": 95.3,
+    "coupon": 6.97,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218221,
+    "isin": "IL0012182213",
+    "symbol": "רמות.ק4",
+    "name": "רמות בעיר אגח ד",
+    "type": "אג\"ח",
+    "par": 62112000,
+    "market_value_m": 59.584,
+    "price": 95.93,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 142112000,
+   "total_market_value_m": 135.824,
+   "avg_coupon": 7.201643773924792,
+   "avg_years_to_final": 2.5817932922655715,
+   "final_redemption_by_year": {
+    "2029": 142112000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 142112000
+   }
+  ]
+ }
 }

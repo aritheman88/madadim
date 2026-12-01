@@ -699,5 +699,113 @@
   }
  ],
  "board_as_of": "2022-06-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1138940,
+    "isin": "IL0011389405",
+    "symbol": "סמט.ק8",
+    "name": "סאמיט אגח ח",
+    "type": "אג\"ח",
+    "par": 68538902,
+    "market_value_m": 69.265,
+    "price": 101.06,
+    "coupon": 2.75,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1243948,
+    "isin": "IL0012439480",
+    "symbol": "סמיט.נ4",
+    "name": "סאמיט מסחרי 4",
+    "type": "נייר ערך מסחרי",
+    "par": 300000000,
+    "market_value_m": 304.2,
+    "price": 1014.0,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-28",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1143395,
+    "isin": "IL0011433955",
+    "symbol": "סמט.ק10",
+    "name": "סאמיט אגח י",
+    "type": "אג\"ח",
+    "par": 238000000,
+    "market_value_m": 237.096,
+    "price": 99.62,
+    "coupon": 3.69,
+    "linkage": "לא צמוד",
+    "redemption": "2030-01-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1208495,
+    "isin": "IL0012084955",
+    "symbol": "סמט.ק13",
+    "name": "סאמיט אגח יג",
+    "type": "אג\"ח",
+    "par": 132488900,
+    "market_value_m": 118.856,
+    "price": 89.71,
+    "coupon": 6.1136,
+    "linkage": "דולר",
+    "redemption": "2030-12-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1183920,
+    "isin": "IL0011839201",
+    "symbol": "סמט.ק12",
+    "name": "סאמיט אגח יב",
+    "type": "אג\"ח",
+    "par": 782729294,
+    "market_value_m": 728.564,
+    "price": 93.08,
+    "coupon": 2.8,
+    "linkage": "לא צמוד",
+    "redemption": "2031-10-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1228972,
+    "isin": "IL0012289729",
+    "symbol": "סמט.ק14",
+    "name": "סאמיט אגח יד",
+    "type": "אג\"ח",
+    "par": 365106000,
+    "market_value_m": 375.292,
+    "price": 102.79,
+    "coupon": 5.13,
+    "linkage": "לא צמוד",
+    "redemption": "2036-01-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 6,
+   "total_par": 1886863096,
+   "total_market_value_m": 1833.273,
+   "avg_coupon": 3.7440671080676515,
+   "avg_years_to_final": 4.552650043588082,
+   "final_redemption_by_year": {
+    "2026": 68538902,
+    "2027": 300000000,
+    "2030": 370488900,
+    "2031": 782729294,
+    "2036": 365106000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1886863096
+   }
+  ]
+ }
 }

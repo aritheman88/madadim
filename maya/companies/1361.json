@@ -789,5 +789,69 @@
   }
  ],
  "board_as_of": "2026-11-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1199488,
+    "isin": "IL0011994881",
+    "symbol": "בזא.ק2",
+    "name": "בית זיקוק אגח 2",
+    "type": "אג\"ח",
+    "par": 560000000,
+    "market_value_m": 588.336,
+    "price": 105.06,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2029-04-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247154,
+    "isin": "IL0012471541",
+    "symbol": "בזא.ק4",
+    "name": "בית זיקוק אגח 4",
+    "type": "אג\"ח",
+    "par": 300000000,
+    "market_value_m": 300.12,
+    "price": 100.04,
+    "coupon": 5.04,
+    "linkage": "לא צמוד",
+    "redemption": "2033-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1215136,
+    "isin": "IL0012151366",
+    "symbol": "בזא.ק3",
+    "name": "בית זיקוק אגח 3",
+    "type": "אג\"ח",
+    "par": 168891000,
+    "market_value_m": 177.082,
+    "price": 104.85,
+    "coupon": 6.06,
+    "linkage": "לא צמוד",
+    "redemption": "2034-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1028891000,
+   "total_market_value_m": 1065.538,
+   "avg_coupon": 6.546348894100541,
+   "avg_years_to_final": 4.402446929044701,
+   "final_redemption_by_year": {
+    "2029": 560000000,
+    "2033": 300000000,
+    "2034": 168891000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1028891000
+   }
+  ]
+ }
 }

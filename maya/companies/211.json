@@ -661,5 +661,39 @@
   }
  ],
  "board_as_of": "2026-10-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1245356,
+    "isin": "IL0012453564",
+    "symbol": "נגבק.ק1",
+    "name": "נגב קב אגח א",
+    "type": "אג\"ח",
+    "par": 87296000,
+    "market_value_m": 85.541,
+    "price": 97.99,
+    "coupon": 7.5,
+    "linkage": "לא צמוד",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 87296000,
+   "total_market_value_m": 85.541,
+   "avg_coupon": 7.5,
+   "avg_years_to_final": 6.083504449007529,
+   "final_redemption_by_year": {
+    "2032": 87296000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 87296000
+   }
+  ]
+ }
 }

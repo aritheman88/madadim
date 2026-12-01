@@ -750,5 +750,39 @@
   }
  ],
  "board_as_of": "2026-05-13",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1245042,
+    "isin": "IL0012450420",
+    "symbol": "סנפל.ק5",
+    "name": "סאנפלאואר אגח ה",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 200.96,
+    "price": 100.48,
+    "coupon": 5.49,
+    "linkage": "לא צמוד",
+    "redemption": "2031-09-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 200000000,
+   "total_market_value_m": 200.96,
+   "avg_coupon": 5.49,
+   "avg_years_to_final": 4.829568788501026,
+   "final_redemption_by_year": {
+    "2031": 200000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 200000000
+   }
+  ]
+ }
 }

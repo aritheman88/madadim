@@ -662,5 +662,39 @@
   }
  ],
  "board_as_of": "2026-11-22",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1202340,
+    "isin": "IL0012023409",
+    "symbol": "לורו.ק1",
+    "name": "לוזון רונ אגח א",
+    "type": "אג\"ח",
+    "par": 220000000,
+    "market_value_m": 232.188,
+    "price": 105.54,
+    "coupon": 8.15,
+    "linkage": "לא צמוד",
+    "redemption": "2030-09-25",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 220000000,
+   "total_market_value_m": 232.188,
+   "avg_coupon": 8.15,
+   "avg_years_to_final": 3.816563997262149,
+   "final_redemption_by_year": {
+    "2030": 220000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 220000000
+   }
+  ]
+ }
 }

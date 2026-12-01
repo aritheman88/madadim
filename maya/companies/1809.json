@@ -768,5 +768,54 @@
   }
  ],
  "board_as_of": "2026-11-04",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1168087,
+    "isin": "IL0011680878",
+    "symbol": "תשן.ק1רמ",
+    "name": "תשת אנרג אגא-רמ",
+    "type": "אג\"ח",
+    "par": 281890000,
+    "market_value_m": 299.367,
+    "price": 106.2,
+    "coupon": 0.83,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2040-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1211515,
+    "isin": "IL0012115155",
+    "symbol": "תשן.ק2",
+    "name": "תשת אנרג אגח ב",
+    "type": "אג\"ח",
+    "par": 492000000,
+    "market_value_m": 533.426,
+    "price": 108.42,
+    "coupon": 3.29,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2051-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 773890000,
+   "total_market_value_m": 832.7930000000001,
+   "avg_coupon": 2.3939431960614557,
+   "avg_years_to_final": 20.44186740923913,
+   "final_redemption_by_year": {
+    "2040": 281890000,
+    "2051": 492000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 773890000
+   }
+  ]
+ }
 }

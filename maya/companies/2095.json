@@ -994,5 +994,39 @@
   }
  ],
  "board_as_of": "2026-10-29",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1249861,
+    "isin": "IL0012498619",
+    "symbol": "פרטנר.ק9",
+    "name": "פרטנר אגח ט",
+    "type": "אג\"ח",
+    "par": 900000000,
+    "market_value_m": 903.96,
+    "price": 100.44,
+    "coupon": 4.73,
+    "linkage": "לא צמוד",
+    "redemption": "2036-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 900000000,
+   "total_market_value_m": 903.96,
+   "avg_coupon": 4.73,
+   "avg_years_to_final": 9.579739904175222,
+   "final_redemption_by_year": {
+    "2036": 900000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 900000000
+   }
+  ]
+ }
 }

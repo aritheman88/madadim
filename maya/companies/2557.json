@@ -967,5 +967,54 @@
   }
  ],
  "board_as_of": "2026-08-12",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1247360,
+    "isin": "IL0012473604",
+    "symbol": "תדהר.ק1",
+    "name": "תדהר קב אגח א",
+    "type": "אג\"ח",
+    "par": 1090625000,
+    "market_value_m": 1079.392,
+    "price": 98.97,
+    "coupon": 2.68,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2034-04-02",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247378,
+    "isin": "IL0012473786",
+    "symbol": "תדהר.ק2",
+    "name": "תדהר קב אגח ב",
+    "type": "אג\"ח",
+    "par": 395437000,
+    "market_value_m": 387.924,
+    "price": 98.1,
+    "coupon": 2.99,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2037-04-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 1486062000,
+   "total_market_value_m": 1467.316,
+   "avg_coupon": 2.762490145094888,
+   "avg_years_to_final": 8.132447584543531,
+   "final_redemption_by_year": {
+    "2034": 1090625000,
+    "2037": 395437000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1486062000
+   }
+  ]
+ }
 }

@@ -886,5 +886,39 @@
   }
  ],
  "board_as_of": "2026-05-03",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1211036,
+    "isin": "IL0012110362",
+    "symbol": "רימון.ק1",
+    "name": "רימון אגח א",
+    "type": "אג\"ח",
+    "par": 148750000,
+    "market_value_m": 154.864,
+    "price": 104.0,
+    "coupon": 5.82,
+    "linkage": "לא צמוד",
+    "redemption": "2032-04-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 148750000,
+   "total_market_value_m": 154.864,
+   "avg_coupon": 5.82,
+   "avg_years_to_final": 5.412731006160164,
+   "final_redemption_by_year": {
+    "2032": 148750000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 148750000
+   }
+  ]
+ }
 }

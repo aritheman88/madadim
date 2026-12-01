@@ -533,5 +533,112 @@
   }
  ],
  "board_as_of": "2026-11-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1189398,
+    "isin": "IL0011893984",
+    "symbol": "אלפק.ק6",
+    "name": "אלה פקדון אגח ו",
+    "type": "אג\"ח מובנית",
+    "par": 2675326000,
+    "market_value_m": 3209.054,
+    "price": 119.95,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1197045,
+    "isin": "IL0011970451",
+    "symbol": "אלפק.ק9",
+    "name": "אלה פקדון אגח ט",
+    "type": "אג\"ח מובנית",
+    "par": 62088672,
+    "market_value_m": 59.295,
+    "price": 95.5,
+    "coupon": 5.0,
+    "linkage": "דולר",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1162577,
+    "isin": "IL0011625774",
+    "symbol": "אלפק.ק5",
+    "name": "אלה פקדון אגח ה",
+    "type": "אג\"ח מובנית",
+    "par": 737886065,
+    "market_value_m": 840.378,
+    "price": 113.89,
+    "coupon": 0.05,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-02-10",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1210384,
+    "isin": "IL0012103847",
+    "symbol": "אלפק.ק10",
+    "name": "אלה פקדון אגח י",
+    "type": "אג\"ח מובנית",
+    "par": 2973488000,
+    "market_value_m": 3300.274,
+    "price": 110.99,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1213453,
+    "isin": "IL0012134537",
+    "symbol": "אלפק.ק11",
+    "name": "אלה פקדון אגחיא",
+    "type": "אג\"ח מובנית",
+    "par": 1763787000,
+    "market_value_m": 1944.575,
+    "price": 110.25,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1217173,
+    "isin": "IL0012171737",
+    "symbol": "אלפק.ק12",
+    "name": "אלה פקדון אגחיב",
+    "type": "אג\"ח מובנית",
+    "par": 625912000,
+    "market_value_m": 682.432,
+    "price": 109.03,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-07-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 6,
+   "total_par": 8838487737,
+   "total_market_value_m": 10036.008,
+   "avg_coupon": 0.43418579010701935,
+   "avg_years_to_final": 6.653428048579056,
+   "final_redemption_by_year": {
+    "2030": 2737414672,
+    "2031": 737886065,
+    "2034": 2973488000,
+    "2035": 2389699000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 8838487737
+   }
+  ]
+ }
 }

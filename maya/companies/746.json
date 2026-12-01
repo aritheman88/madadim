@@ -903,5 +903,54 @@
   }
  ],
  "board_as_of": "2026-04-30",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 7460389,
+    "isin": "IL0074603890",
+    "symbol": "שטרס.ק5",
+    "name": "שטראוס אגח ה",
+    "type": "אג\"ח",
+    "par": 120622400,
+    "market_value_m": 121.587,
+    "price": 100.8,
+    "coupon": 2.61,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7460421,
+    "isin": "IL0074604211",
+    "symbol": "שטרס.ק6",
+    "name": "שטראוס אגח ו",
+    "type": "אג\"ח",
+    "par": 2037518599,
+    "market_value_m": 1808.705,
+    "price": 88.77,
+    "coupon": 1.9,
+    "linkage": "לא צמוד",
+    "redemption": "2037-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 2158140999,
+   "total_market_value_m": 1930.292,
+   "avg_coupon": 1.939683182905882,
+   "avg_years_to_final": 10.020060860667739,
+   "final_redemption_by_year": {
+    "2027": 120622400,
+    "2037": 2037518599
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2158140999
+   }
+  ]
+ }
 }

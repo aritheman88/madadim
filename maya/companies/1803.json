@@ -895,5 +895,54 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1217660,
+    "isin": "IL0012176603",
+    "symbol": "משקא.ק2",
+    "name": "משק אנרג אגח ב",
+    "type": "אג\"ח",
+    "par": 348911000,
+    "market_value_m": 373.684,
+    "price": 107.1,
+    "coupon": 4.18,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1223718,
+    "isin": "IL0012237181",
+    "symbol": "משקא.ק3",
+    "name": "משק אנרג אגח ג",
+    "type": "אג\"ח",
+    "par": 582009000,
+    "market_value_m": 625.427,
+    "price": 107.46,
+    "coupon": 4.78,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 930920000,
+   "total_market_value_m": 999.1110000000001,
+   "avg_coupon": 4.5551185923602455,
+   "avg_years_to_final": 5.3333866804259165,
+   "final_redemption_by_year": {
+    "2030": 348911000,
+    "2032": 582009000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 930920000
+   }
+  ]
+ }
 }

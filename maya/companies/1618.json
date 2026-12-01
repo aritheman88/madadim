@@ -901,5 +901,82 @@
   }
  ],
  "board_as_of": "2025-07-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1140102,
+    "isin": "IL0011401028",
+    "symbol": "אשקב.ק3",
+    "name": "אשטרום קב אגח ג",
+    "type": "אג\"ח",
+    "par": 504606947,
+    "market_value_m": 512.832,
+    "price": 101.63,
+    "coupon": 4.3,
+    "linkage": "לא צמוד",
+    "redemption": "2029-01-15",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1182989,
+    "isin": "IL0011829897",
+    "symbol": "אשקב.ק4",
+    "name": "אשטרום קב אגח ד",
+    "type": "אג\"ח",
+    "par": 1308115150,
+    "market_value_m": 1480.525,
+    "price": 113.18,
+    "coupon": 0.75,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1199579,
+    "isin": "IL0011995797",
+    "symbol": "אשקב.ק5",
+    "name": "אשטרום קב אגח ה",
+    "type": "אג\"ח",
+    "par": 825067400,
+    "market_value_m": 941.732,
+    "price": 114.14,
+    "coupon": 4.08,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1197714,
+    "isin": "IL0011977142",
+    "symbol": "אשקב.נמ2",
+    "name": "אשטרם קב נעמ2-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 550000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 3187789497,
+   "total_market_value_m": 2935.089,
+   "avg_coupon": 2.470694205891745,
+   "avg_years_to_final": 3.838084364177414,
+   "final_redemption_by_year": {
+    "2029": 1812722097,
+    "2032": 825067400
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 3187789497
+   }
+  ]
+ }
 }

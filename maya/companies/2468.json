@@ -625,5 +625,54 @@
   }
  ],
  "board_as_of": "2025-07-24",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1225887,
+    "isin": "IL0012258872",
+    "symbol": "אאפל.ק1",
+    "name": "אמריקן אק אגח א",
+    "type": "אג\"ח",
+    "par": 525000000,
+    "market_value_m": 540.75,
+    "price": 103.0,
+    "coupon": 6.6,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1234814,
+    "isin": "IL0012348145",
+    "symbol": "אאפל.ק2",
+    "name": "אמריקן אק אגח ב",
+    "type": "אג\"ח",
+    "par": 450000000,
+    "market_value_m": 449.595,
+    "price": 99.91,
+    "coupon": 6.3,
+    "linkage": "לא צמוד",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 975000000,
+   "total_market_value_m": 990.345,
+   "avg_coupon": 6.461538461538462,
+   "avg_years_to_final": 3.2742589375032902,
+   "final_redemption_by_year": {
+    "2029": 525000000,
+    "2030": 450000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 975000000
+   }
+  ]
+ }
 }

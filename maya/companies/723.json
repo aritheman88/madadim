@@ -784,5 +784,54 @@
   }
  ],
  "board_as_of": "2026-11-13",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1193077,
+    "isin": "IL0011930778",
+    "symbol": "נסטר.ק13",
+    "name": "נורסטאר אגח יג",
+    "type": "אג\"ח",
+    "par": 339278321,
+    "market_value_m": 316.92,
+    "price": 93.41,
+    "coupon": 4.75,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1223585,
+    "isin": "IL0012235854",
+    "symbol": "נסטר.ק14",
+    "name": "נורסטאר אגח יד",
+    "type": "אג\"ח",
+    "par": 173394717,
+    "market_value_m": 136.358,
+    "price": 78.64,
+    "coupon": 6.2,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2032-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 512673038,
+   "total_market_value_m": 453.278,
+   "avg_coupon": 5.240414593735667,
+   "avg_years_to_final": 2.683463327334247,
+   "final_redemption_by_year": {
+    "2028": 339278321,
+    "2032": 173394717
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 512673038
+   }
+  ]
+ }
 }

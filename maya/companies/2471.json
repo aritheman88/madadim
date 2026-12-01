@@ -740,5 +740,68 @@
   }
  ],
  "board_as_of": "2025-08-27",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1245323,
+    "isin": "IL0012453234",
+    "symbol": "אמפא.נ3",
+    "name": "אמפא מסחרי 3",
+    "type": "נייר ערך מסחרי",
+    "par": 250000000,
+    "market_value_m": 252.825,
+    "price": 1011.3,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-07-29",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229285,
+    "isin": "IL0012292855",
+    "symbol": "אמפא.ק1",
+    "name": "אמפא אגח א",
+    "type": "אג\"ח",
+    "par": 1746682000,
+    "market_value_m": 1821.789,
+    "price": 104.3,
+    "coupon": 3.32,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1236082,
+    "isin": "IL0012360827",
+    "symbol": "אמפאנע2ל",
+    "name": "אמפא נעמ2-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 200000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 2196682000,
+   "total_market_value_m": 2074.614,
+   "avg_coupon": 3.32,
+   "avg_years_to_final": 6.2806633110559025,
+   "final_redemption_by_year": {
+    "2027": 250000000,
+    "2034": 1746682000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 2196682000
+   }
+  ]
+ }
 }

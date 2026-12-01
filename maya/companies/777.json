@@ -1019,5 +1019,83 @@
   }
  ],
  "board_as_of": "2026-10-28",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 7770217,
+    "isin": "IL0077702178",
+    "symbol": "שפרסל.ק6",
+    "name": "שופרסל אגח ו",
+    "type": "אג\"ח",
+    "par": 203963275,
+    "market_value_m": 253.424,
+    "price": 124.25,
+    "coupon": 4.3,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-10-08",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7770191,
+    "isin": "IL0077701915",
+    "symbol": "שפרסל.ק4",
+    "name": "שופרסל אגח ד",
+    "type": "אג\"ח",
+    "par": 88573500,
+    "market_value_m": 107.838,
+    "price": 121.75,
+    "coupon": 2.99,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-10-08",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7770209,
+    "isin": "IL0077702095",
+    "symbol": "שפרסל.ק5",
+    "name": "שופרסל אגח ה",
+    "type": "אג\"ח",
+    "par": 309729360,
+    "market_value_m": 317.937,
+    "price": 102.65,
+    "coupon": 5.09,
+    "linkage": "לא צמוד",
+    "redemption": "2029-10-08",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 7770258,
+    "isin": "IL0077702582",
+    "symbol": "שפרסל.ק7",
+    "name": "שופרסל אגח ז",
+    "type": "אג\"ח",
+    "par": 598458000,
+    "market_value_m": 598.398,
+    "price": 99.99,
+    "coupon": 3.52,
+    "linkage": "לא צמוד",
+    "redemption": "2030-08-20",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 1200724135,
+   "total_market_value_m": 1277.597,
+   "avg_coupon": 4.018384664101051,
+   "avg_years_to_final": 3.1142983790900636,
+   "final_redemption_by_year": {
+    "2028": 203963275,
+    "2029": 398302860,
+    "2030": 598458000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1200724135
+   }
+  ]
+ }
 }

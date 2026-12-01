@@ -631,5 +631,39 @@
   }
  ],
  "board_as_of": "2026-03-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1226273,
+    "isin": "IL0012262734",
+    "symbol": "סונד.ק1",
+    "name": "סונול נד אגח א",
+    "type": "אג\"ח",
+    "par": 180000000,
+    "market_value_m": 188.91,
+    "price": 104.95,
+    "coupon": 3.17,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2034-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 180000000,
+   "total_market_value_m": 188.91,
+   "avg_coupon": 3.17,
+   "avg_years_to_final": 7.578370978781656,
+   "final_redemption_by_year": {
+    "2034": 180000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 180000000
+   }
+  ]
+ }
 }

@@ -1017,5 +1017,54 @@
   }
  ],
  "board_as_of": "2026-11-22",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1218833,
+    "isin": "IL0012188335",
+    "symbol": "חגגא.ק5",
+    "name": "חגג אירופה אגחה",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 187.0,
+    "price": 93.5,
+    "coupon": 5.0,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1241231,
+    "isin": "IL0012412313",
+    "symbol": "חגגא.ק6",
+    "name": "חגג אירופה אגחו",
+    "type": "אג\"ח",
+    "par": 175000000,
+    "market_value_m": 170.205,
+    "price": 97.26,
+    "coupon": 6.38,
+    "linkage": "לא צמוד",
+    "redemption": "2032-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 375000000,
+   "total_market_value_m": 357.20500000000004,
+   "avg_coupon": 5.644,
+   "avg_years_to_final": 3.749577914670317,
+   "final_redemption_by_year": {
+    "2029": 200000000,
+    "2032": 175000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 375000000
+   }
+  ]
+ }
 }

@@ -863,5 +863,169 @@
   }
  ],
  "board_as_of": "2026-07-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1233410,
+    "isin": "IL0012334103",
+    "symbol": "מישק.נ5",
+    "name": "מימון יש מסחרי5",
+    "type": "נייר ערך מסחרי",
+    "par": 236022000,
+    "market_value_m": 244.299,
+    "price": 1035.07,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-18",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1191659,
+    "isin": "IL0011916595",
+    "symbol": "מישק.ק6",
+    "name": "מימון ישיר אגחו",
+    "type": "אג\"ח",
+    "par": 279252500,
+    "market_value_m": 311.422,
+    "price": 111.52,
+    "coupon": 3.54,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1239680,
+    "isin": "IL0012396805",
+    "symbol": "מישק.נ6",
+    "name": "מימון יש מסחרי6",
+    "type": "נייר ערך מסחרי",
+    "par": 294510000,
+    "market_value_m": 300.989,
+    "price": 1022.0,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-04-20",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247212,
+    "isin": "IL0012472127",
+    "symbol": "מישק.נ7",
+    "name": "מימון יש מסחרי7",
+    "type": "נייר ערך מסחרי",
+    "par": 294631000,
+    "market_value_m": 296.826,
+    "price": 1007.45,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-09-07",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1182831,
+    "isin": "IL0011828311",
+    "symbol": "מישק.ק5",
+    "name": "מימון ישיר אגחה",
+    "type": "אג\"ח",
+    "par": 1524907757,
+    "market_value_m": 1723.908,
+    "price": 113.05,
+    "coupon": 1.0,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2031-07-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1220128,
+    "isin": "IL0012201286",
+    "symbol": "מישק.ק7",
+    "name": "מימון ישיר אגחז",
+    "type": "אג\"ח",
+    "par": 1185823000,
+    "market_value_m": 1258.395,
+    "price": 106.12,
+    "coupon": 3.52,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2035-04-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1242601,
+    "isin": "IL0012426016",
+    "symbol": "מישק.ק8",
+    "name": "מימון ישיר אגחח",
+    "type": "אג\"ח",
+    "par": 422797000,
+    "market_value_m": 423.939,
+    "price": 100.27,
+    "coupon": 2.85,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2036-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1141431,
+    "isin": "IL0011414310",
+    "symbol": "מימו.יש1",
+    "name": "מימון ישיר 1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 235148000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   },
+   {
+    "id": 1196666,
+    "isin": "IL0011966665",
+    "symbol": "מישק.נמ3",
+    "name": "מימון ישיר נמ3ל",
+    "type": "נייר ערך מסחרי",
+    "par": 180000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   },
+   {
+    "id": 1210574,
+    "isin": "IL0012105743",
+    "symbol": "מישק.נמ4",
+    "name": "מימון ישיר נמ4ל",
+    "type": "נייר ערך מסחרי",
+    "par": 100000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 10,
+   "total_par": 4753091257,
+   "total_market_value_m": 4559.778,
+   "avg_coupon": 2.3126393798169467,
+   "avg_years_to_final": 5.068770773071517,
+   "final_redemption_by_year": {
+    "2026": 236022000,
+    "2027": 868393500,
+    "2031": 1524907757,
+    "2035": 1185823000,
+    "2036": 422797000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 4753091257
+   }
+  ]
+ }
 }

@@ -626,5 +626,124 @@
   }
  ],
  "board_as_of": "2025-11-23",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1224633,
+    "isin": "IL0012246331",
+    "symbol": "דנפק.ק1",
+    "name": "דניאל פק אגח א",
+    "type": "אג\"ח מובנית",
+    "par": 582621000,
+    "market_value_m": 625.211,
+    "price": 107.31,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-07-02",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1227206,
+    "isin": "IL0012272063",
+    "symbol": "דנפק.ק2",
+    "name": "דניאל פק אגח ב",
+    "type": "אג\"ח מובנית",
+    "par": 1000000000,
+    "market_value_m": 1066.4,
+    "price": 106.64,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-08-14",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1230432,
+    "isin": "IL0012304320",
+    "symbol": "דנפק.ק3",
+    "name": "דניאל פק אגח ג",
+    "type": "אג\"ח מובנית",
+    "par": 1000000000,
+    "market_value_m": 1049.5,
+    "price": 104.95,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-10-23",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1236959,
+    "isin": "IL0012369596",
+    "symbol": "דנפק.ק4",
+    "name": "דניאל פק אגח ד",
+    "type": "אג\"ח מובנית",
+    "par": 725871000,
+    "market_value_m": 749.752,
+    "price": 103.29,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-02-24",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1239920,
+    "isin": "IL0012399205",
+    "symbol": "דנפק.ק6",
+    "name": "דניאל פק אגח ו",
+    "type": "אג\"ח מובנית",
+    "par": 908000000,
+    "market_value_m": 932.062,
+    "price": 102.65,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-04-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1244821,
+    "isin": "IL0012448218",
+    "symbol": "דנפק.ק5",
+    "name": "דניאל פק אגח ה",
+    "type": "אג\"ח מובנית",
+    "par": 1000000000,
+    "market_value_m": 1018.7,
+    "price": 101.87,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-07-14",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1248483,
+    "isin": "IL0012484833",
+    "symbol": "דנפק.ק7",
+    "name": "דניאל פק אגח ז",
+    "type": "אג\"ח מובנית",
+    "par": 632588000,
+    "market_value_m": 637.902,
+    "price": 100.84,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-10-13",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 7,
+   "total_par": 5849080000,
+   "total_market_value_m": 6079.527,
+   "avg_coupon": null,
+   "avg_years_to_final": 9.181296121933041,
+   "final_redemption_by_year": {
+    "2035": 2582621000,
+    "2036": 3266459000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 5849080000
+   }
+  ]
+ }
 }

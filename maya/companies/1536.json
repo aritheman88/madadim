@@ -615,5 +615,68 @@
   }
  ],
  "board_as_of": "2024-05-16",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1139716,
+    "isin": "IL0011397168",
+    "symbol": "לשנכ.ק2",
+    "name": "לוינשט נכ אגח ב",
+    "type": "אג\"ח",
+    "par": 37625800,
+    "market_value_m": 46.065,
+    "price": 122.43,
+    "coupon": 2.3,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2027-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1182799,
+    "isin": "IL0011827990",
+    "symbol": "לשנכ.ק3",
+    "name": "לוינשט נכ אגח ג",
+    "type": "אג\"ח",
+    "par": 208800000,
+    "market_value_m": 202.891,
+    "price": 97.17,
+    "coupon": 1.9,
+    "linkage": "לא צמוד",
+    "redemption": "2029-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1208347,
+    "isin": "IL0012083478",
+    "symbol": "לשנכ.נמ1",
+    "name": "לוינשט נכ נעמ1ל",
+    "type": "נייר ערך מסחרי",
+    "par": 110000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 356425800,
+   "total_market_value_m": 248.956,
+   "avg_coupon": 1.9610744491851098,
+   "avg_years_to_final": 2.7772387244742287,
+   "final_redemption_by_year": {
+    "2027": 37625800,
+    "2029": 208800000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 356425800
+   }
+  ]
+ }
 }

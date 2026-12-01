@@ -622,5 +622,39 @@
   }
  ],
  "board_as_of": "2025-01-05",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1224690,
+    "isin": "IL0012246901",
+    "symbol": "יצוא.ק2",
+    "name": "יצוא אגח ב",
+    "type": "אג\"ח",
+    "par": 100000000,
+    "market_value_m": 103.11,
+    "price": 103.11,
+    "coupon": 5.03,
+    "linkage": "לא צמוד",
+    "redemption": "2031-12-21",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 100000000,
+   "total_market_value_m": 103.11,
+   "avg_coupon": 5.03,
+   "avg_years_to_final": 5.054072553045859,
+   "final_redemption_by_year": {
+    "2031": 100000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 100000000
+   }
+  ]
+ }
 }

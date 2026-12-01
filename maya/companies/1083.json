@@ -897,5 +897,84 @@
   }
  ],
  "board_as_of": "2026-05-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1162353,
+    "isin": "IL0011623530",
+    "symbol": "קרנז.ק4",
+    "name": "קרדן נדלן אגח ד",
+    "type": "אג\"ח",
+    "par": 38873250,
+    "market_value_m": 39.196,
+    "price": 100.83,
+    "coupon": 2.4,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1172725,
+    "isin": "IL0011727257",
+    "symbol": "קרנז.ק5",
+    "name": "קרדן נדלן אגח ה",
+    "type": "אג\"ח",
+    "par": 179420663,
+    "market_value_m": 176.335,
+    "price": 98.28,
+    "coupon": 2.5,
+    "linkage": "לא צמוד",
+    "redemption": "2028-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1217553,
+    "isin": "IL0012175530",
+    "symbol": "קרנד.ק6",
+    "name": "קרדן נדלן אגח ו",
+    "type": "אג\"ח",
+    "par": 376510000,
+    "market_value_m": 388.671,
+    "price": 103.23,
+    "coupon": 5.46,
+    "linkage": "לא צמוד",
+    "redemption": "2030-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1248665,
+    "isin": "IL0012486655",
+    "symbol": "קרנד.ק7",
+    "name": "קרדן נדלן אגח ז",
+    "type": "אג\"ח",
+    "par": 171998000,
+    "market_value_m": 171.121,
+    "price": 99.49,
+    "coupon": 5.7,
+    "linkage": "לא צמוד",
+    "redemption": "2034-01-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 4,
+   "total_par": 766801913,
+   "total_market_value_m": 775.323,
+   "avg_coupon": 4.666108152367116,
+   "avg_years_to_final": 4.085387887143627,
+   "final_redemption_by_year": {
+    "2026": 38873250,
+    "2028": 179420663,
+    "2030": 376510000,
+    "2034": 171998000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 766801913
+   }
+  ]
+ }
 }

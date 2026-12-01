@@ -786,5 +786,69 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 4250270,
+    "isin": "IL0042502703",
+    "symbol": "צרפת.ק12",
+    "name": "צרפתי אגח יב",
+    "type": "אג\"ח",
+    "par": 87500000,
+    "market_value_m": 89.259,
+    "price": 102.01,
+    "coupon": 5.1,
+    "linkage": "לא צמוד",
+    "redemption": "2027-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1204734,
+    "isin": "IL0012047341",
+    "symbol": "צרפת.ק13",
+    "name": "צרפתי אגח יג",
+    "type": "אג\"ח",
+    "par": 215000000,
+    "market_value_m": 222.461,
+    "price": 103.47,
+    "coupon": 5.79,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1234798,
+    "isin": "IL0012347980",
+    "symbol": "צרפת.ק14",
+    "name": "צרפתי אגח יד",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 195.14,
+    "price": 97.57,
+    "coupon": 4.99,
+    "linkage": "לא צמוד",
+    "redemption": "2032-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 502500000,
+   "total_market_value_m": 506.86,
+   "avg_coupon": 5.351442786069652,
+   "avg_years_to_final": 3.6265353587980695,
+   "final_redemption_by_year": {
+    "2027": 87500000,
+    "2029": 215000000,
+    "2032": 200000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 502500000
+   }
+  ]
+ }
 }

@@ -801,5 +801,39 @@
   }
  ],
  "board_as_of": "2026-05-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1229418,
+    "isin": "IL0012294182",
+    "symbol": "בסרה.ק1",
+    "name": "בסר הנדסה אגח א",
+    "type": "אג\"ח",
+    "par": 180971000,
+    "market_value_m": 186.328,
+    "price": 102.96,
+    "coupon": 6.25,
+    "linkage": "לא צמוד",
+    "redemption": "2032-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 180971000,
+   "total_market_value_m": 186.328,
+   "avg_coupon": 6.25,
+   "avg_years_to_final": 5.579739904175223,
+   "final_redemption_by_year": {
+    "2032": 180971000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 180971000
+   }
+  ]
+ }
 }

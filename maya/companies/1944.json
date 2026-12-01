@@ -718,5 +718,53 @@
   }
  ],
  "board_as_of": "2026-04-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1214675,
+    "isin": "IL0012146754",
+    "symbol": "מכלל.ק2",
+    "name": "מכלול אגח ב",
+    "type": "אג\"ח",
+    "par": 335941680,
+    "market_value_m": 347.632,
+    "price": 103.48,
+    "coupon": 6.6,
+    "linkage": "לא צמוד",
+    "redemption": "2028-06-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1227818,
+    "isin": "IL0012278185",
+    "symbol": "מכלל.נמ1",
+    "name": "מכלול נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 500000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 835941680,
+   "total_market_value_m": 347.632,
+   "avg_coupon": 6.6,
+   "avg_years_to_final": 1.5797399041752225,
+   "final_redemption_by_year": {
+    "2028": 335941680
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 835941680
+   }
+  ]
+ }
 }

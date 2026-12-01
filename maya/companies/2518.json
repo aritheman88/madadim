@@ -779,5 +779,54 @@
   }
  ],
  "board_as_of": "2026-09-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1232768,
+    "isin": "IL0012327685",
+    "symbol": "ארנמ.ק1",
+    "name": "אוריון נכס אגחא",
+    "type": "אג\"ח",
+    "par": 1180000000,
+    "market_value_m": 1181.77,
+    "price": 100.15,
+    "coupon": 4.38,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1232776,
+    "isin": "IL0012327768",
+    "symbol": "ארנמ.ק2",
+    "name": "אוריון נכס אגחב",
+    "type": "אג\"ח",
+    "par": 200000000,
+    "market_value_m": 173.9,
+    "price": 86.95,
+    "coupon": 5.5,
+    "linkage": "לא צמוד",
+    "redemption": "2030-06-30",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 1380000000,
+   "total_market_value_m": 1355.67,
+   "avg_coupon": 4.542318840579711,
+   "avg_years_to_final": 2.939261375472428,
+   "final_redemption_by_year": {
+    "2029": 1180000000,
+    "2030": 200000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1380000000
+   }
+  ]
+ }
 }

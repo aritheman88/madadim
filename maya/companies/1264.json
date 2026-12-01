@@ -1090,5 +1090,68 @@
   }
  ],
  "board_as_of": "2023-11-06",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1174564,
+    "isin": "IL0011745648",
+    "symbol": "אלקנד.ק6",
+    "name": "אלקטרהנדלן אגחו",
+    "type": "אג\"ח",
+    "par": 275718318,
+    "market_value_m": 261.795,
+    "price": 94.95,
+    "coupon": 2.85,
+    "linkage": "לא צמוד",
+    "redemption": "2030-05-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1203553,
+    "isin": "IL0012035536",
+    "symbol": "אלקנד.ק7",
+    "name": "אלקטרהנדלן אגחז",
+    "type": "אג\"ח",
+    "par": 342013800,
+    "market_value_m": 334.626,
+    "price": 97.84,
+    "coupon": 6.07,
+    "linkage": "לא צמוד",
+    "redemption": "2034-11-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1225432,
+    "isin": "IL0012254327",
+    "symbol": "אלקננע1ל",
+    "name": "אלקט נדל נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 200000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 817732118,
+   "total_market_value_m": 596.421,
+   "avg_coupon": 4.6327864278217765,
+   "avg_years_to_final": 5.987053599607877,
+   "final_redemption_by_year": {
+    "2030": 275718318,
+    "2034": 342013800
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 817732118
+   }
+  ]
+ }
 }

@@ -781,5 +781,39 @@
   }
  ],
  "board_as_of": "2026-09-15",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1197763,
+    "isin": "IL0011977639",
+    "symbol": "אורנ.ק3",
+    "name": "אורון קב אגח ג",
+    "type": "אג\"ח",
+    "par": 276350998,
+    "market_value_m": 295.613,
+    "price": 106.97,
+    "coupon": 8.0,
+    "linkage": "לא צמוד",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 276350998,
+   "total_market_value_m": 295.613,
+   "avg_coupon": 8.0,
+   "avg_years_to_final": 2.5817932922655715,
+   "final_redemption_by_year": {
+    "2029": 276350998
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 276350998
+   }
+  ]
+ }
 }

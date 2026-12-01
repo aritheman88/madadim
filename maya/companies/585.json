@@ -658,5 +658,39 @@
   }
  ],
  "board_as_of": "2025-07-18",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 5850110,
+    "isin": "IL0058501102",
+    "symbol": "הראל.ק1",
+    "name": "הראל השק אגח א",
+    "type": "אג\"ח",
+    "par": 866585739,
+    "market_value_m": 788.593,
+    "price": 91.0,
+    "coupon": 1.95,
+    "linkage": "לא צמוד",
+    "redemption": "2035-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 866585739,
+   "total_market_value_m": 788.593,
+   "avg_coupon": 1.95,
+   "avg_years_to_final": 9.08145106091718,
+   "final_redemption_by_year": {
+    "2035": 866585739
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 866585739
+   }
+  ]
+ }
 }

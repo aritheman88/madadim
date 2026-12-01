@@ -927,5 +927,68 @@
   }
  ],
  "board_as_of": "2026-05-20",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1143080,
+    "isin": "IL0011430803",
+    "symbol": "סלקם.ק12",
+    "name": "סלקום אגח יב",
+    "type": "אג\"ח",
+    "par": 531991444,
+    "market_value_m": 538.641,
+    "price": 101.25,
+    "coupon": 2.5,
+    "linkage": "לא צמוד",
+    "redemption": "2028-01-05",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1189190,
+    "isin": "IL0011891905",
+    "symbol": "סלקם.ק13",
+    "name": "סלקום אגח יג",
+    "type": "אג\"ח",
+    "par": 420677750,
+    "market_value_m": 434.855,
+    "price": 103.37,
+    "coupon": 4.73,
+    "linkage": "לא צמוד",
+    "redemption": "2030-01-06",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1203033,
+    "isin": "IL0012030339",
+    "symbol": "סלקם-נמ1",
+    "name": "סלקום נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 200000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 3,
+   "total_par": 1152669194,
+   "total_market_value_m": 973.496,
+   "avg_coupon": 3.4847189227995545,
+   "avg_years_to_final": 1.9801097614070762,
+   "final_redemption_by_year": {
+    "2028": 531991444,
+    "2030": 420677750
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1152669194
+   }
+  ]
+ }
 }

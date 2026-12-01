@@ -606,5 +606,97 @@
   }
  ],
  "board_as_of": "2025-11-25",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1213503,
+    "isin": "IL0012135039",
+    "symbol": "פלוס.ק1",
+    "name": "פאי פלוס אגח א",
+    "type": "אג\"ח מובנית",
+    "par": 2085520000,
+    "market_value_m": 2284.062,
+    "price": 109.52,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2034-11-14",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1214451,
+    "isin": "IL0012144510",
+    "symbol": "פלוס.ק2",
+    "name": "פאי פלוס אגח ב",
+    "type": "אג\"ח מובנית",
+    "par": 908000000,
+    "market_value_m": 999.436,
+    "price": 110.07,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2034-12-04",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1216183,
+    "isin": "IL0012161837",
+    "symbol": "פלוס.ק3",
+    "name": "פאי פלוס אגח ג",
+    "type": "אג\"ח מובנית",
+    "par": 944200000,
+    "market_value_m": 1034.277,
+    "price": 109.54,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-01-19",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1218718,
+    "isin": "IL0012187188",
+    "symbol": "פלוס.ק4",
+    "name": "פאי פלוס אגח ד",
+    "type": "אג\"ח מובנית",
+    "par": 961738000,
+    "market_value_m": 1045.794,
+    "price": 108.74,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2035-03-05",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1249812,
+    "isin": "IL0012498122",
+    "symbol": "פלוס.ק5",
+    "name": "פאי פלוס אגח ה",
+    "type": "אג\"ח מובנית",
+    "par": 900000000,
+    "market_value_m": 904.5,
+    "price": 100.5,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2036-11-12",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 5,
+   "total_par": 5799458000,
+   "total_market_value_m": 6268.069,
+   "avg_coupon": null,
+   "avg_years_to_final": 8.351582021341379,
+   "final_redemption_by_year": {
+    "2034": 2993520000,
+    "2035": 1905938000,
+    "2036": 900000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 5799458000
+   }
+  ]
+ }
 }

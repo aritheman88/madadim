@@ -678,5 +678,53 @@
   }
  ],
  "board_as_of": "2026-11-09",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1110915,
+    "isin": "IL0011109159",
+    "symbol": "אדמה.ק2",
+    "name": "אדמה אגח ב",
+    "type": "אג\"ח",
+    "par": 1559222940,
+    "market_value_m": 2472.304,
+    "price": 158.56,
+    "coupon": 5.15,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2036-11-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1229178,
+    "isin": "IL0012291782",
+    "symbol": "אדמנע3ל",
+    "name": "אדמה נעמ$3-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 40000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 1599222940,
+   "total_market_value_m": 2472.304,
+   "avg_coupon": 5.15,
+   "avg_years_to_final": 9.998631074606434,
+   "final_redemption_by_year": {
+    "2036": 1559222940
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1599222940
+   }
+  ]
+ }
 }

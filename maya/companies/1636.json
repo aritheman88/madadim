@@ -872,5 +872,126 @@
   }
  ],
  "board_as_of": "2026-03-01",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1161678,
+    "isin": "IL0011616781",
+    "symbol": "אלדת.ק6",
+    "name": "אלדן תחבו אגח ו",
+    "type": "אג\"ח",
+    "par": 86465434,
+    "market_value_m": 87.33,
+    "price": 100.91,
+    "coupon": 2.8,
+    "linkage": "לא צמוד",
+    "redemption": "2026-12-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1184779,
+    "isin": "IL0011847790",
+    "symbol": "אלדת.ק7",
+    "name": "אלדן תחבו אגח ז",
+    "type": "אג\"ח",
+    "par": 161556500,
+    "market_value_m": 185.628,
+    "price": 114.9,
+    "coupon": 1.0,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-07-01",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1192442,
+    "isin": "IL0011924425",
+    "symbol": "אלדת.ק8",
+    "name": "אלדן תחבו אגח ח",
+    "type": "אג\"ח",
+    "par": 313319137,
+    "market_value_m": 354.897,
+    "price": 113.27,
+    "coupon": 3.23,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2029-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1192459,
+    "isin": "IL0011924599",
+    "symbol": "אלדת.ק9",
+    "name": "אלדן תחבו אגח ט",
+    "type": "אג\"ח",
+    "par": 302003540,
+    "market_value_m": 311.758,
+    "price": 103.23,
+    "coupon": 5.65,
+    "linkage": "לא צמוד",
+    "redemption": "2030-09-30",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1225283,
+    "isin": "IL0012252834",
+    "symbol": "אלדת.ק10",
+    "name": "אלדן תחבו אגח י",
+    "type": "אג\"ח",
+    "par": 329596200,
+    "market_value_m": 338.528,
+    "price": 102.71,
+    "coupon": 3.04,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2033-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1225291,
+    "isin": "IL0012252917",
+    "symbol": "אלדת.ק11",
+    "name": "אלדן תחבו אגחיא",
+    "type": "אג\"ח",
+    "par": 650310300,
+    "market_value_m": 657.399,
+    "price": 101.09,
+    "coupon": 4.95,
+    "linkage": "לא צמוד",
+    "redemption": "2033-03-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1247618,
+    "isin": "IL0012476185",
+    "symbol": "אלדנעמ1ל",
+    "name": "אלדן נעמ1-ל",
+    "type": "נייר ערך מסחרי",
+    "par": 150000000,
+    "market_value_m": null,
+    "price": null,
+    "coupon": null,
+    "linkage": null,
+    "redemption": null,
+    "price_date": null
+   }
+  ],
+  "summary": {
+   "count": 7,
+   "total_par": 1993251111,
+   "total_market_value_m": 1935.54,
+   "avg_coupon": 3.9837268605937655,
+   "avg_years_to_final": 4.70387813449146,
+   "final_redemption_by_year": {
+    "2026": 86465434,
+    "2029": 474875637,
+    "2030": 302003540,
+    "2033": 979906500
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 1993251111
+   }
+  ]
+ }
 }

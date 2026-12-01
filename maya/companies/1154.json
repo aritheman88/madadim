@@ -664,5 +664,53 @@
   }
  ],
  "board_as_of": "2023-12-31",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1105535,
+    "isin": "IL0011055352",
+    "symbol": "קרנו.ק1",
+    "name": "קרדן אןוי אגח א",
+    "type": "אג\"ח",
+    "par": 86538656,
+    "market_value_m": 3.384,
+    "price": 3.91,
+    "coupon": 6.8,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   },
+   {
+    "id": 1113034,
+    "isin": "IL0011130346",
+    "symbol": "קרנו.ק2",
+    "name": "קרדן אןוי אגח ב",
+    "type": "אג\"ח",
+    "par": 454145280,
+    "market_value_m": 80.974,
+    "price": 17.83,
+    "coupon": 6.8,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2026-12-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 2,
+   "total_par": 540683936,
+   "total_market_value_m": 84.358,
+   "avg_coupon": 6.800000000000001,
+   "avg_years_to_final": 0.08213552361396304,
+   "final_redemption_by_year": {
+    "2026": 540683936
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 540683936
+   }
+  ]
+ }
 }

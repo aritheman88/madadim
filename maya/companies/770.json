@@ -1048,5 +1048,39 @@
   }
  ],
  "board_as_of": "2026-08-25",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1234673,
+    "isin": "IL0012346735",
+    "symbol": "אקסל.ק1",
+    "name": "אקסל אגח א",
+    "type": "אג\"ח",
+    "par": 55000000,
+    "market_value_m": 52.503,
+    "price": 95.46,
+    "coupon": 5.0,
+    "linkage": "לא צמוד",
+    "redemption": "2032-03-31",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 55000000,
+   "total_market_value_m": 52.503,
+   "avg_coupon": 5.0,
+   "avg_years_to_final": 5.330595482546201,
+   "final_redemption_by_year": {
+    "2032": 55000000
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 55000000
+   }
+  ]
+ }
 }

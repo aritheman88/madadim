@@ -828,5 +828,39 @@
   }
  ],
  "board_as_of": "2026-11-19",
- "parties_as_of": "2026-11-30"
+ "parties_as_of": "2026-11-30",
+ "bonds": {
+  "series": [
+   {
+    "id": 1193341,
+    "isin": "IL0011933418",
+    "symbol": "להב.ק3",
+    "name": "להב אגח ג",
+    "type": "אג\"ח",
+    "par": 383868240,
+    "market_value_m": 438.723,
+    "price": 114.29,
+    "coupon": 3.73,
+    "linkage": "מדד המחירים לצרכן",
+    "redemption": "2028-07-10",
+    "price_date": "2026-11-30"
+   }
+  ],
+  "summary": {
+   "count": 1,
+   "total_par": 383868240,
+   "total_market_value_m": 438.723,
+   "avg_coupon": 3.73,
+   "avg_years_to_final": 1.6071184120465434,
+   "final_redemption_by_year": {
+    "2028": 383868240
+   }
+  },
+  "history": [
+   {
+    "date": "2026-12-01",
+    "total_par": 383868240
+   }
+  ]
+ }
 }
