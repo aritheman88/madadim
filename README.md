@@ -199,7 +199,6 @@ Repo-root `.env` (gitignored, never commit it) holds:
 eia_api = ...      # EIA API key (used by "benchmark exports.py")
 usda_key = ...      # USDA MARS API key
 bls_key = ...      # BLS Public Data API key
-DB_NAME / DB_USER / DB_PASSWORD / DB_HOST / DB_PORT   # RDS, for the lobbyist export
 ```
 `.env.example` lists every key.
 Scripts read it with a small hand-rolled parser (`read_env_value()`, duplicated per-script rather
@@ -259,13 +258,14 @@ python fetch_usda_dairy.py          # needs usda_key in .env
 python fetch_bls_food_cpi.py        # needs bls_key in .env
 python worldenergy/owid_energy_export.py   # standalone page, not the main CATALOG
 ```
-`refresh_all.py` additionally runs `pipelines/lobbyists/export_lobbyist_data.py` →
-`lobbyists/lobbyists_data.json` (full registry history; the page filters by date range).
-It needs the `DB_*` keys in `.env`. The registry tables it reads are kept current by
-the `lobbyist_registry` task of the lobbybot repo (github.com/aritheman88/lobbybot).
+`refresh_all.py` additionally runs the lobbybot repo's (github.com/aritheman88/lobbybot)
+`lobbyists/export_lobbyist_data.py --out <this repo>/lobbyists/lobbyists_data.json` (full
+registry history; the page filters by date range). It needs a lobbybot checkout (`LOBBYBOT_DIR`,
+else `../lobbybot` or `../../lobbybot`) whose own `.env` holds the `DB_*` keys. The registry
+tables it reads are kept current by lobbybot's `lobbyist_registry` task.
 
 Dependencies across all scripts: `requests`, `openpyxl`, `beautifulsoup4` (`pip install requests
-openpyxl beautifulsoup4`); the lobbyist export also needs `psycopg2`, `python-dotenv`.
+openpyxl beautifulsoup4`); the lobbyist export (lobbybot repo) also needs `psycopg2`, `python-dotenv`.
 No `requirements.txt` exists yet.
 
 Then `git add` the changed `*.json` files (and any script changes), commit, and `git push origin

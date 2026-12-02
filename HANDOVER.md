@@ -17,7 +17,7 @@ JS, not real security: everything in this repo is public).
 |---|---|---|
 | This site | `github.com/aritheman88/madadim` (public) | pages, JSON data, the refresh scripts |
 | Trade map app | `github.com/aritheman88/Lobby99-trade` (separate repo) | React source + CBS import downloader for `/trade`. Check it out next to this repo as `trade/` or set `TRADE_APP_DIR`. Has its own `.env` |
-| Lobby99 bots + lobbyist registry | `github.com/aritheman88/lobbybot` (private) | fills the RDS tables that `/lobbyists` and `/trade` read |
+| Lobby99 bots + lobbyist registry | `github.com/aritheman88/lobbybot` (private) | fills the RDS tables that `/lobbyists` and `/trade` read; also holds the `/lobbyists` export script |
 | Database | AWS RDS Postgres, database `lobbybot` | lobbyist registry tables, `monthly_imports`, `hs_codes`, committee sessions |
 | Domain | `madadim.net` DNS points at GitHub Pages | whoever holds the domain registration must keep it renewed |
 
@@ -33,7 +33,7 @@ Then the new owner re-checks Settings → Pages → custom domain.
 | `/` CBS price indices | live CBS API + `*.json` from the fetchers | `refresh_all.py`, monthly | active |
 | `/change/` | live CBS API | nothing to update | active |
 | `/worldenergy/` | `worldenergy/energy_data.json` (Our World in Data) | `refresh_all.py`, monthly | active |
-| `/lobbyists/` | `lobbyists/lobbyists_data.json` | `refresh_all.py` runs `pipelines/lobbyists/export_lobbyist_data.py` (reads RDS) | active |
+| `/lobbyists/` | `lobbyists/lobbyists_data.json` | `refresh_all.py` runs the lobbybot repo's `lobbyists/export_lobbyist_data.py` (reads RDS) | active |
 | `/trade/` | `trade/data/*.json` | `trade_refresh.py`, weekly (needs the Lobby99-trade checkout + RDS) | active |
 | `/maya/` | `maya/` | `pipelines/maya/` (MAYA, ISA iXBRL, SEC), weekly; see its README | active. **Never delete `pipelines/maya/data/snapshots/`**: it is the only history for MAYA-only companies. Optional `pipelines/maya/.env` with `SEC_USER_AGENT` |
 | `/gas/` | `gas/gas_data.json`, `gas/benchmarks.json` | `gas/gas_export.py` and `benchmark exports.py`, by hand | **frozen** (2026-12-01): source DB is not part of the handover; data stays as is |
@@ -43,10 +43,12 @@ Then the new owner re-checks Settings → Pages → custom domain.
 
 1. Clone this repo. For `/trade`, also clone `Lobby99-trade` next to it as `trade/`,
    or set the Windows environment variable `TRADE_APP_DIR` to its `israel-import-map` folder.
+   For `/lobbyists`, also clone `lobbybot` next to it (or set `LOBBYBOT_DIR`): the export
+   script lives there and uses lobbybot's `.env` for the RDS login.
 2. Install Python 3.11+ and: `pip install requests openpyxl beautifulsoup4 psycopg2-binary python-dotenv`.
    (The trade app has its own `requirements.txt`.)
-3. Copy `.env.example` to `.env` and fill it in: API keys, plus RDS credentials for
-   the lobbyist export. Ask the RDS owner for a read-only login.
+3. Copy `.env.example` to `.env` and fill in the API keys. (RDS credentials go in the
+   lobbybot checkout's `.env`. For the export alone, a read-only login is enough.)
 4. Test without touching git: `python refresh_all.py --no-git`.
 5. Register the scheduled tasks (Windows):
    ```

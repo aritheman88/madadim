@@ -10,7 +10,9 @@ README.md. It:
 
   1. Runs each ``fetch_*.py`` / updater script in turn (repo root), plus
      ``worldenergy/owid_energy_export.py``.
-  2. Runs ``pipelines/lobbyists/export_lobbyist_data.py`` to regenerate
+  2. Runs the lobbybot repo's ``lobbyists/export_lobbyist_data.py`` (checkout
+     found via LOBBYBOT_DIR, else ../lobbybot or ../../lobbybot; it reads the
+     DB credentials from lobbybot's own .env) to regenerate
      ``lobbyists/lobbyists_data.json`` here from the Postgres registry. The
      registry itself is kept current by the lobbybot repo's ``lobbyist_registry``
      task (12:00/19:00); this script no longer snapshots it, so that only one
@@ -46,7 +48,19 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
-LOBBY_DIR = REPO / "pipelines" / "lobbyists"
+
+def _lobbybot_dir():
+    """The lobbybot checkout: LOBBYBOT_DIR, else a sibling of this repo or of its parent."""
+    env = os.environ.get("LOBBYBOT_DIR")
+    if env:
+        return Path(env)
+    for cand in (REPO.parent / "lobbybot", REPO.parents[1] / "lobbybot"):
+        if (cand / "lobbyists" / "export_lobbyist_data.py").exists():
+            return cand
+    return REPO.parent / "lobbybot"  # missing: the job fails and says where it looked
+
+
+LOBBY_DIR = _lobbybot_dir() / "lobbyists"
 PY = sys.executable  # same interpreter that launched this script
 
 # Under Task Scheduler our stdout is a redirected file with the OS-default
@@ -71,7 +85,8 @@ JOBS = [
     ("USDA MARS dairy",          REPO,      ["fetch_usda_dairy.py"],           "usda_dairy.json"),
     ("BLS CPI-U food items",     REPO,      ["fetch_bls_food_cpi.py"],         "bls_food_cpi.json"),
     ("OWID world energy",        REPO,      ["worldenergy/owid_energy_export.py"], "worldenergy/energy_data.json"),
-    ("Lobbyist site JSON",       LOBBY_DIR, ["export_lobbyist_data.py"],       "lobbyists/lobbyists_data.json"),
+    ("Lobbyist site JSON",       LOBBY_DIR, ["export_lobbyist_data.py", "--out", str(REPO / "lobbyists" / "lobbyists_data.json")],
+                                                                               "lobbyists/lobbyists_data.json"),
 ]
 
 # Top-level JSON keys whose value is a bare ISO date / datetime are treated as
