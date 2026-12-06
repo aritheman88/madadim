@@ -81,20 +81,30 @@ canvas{width:100%!important;height:100%!important;}
     <p>אתר לובי 99 לא אחראי בכל אופן לכל נזק ו/או הפסד שעלול להיגרם או ייגרם כתוצאה מהסתמכות על הנתונים.</p>
     <hr class="divider">
     <p class="warn">גרסת בטא — הנתונים עשויים להכיל שגיאות</p>
-    <button onclick="document.getElementById('disclaimerOverlay').classList.add('hidden')">הבנתי, המשך</button>
+    <button onclick="dismissDisclaimer()">הבנתי, המשך</button>
   </div>
 </div>
 
 <script>
+// The disclaimer is shown once per browser. Pages with the general disclaimer
+// share one flag; ISI has its own because its text is different.
+function showDisclaimer(){
+  try{ if(localStorage.getItem('madadim_disclaimer_ok')==='1'){ dismissDisclaimer(); return; } }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.remove('hidden');
+}
+function dismissDisclaimer(){
+  try{ localStorage.setItem('madadim_disclaimer_ok','1'); }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.add('hidden');
+}
 (function(){
   const isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.innerWidth < 768;
   if(isMobile){
     document.getElementById('mobileOverlay').classList.remove('hidden');
     document.querySelector('#mobileOverlay button').addEventListener('click', function(){
-      document.getElementById('disclaimerOverlay').classList.remove('hidden');
+      showDisclaimer();
     });
   } else {
-    document.getElementById('disclaimerOverlay').classList.remove('hidden');
+    showDisclaimer();
   }
 })();
 </script>

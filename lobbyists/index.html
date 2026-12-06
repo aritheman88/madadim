@@ -161,11 +161,21 @@ header a.back{margin-left:auto;color:var(--accent);font-family:'IBM Plex Mono',m
 </div>
 
 <script>
-document.getElementById('disclaimerOverlay').classList.remove('hidden');
+showDisclaimer();
+// The disclaimer is shown once per browser. Pages with the general disclaimer
+// share one flag; ISI has its own because its text is different.
+function showDisclaimer(){
+  try{ if(localStorage.getItem('madadim_disclaimer_ok')==='1'){ showPassword(); return; } }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.remove('hidden');
+}
+function dismissDisclaimer(){
+  try{ localStorage.setItem('madadim_disclaimer_ok','1'); }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.add('hidden');
+}
 // The password is asked once per browser: every madadim.net page reads the
 // same localStorage flag, so moving between subpages doesn't ask again.
 function showPassword(){
-  document.getElementById('disclaimerOverlay').classList.add('hidden');
+  dismissDisclaimer();
   try{ if(localStorage.getItem('madadim_pw_ok')==='1') return; }catch(e){}
   document.getElementById('passwordOverlay').classList.remove('hidden');
   setTimeout(()=>document.getElementById('pwInput').focus(),100);

@@ -58,8 +58,10 @@ same month a year earlier) computed at fetch time.
   public `index.html` — it is not real security, just a soft "not ready for randoms yet" gate.
   Don't mistake it for an auth boundary.
   A correct password sets `localStorage['madadim_pw_ok']`, which `showPassword()` checks on every
-  gated page (home, `change/`, `lobbyists/`), so it is asked once per browser. The disclaimer still
-  shows on each page.
+  gated page (home, `change/`, `lobbyists/`), so it is asked once per browser. The disclaimer is
+  also shown once per browser: `showDisclaimer()`/`dismissDisclaimer()` share the flag
+  `madadim_disclaimer_ok` on every page with the general disclaimer; `isi/` has its own text and
+  its own flag (`madadim_isi_disclaimer_ok`).
 - Search matches word-boundary substrings (`matchesWord()`) against a series' `name` or
   `subject`, or plain substring against `code`. This is why, e.g., every BLS series has `US
   CPI-U Index` in its `subject` and `(US CPI)` in its `name` — typing "CPI" needs to reliably
