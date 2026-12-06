@@ -162,14 +162,18 @@ header a.back{margin-left:auto;color:var(--accent);font-family:'IBM Plex Mono',m
 
 <script>
 document.getElementById('disclaimerOverlay').classList.remove('hidden');
+// The password is asked once per browser: every madadim.net page reads the
+// same localStorage flag, so moving between subpages doesn't ask again.
 function showPassword(){
   document.getElementById('disclaimerOverlay').classList.add('hidden');
+  try{ if(localStorage.getItem('madadim_pw_ok')==='1') return; }catch(e){}
   document.getElementById('passwordOverlay').classList.remove('hidden');
   setTimeout(()=>document.getElementById('pwInput').focus(),100);
 }
 function checkPassword(){
   const val = document.getElementById('pwInput').value;
   if(val === 'Lamas'){
+    try{ localStorage.setItem('madadim_pw_ok','1'); }catch(e){}
     document.getElementById('passwordOverlay').classList.add('hidden');
   } else {
     const err = document.getElementById('pwErr');

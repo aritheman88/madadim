@@ -57,6 +57,9 @@ same month a year earlier) computed at fetch time.
   `index.html`) sit in front of the page. The password is hardcoded in plaintext in the tracked,
   public `index.html` — it is not real security, just a soft "not ready for randoms yet" gate.
   Don't mistake it for an auth boundary.
+  A correct password sets `localStorage['madadim_pw_ok']`, which `showPassword()` checks on every
+  gated page (home, `change/`, `lobbyists/`), so it is asked once per browser. The disclaimer still
+  shows on each page.
 - Search matches word-boundary substrings (`matchesWord()`) against a series' `name` or
   `subject`, or plain substring against `code`. This is why, e.g., every BLS series has `US
   CPI-U Index` in its `subject` and `(US CPI)` in its `name` — typing "CPI" needs to reliably
