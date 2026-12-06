@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -749,7 +749,7 @@
   }
  ],
  "board_as_of": "2026-08-30",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -759,20 +759,20 @@
     "name": "רם מוג אר אגח א",
     "type": "אג\"ח",
     "par": 76000000,
-    "market_value_m": 76.927,
-    "price": 101.22,
+    "market_value_m": 76.8,
+    "price": 0.0,
     "coupon": 6.95,
     "linkage": "לא צמוד",
     "redemption": "2030-06-30",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 76000000,
-   "total_market_value_m": 76.927,
+   "total_market_value_m": 76.8,
    "avg_coupon": 6.95,
-   "avg_years_to_final": 3.578370978781656,
+   "avg_years_to_final": 3.564681724845996,
    "final_redemption_by_year": {
     "2030": 76000000
    }

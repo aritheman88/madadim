@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -144,7 +144,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 1427578000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -275,7 +275,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 572589000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -430,7 +430,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 314111000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -561,7 +561,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 386669000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -692,7 +692,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 726798000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -827,8 +827,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 470366000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -878,7 +877,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 1250363000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1012,8 +1011,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 226248000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1063,7 +1061,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 587659000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1197,8 +1195,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 101304000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1248,7 +1245,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 255366000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1382,8 +1379,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 102969000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1433,7 +1429,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 213821000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1566,8 +1562,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 79789000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1617,7 +1612,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 165599000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1751,8 +1746,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 73620000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1802,7 +1796,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 151933000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1903,6 +1897,12 @@
      "end": "2026-06-30",
      "value": 0.23,
      "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 0.53,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1952,7 +1952,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 1.09,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -2122,8 +2122,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 131204000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -2173,7 +2172,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 239133000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -2297,6 +2296,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 30875000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 29016000.0,
      "source": "ixbrl"
     }
    ],
@@ -2423,6 +2428,12 @@
      "end": "2026-06-30",
      "value": 30875000.0,
      "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 29016000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -2547,6 +2558,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 781260000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 778377000.0,
      "source": "ixbrl"
     }
    ],
@@ -2697,6 +2714,12 @@
      "end": "2026-06-30",
      "value": 132499000.0,
      "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 192738000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -2822,6 +2845,12 @@
      "end": "2026-06-30",
      "value": -101624000.0,
      "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": -163722000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": []
@@ -2833,9 +2862,9 @@
   {
    "name": "מקס אורי",
    "security": "מקס סטוק",
-   "capital_pct": 16.51,
-   "voting_pct": 16.51,
-   "market_cap_m": 858.4,
+   "capital_pct": 16.5,
+   "voting_pct": 16.5,
+   "market_cap_m": 880.3,
    "as_of": "2026-01-08"
   },
   {
@@ -2843,7 +2872,7 @@
    "security": "מקס סטוק",
    "capital_pct": 11.17,
    "voting_pct": 11.17,
-   "market_cap_m": 581.0,
+   "market_cap_m": 595.8,
    "as_of": "2026-09-30"
   },
   {
@@ -2851,7 +2880,7 @@
    "security": "מקס סטוק",
    "capital_pct": 8.65,
    "voting_pct": 8.65,
-   "market_cap_m": 449.8,
+   "market_cap_m": 461.3,
    "as_of": "2026-09-30"
   },
   {
@@ -2859,15 +2888,15 @@
    "security": "מקס סטוק",
    "capital_pct": 8.35,
    "voting_pct": 8.35,
-   "market_cap_m": 434.4,
+   "market_cap_m": 445.5,
    "as_of": "2026-01-08"
   },
   {
    "name": "מיטב ק.נאמ",
    "security": "מקס סטוק",
-   "capital_pct": 5.29,
-   "voting_pct": 5.29,
-   "market_cap_m": 274.8,
+   "capital_pct": 5.28,
+   "voting_pct": 5.28,
+   "market_cap_m": 281.9,
    "as_of": "2026-09-30"
   },
   {
@@ -2875,7 +2904,7 @@
    "security": "מקס סטוק",
    "capital_pct": 3.84,
    "voting_pct": 3.84,
-   "market_cap_m": 199.7,
+   "market_cap_m": 204.8,
    "as_of": "2026-06-30"
   },
   {
@@ -2883,7 +2912,7 @@
    "security": "מקס סטוק",
    "capital_pct": 3.42,
    "voting_pct": 3.42,
-   "market_cap_m": 177.9,
+   "market_cap_m": 182.4,
    "as_of": "2026-09-30"
   },
   {
@@ -2891,7 +2920,7 @@
    "security": "מקס סטוק",
    "capital_pct": 2.44,
    "voting_pct": 2.44,
-   "market_cap_m": 126.9,
+   "market_cap_m": 130.1,
    "as_of": "2026-09-30"
   },
   {
@@ -2899,7 +2928,7 @@
    "security": "מקס סטוק",
    "capital_pct": 2.18,
    "voting_pct": 2.18,
-   "market_cap_m": 113.5,
+   "market_cap_m": 116.4,
    "as_of": "2026-09-30"
   },
   {
@@ -2907,7 +2936,7 @@
    "security": "מקס סטוק",
    "capital_pct": 0.29,
    "voting_pct": 0.29,
-   "market_cap_m": 15.0,
+   "market_cap_m": 15.4,
    "as_of": "2026-09-30"
   },
   {
@@ -2980,7 +3009,7 @@
     {
      "security": "מקס סטוק",
      "balance": 23094700.0,
-     "capital_pct": 16.51,
+     "capital_pct": 16.5,
      "as_of": "2026-01-08"
     },
     {
@@ -3191,9 +3220,9 @@
    "holdings": [
     {
      "security": "מקס סטוק אפ2020",
-     "balance": 151100.0,
+     "balance": 146100.0,
      "capital_pct": 0.0,
-     "as_of": "2026-11-26"
+     "as_of": "2026-12-01"
     },
     {
      "security": "מקס סטוק RSU עב",
@@ -3213,9 +3242,9 @@
    "holdings": [
     {
      "security": "מקס סטוק אפ2020",
-     "balance": 131461.0,
+     "balance": 124328.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-03"
     },
     {
      "security": "מקס סטוק RSU עב",
@@ -3249,6 +3278,6 @@
   }
  ],
  "board_as_of": "2026-08-10",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": null
 }

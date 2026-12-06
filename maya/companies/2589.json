@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -330,9 +330,23 @@
   }
  ],
  "board_as_of": "2026-11-19",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
+   {
+    "id": 1250869,
+    "isin": "IL0012508698",
+    "symbol": "אברב.ק2",
+    "name": "אביעד ריב אגח ב",
+    "type": "אג\"ח מובנית",
+    "par": 1000000000,
+    "market_value_m": 1001.0,
+    "price": 0.0,
+    "coupon": 0.1,
+    "linkage": "לא צמוד",
+    "redemption": "2027-12-03",
+    "price_date": "2026-12-04"
+   },
    {
     "id": 1248434,
     "isin": "IL0012484346",
@@ -340,21 +354,22 @@
     "name": "אביעד ריב אגח א",
     "type": "אג\"ח מובנית",
     "par": 1142563000,
-    "market_value_m": 1151.132,
-    "price": 100.75,
+    "market_value_m": 1152.3,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2036-10-14",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
-   "count": 1,
-   "total_par": 1142563000,
-   "total_market_value_m": 1151.132,
-   "avg_coupon": null,
-   "avg_years_to_final": 9.869952087611225,
+   "count": 2,
+   "total_par": 2142563000,
+   "total_market_value_m": 2153.3,
+   "avg_coupon": 0.1,
+   "avg_years_to_final": 5.718619810467498,
    "final_redemption_by_year": {
+    "2027": 1000000000,
     "2036": 1142563000
    }
   },
@@ -362,6 +377,10 @@
    {
     "date": "2026-12-01",
     "total_par": 1142563000
+   },
+   {
+    "date": "2026-12-06",
+    "total_par": 2142563000
    }
   ]
  }

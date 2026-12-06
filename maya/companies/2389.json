@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "פרופדו",
    "capital_pct": 42.94,
    "voting_pct": 42.94,
-   "market_cap_m": 55.6,
+   "market_cap_m": 56.2,
    "as_of": "2026-09-29"
   },
   {
@@ -814,16 +814,16 @@
    "security": "פרופדו",
    "capital_pct": 12.52,
    "voting_pct": 12.52,
-   "market_cap_m": 16.2,
+   "market_cap_m": 16.3,
    "as_of": "2026-02-12"
   },
   {
    "name": "דודוביץ דורון",
    "security": "פרופדו",
-   "capital_pct": 5.83,
-   "voting_pct": 5.83,
-   "market_cap_m": 7.5,
-   "as_of": "2026-10-15"
+   "capital_pct": 6.04,
+   "voting_pct": 6.04,
+   "market_cap_m": 7.9,
+   "as_of": "2026-12-03"
   },
   {
    "name": "דודוביץ דורון",
@@ -859,9 +859,9 @@
     },
     {
      "security": "פרופדו",
-     "balance": 482993.0,
-     "capital_pct": 5.83,
-     "as_of": "2026-10-15"
+     "balance": 500275.0,
+     "capital_pct": 6.04,
+     "as_of": "2026-12-03"
     },
     {
      "security": "פרופדו אפ אחרים",
@@ -983,7 +983,7 @@
   }
  ],
  "board_as_of": "2025-09-21",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -993,12 +993,12 @@
     "name": "פרופדו אגח א",
     "type": "אג\"ח",
     "par": 80000000,
-    "market_value_m": 76.016,
-    "price": 95.02,
+    "market_value_m": 76.1,
+    "price": 0.0,
     "coupon": 6.75,
     "linkage": "לא צמוד",
     "redemption": "2029-07-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1245927,
@@ -1007,20 +1007,20 @@
     "name": "פרופדו אגח ב",
     "type": "אג\"ח",
     "par": 53728000,
-    "market_value_m": 50.617,
-    "price": 94.21,
+    "market_value_m": 50.9,
+    "price": 0.0,
     "coupon": 7.0,
     "linkage": "לא צמוד",
     "redemption": "2032-02-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 133728000,
-   "total_market_value_m": 126.63300000000001,
+   "total_market_value_m": 127.0,
    "avg_coupon": 6.85044268963867,
-   "avg_years_to_final": 3.6704181904928967,
+   "avg_years_to_final": 3.6567289365572364,
    "final_redemption_by_year": {
     "2029": 80000000,
     "2032": 53728000

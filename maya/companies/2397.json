@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "דורסל",
    "capital_pct": 50.52,
    "voting_pct": 53.78,
-   "market_cap_m": 234.2,
+   "market_cap_m": 235.0,
    "as_of": "2026-11-20"
   },
   {
@@ -534,7 +534,7 @@
    "security": "דורסל",
    "capital_pct": 6.53,
    "voting_pct": 6.95,
-   "market_cap_m": 30.2,
+   "market_cap_m": 30.3,
    "as_of": "2026-10-05"
   },
   {
@@ -787,7 +787,7 @@
   }
  ],
  "board_as_of": "2026-03-29",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -797,12 +797,12 @@
     "name": "דורסל אגח א",
     "type": "אג\"ח",
     "par": 90000000,
-    "market_value_m": 88.929,
-    "price": 98.81,
+    "market_value_m": 89.3,
+    "price": 0.0,
     "coupon": 3.0,
     "linkage": "לא צמוד",
     "redemption": "2028-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1231422,
@@ -811,12 +811,12 @@
     "name": "דורסל אגח ב",
     "type": "אג\"ח",
     "par": 350000000,
-    "market_value_m": 361.2,
-    "price": 103.2,
+    "market_value_m": 362.1,
+    "price": 0.0,
     "coupon": 3.05,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2034-01-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1220367,
@@ -836,9 +836,9 @@
   "summary": {
    "count": 3,
    "total_par": 490000000,
-   "total_market_value_m": 450.129,
+   "total_market_value_m": 451.40000000000003,
    "avg_coupon": 3.039772727272727,
-   "avg_years_to_final": 6.062410553170306,
+   "avg_years_to_final": 6.048721299234646,
    "final_redemption_by_year": {
     "2028": 90000000,
     "2034": 350000000

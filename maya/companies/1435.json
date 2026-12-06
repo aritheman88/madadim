@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -378,7 +378,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 47.77,
    "voting_pct": 47.77,
-   "market_cap_m": 523.8,
+   "market_cap_m": 554.8,
    "as_of": "2025-11-10"
   },
   {
@@ -386,7 +386,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 9.78,
    "voting_pct": 9.78,
-   "market_cap_m": 107.2,
+   "market_cap_m": 113.5,
    "as_of": "2026-09-30"
   },
   {
@@ -394,23 +394,23 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 9.15,
    "voting_pct": 9.15,
-   "market_cap_m": 100.3,
+   "market_cap_m": 106.2,
    "as_of": "2026-09-30"
   },
   {
    "name": "אלקס ראובן",
    "security": "ישראל קנדה מלונ",
-   "capital_pct": 8.38,
-   "voting_pct": 8.38,
-   "market_cap_m": 91.9,
-   "as_of": "2025-11-10"
+   "capital_pct": 8.42,
+   "voting_pct": 8.42,
+   "market_cap_m": 97.8,
+   "as_of": "2026-12-01"
   },
   {
    "name": "הראל-ק.גמל",
    "security": "ישראל קנדה מלונ",
    "capital_pct": 7.15,
    "voting_pct": 7.15,
-   "market_cap_m": 78.4,
+   "market_cap_m": 83.0,
    "as_of": "2026-06-30"
   },
   {
@@ -418,7 +418,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 1.78,
    "voting_pct": 1.78,
-   "market_cap_m": 19.4,
+   "market_cap_m": 20.6,
    "as_of": "2025-04-17"
   },
   {
@@ -426,7 +426,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 1.56,
    "voting_pct": 1.56,
-   "market_cap_m": 17.0,
+   "market_cap_m": 18.0,
    "as_of": "2025-04-17"
   },
   {
@@ -434,7 +434,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 1.33,
    "voting_pct": 1.33,
-   "market_cap_m": 14.5,
+   "market_cap_m": 15.4,
    "as_of": "2026-09-30"
   },
   {
@@ -442,7 +442,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 1.05,
    "voting_pct": 1.05,
-   "market_cap_m": 11.4,
+   "market_cap_m": 12.1,
    "as_of": "2026-09-30"
   },
   {
@@ -450,7 +450,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 0.12,
    "voting_pct": 0.12,
-   "market_cap_m": 1.3,
+   "market_cap_m": 1.4,
    "as_of": "2026-04-19"
   },
   {
@@ -458,7 +458,7 @@
    "security": "ישראל קנדה מלונ",
    "capital_pct": 0.07,
    "voting_pct": 0.07,
-   "market_cap_m": 0.7,
+   "market_cap_m": 0.8,
    "as_of": "2026-09-30"
   },
   {
@@ -521,9 +521,9 @@
    "holdings": [
     {
      "security": "ישראל קנדה מלונ",
-     "balance": 81116029.0,
-     "capital_pct": 8.38,
-     "as_of": "2025-11-10"
+     "balance": 81512592.0,
+     "capital_pct": 8.42,
+     "as_of": "2026-12-01"
     },
     {
      "security": "יש קנ מל אפ אחר",
@@ -626,8 +626,8 @@
    "holdings": []
   }
  ],
- "board_as_of": "2026-08-29",
- "parties_as_of": "2026-11-30",
+ "board_as_of": "2026-12-01",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -637,20 +637,20 @@
     "name": "יש קנ מלו אגח א",
     "type": "אג\"ח",
     "par": 150000000,
-    "market_value_m": 150.015,
-    "price": 100.01,
+    "market_value_m": 150.1,
+    "price": 0.0,
     "coupon": 5.84,
     "linkage": "לא צמוד",
     "redemption": "2030-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 150000000,
-   "total_market_value_m": 150.015,
+   "total_market_value_m": 150.1,
    "avg_coupon": 5.84,
-   "avg_years_to_final": 4.082135523613963,
+   "avg_years_to_final": 4.068446269678303,
    "final_redemption_by_year": {
     "2030": 150000000
    }

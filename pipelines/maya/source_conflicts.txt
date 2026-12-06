@@ -7,6 +7,13 @@ CONFLICT  328 פריורטק | revenue 2025-01-01..2025-09-30 {'maya': 2401000.0
 CONFLICT  328 פריורטק | revenue 2025-01-01..2025-12-31 {'maya': 883000.0, 'ixbrl': 56300000.0}
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-06-30: iXBRL filings disagree; kept 2025-01-067166 (1,049,000,000, closest to MAYA)
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-037866 (2,201,000,000, closest to MAYA)
+CONFLICT  660 ניסן | total_assets None..2026-09-30 {'maya': 616867000.0, 'ixbrl': 600844000.0}
+CONFLICT  660 ניסן | current_assets None..2026-09-30 {'maya': 228596000.0, 'ixbrl': 217137000.0}
+CONFLICT  660 ניסן | equity None..2026-09-30 {'maya': 309263000.0, 'ixbrl': 295441000.0}
+CONFLICT  660 ניסן | equity None..2025-09-30 {'maya': 315488000.0, 'ixbrl': 333477000.0}
+CONFLICT  660 ניסן | current_liabilities None..2025-09-30 {'maya': 274130000.0, 'ixbrl': 250324000.0}
+CONFLICT  660 ניסן | noncurrent_liabilities None..2026-09-30 {'maya': 89336000.0, 'ixbrl': 84435000.0}
+CONFLICT  660 ניסן | noncurrent_liabilities None..2025-09-30 {'maya': 64819000.0, 'ixbrl': 74477000.0}
 FIXED     731 מלם-תים טכנו' | suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (433,386,000, closest to MAYA)
@@ -26,7 +33,7 @@ FIXED     731 מלם-תים טכנו' | lease_liabilities None..2026-09-30: only
 FIXED     731 מלם-תים טכנו' | cash None..2026-09-30: only sloppy filing 2026-01-101239 reports it (434,056,000); dropped (unconfirmed)
 FIXED     731 מלם-תים טכנו' | net_debt None..2026-09-30: only sloppy filing 2026-01-101239 reports it (487,839,000); dropped (unconfirmed)
 FIXED     765 פרפל ביוטק | eps 2025-01-01..2025-12-31: sec sign flipped to match MAYA (0.027 -> -0.027)
-CONFLICT  1193 דמרי | operating_cash_flow 2025-01-01..2025-09-30 {'maya': -729246000.0, 'ixbrl': -772246000.0}
+FIXED     1193 דמרי | operating_cash_flow 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2026-01-108519 (-729,246,000, closest to MAYA)
 CONFLICT  1610 אופקו | revenue 2025-01-01..2025-09-30 {'maya': 458429000.0, 'sec': 159239000.0}
 CONFLICT  1610 אופקו | gross_profit 2025-01-01..2025-09-30 {'maya': 141915000.0, 'sec': 90029000.0}
 CONFLICT  1610 אופקו | operating_profit 2025-01-01..2025-09-30 {'maya': -79092000.0, 'sec': -118916000.0}

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -1020,7 +1020,7 @@
   }
  ],
  "board_as_of": "2026-09-29",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -1030,12 +1030,12 @@
     "name": "מקורות אגח 10",
     "type": "אג\"ח",
     "par": 428201200,
-    "market_value_m": 498.383,
-    "price": 116.39,
+    "market_value_m": 498.9,
+    "price": 0.0,
     "coupon": 0.1,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1100908,
@@ -1049,7 +1049,7 @@
     "coupon": 4.9,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2036-12-25",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1124346,
@@ -1063,7 +1063,7 @@
     "coupon": 4.1,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2048-07-14",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1158476,
@@ -1072,20 +1072,20 @@
     "name": "מקורות אגח 11",
     "type": "אג\"ח",
     "par": 8177585835,
-    "market_value_m": 8731.208,
-    "price": 106.77,
+    "market_value_m": 8729.6,
+    "price": 0.0,
     "coupon": 2.07,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2053-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 4,
    "total_par": 13071556510,
-   "total_market_value_m": 15944.932,
+   "total_market_value_m": 15943.841,
    "avg_coupon": 2.776736609919609,
-   "avg_years_to_final": 23.24160470698774,
+   "avg_years_to_final": 23.227915453052084,
    "final_redemption_by_year": {
     "2027": 428201200,
     "2036": 1270239830,

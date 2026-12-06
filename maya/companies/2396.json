@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -643,7 +643,7 @@
   }
  ],
  "board_as_of": "2026-11-25",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -653,12 +653,12 @@
     "name": "אשל הירדן אגח ב",
     "type": "אג\"ח",
     "par": 49875924,
-    "market_value_m": 49.627,
-    "price": 99.5,
+    "market_value_m": 49.6,
+    "price": 0.0,
     "coupon": 7.03,
     "linkage": "לא צמוד",
     "redemption": "2028-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1225317,
@@ -666,30 +666,34 @@
     "symbol": "אשלי.ק3",
     "name": "אשל הירדן אגח ג",
     "type": "אג\"ח",
-    "par": 50345824,
-    "market_value_m": 44.053,
-    "price": 87.5,
+    "par": 50215824,
+    "market_value_m": 46.7,
+    "price": 0.0,
     "coupon": 8.5,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 2,
-   "total_par": 100221748,
-   "total_market_value_m": 93.68,
-   "avg_coupon": 7.768446123290526,
-   "avg_years_to_final": 2.5855049146303517,
+   "total_par": 100091748,
+   "total_market_value_m": 96.30000000000001,
+   "avg_coupon": 7.767495974992864,
+   "avg_years_to_final": 2.571169743717415,
    "final_redemption_by_year": {
     "2028": 49875924,
-    "2029": 50345824
+    "2029": 50215824
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 100221748
+   },
+   {
+    "date": "2026-12-06",
+    "total_par": 100091748
    }
   ]
  }

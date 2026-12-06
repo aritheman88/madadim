@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "אביב בניה",
    "capital_pct": 35.97,
    "voting_pct": 35.97,
-   "market_cap_m": 84.2,
+   "market_cap_m": 83.6,
    "as_of": "2020-06-30"
   },
   {
@@ -814,7 +814,7 @@
    "security": "אביב בניה",
    "capital_pct": 19.0,
    "voting_pct": 19.0,
-   "market_cap_m": 44.4,
+   "market_cap_m": 44.1,
    "as_of": "2000-05-07"
   },
   {
@@ -822,7 +822,7 @@
    "security": "אביב בניה",
    "capital_pct": 10.34,
    "voting_pct": 10.34,
-   "market_cap_m": 24.2,
+   "market_cap_m": 24.0,
    "as_of": "2000-05-07"
   },
   {
@@ -830,7 +830,7 @@
    "security": "אביב בניה",
    "capital_pct": 10.34,
    "voting_pct": 10.34,
-   "market_cap_m": 24.2,
+   "market_cap_m": 24.0,
    "as_of": "2000-05-07"
   },
   {
@@ -838,7 +838,7 @@
    "security": "אביב בניה",
    "capital_pct": 10.34,
    "voting_pct": 10.34,
-   "market_cap_m": 24.2,
+   "market_cap_m": 24.0,
    "as_of": "2000-05-07"
   },
   {
@@ -846,7 +846,7 @@
    "security": "אביב בניה",
    "capital_pct": 0.6,
    "voting_pct": 0.6,
-   "market_cap_m": 1.4,
+   "market_cap_m": 1.3,
    "as_of": "2014-03-21"
   },
   {
@@ -854,7 +854,7 @@
    "security": "אביב בניה",
    "capital_pct": 0.3,
    "voting_pct": 0.3,
-   "market_cap_m": 0.7,
+   "market_cap_m": 0.6,
    "as_of": "2014-03-21"
   },
   {
@@ -862,7 +862,7 @@
    "security": "אביב בניה",
    "capital_pct": 0.3,
    "voting_pct": 0.3,
-   "market_cap_m": 0.7,
+   "market_cap_m": 0.6,
    "as_of": "2014-03-21"
   },
   {
@@ -878,19 +878,11 @@
   {
    "name": "רות רלבג",
    "positions": [
-    "יו\"ר דירקטוריון"
+    "יו\"ר דירקטוריון",
+    "ממלא מקום מנהל כללי"
    ],
-   "financial_expert": null,
-   "audit_committee": null,
-   "holdings": []
-  },
-  {
-   "name": "צאלה רוזנבלום-עמור",
-   "positions": [
-    "מנהל כללי"
-   ],
-   "financial_expert": null,
-   "audit_committee": null,
+   "financial_expert": true,
+   "audit_committee": false,
    "holdings": []
   },
   {
@@ -990,8 +982,8 @@
    "holdings": []
   }
  ],
- "board_as_of": "2026-12-01",
- "parties_as_of": "2026-11-30",
+ "board_as_of": "2026-12-03",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -1001,20 +993,20 @@
     "name": "אביב בניה אגח 7",
     "type": "אג\"ח",
     "par": 56250000,
-    "market_value_m": 57.803,
-    "price": 102.76,
+    "market_value_m": 57.9,
+    "price": 0.0,
     "coupon": 6.98696,
     "linkage": "לא צמוד",
     "redemption": "2027-09-15",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 56250000,
-   "total_market_value_m": 57.803,
+   "total_market_value_m": 57.9,
    "avg_coupon": 6.98696,
-   "avg_years_to_final": 0.7885010266940452,
+   "avg_years_to_final": 0.7748117727583846,
    "final_redemption_by_year": {
     "2027": 56250000
    }

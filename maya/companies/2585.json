@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -651,7 +651,7 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -661,20 +661,20 @@
     "name": "אורנים אגח א",
     "type": "אג\"ח",
     "par": 600000000,
-    "market_value_m": 608.46,
-    "price": 101.41,
+    "market_value_m": 608.5,
+    "price": 0.0,
     "coupon": 4.0,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 600000000,
-   "total_market_value_m": 608.46,
+   "total_market_value_m": 608.5,
    "avg_coupon": 4.0,
-   "avg_years_to_final": 5.08145106091718,
+   "avg_years_to_final": 5.06776180698152,
    "final_redemption_by_year": {
     "2031": 600000000
    }

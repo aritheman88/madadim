@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "אלקטרה",
    "capital_pct": 45.57,
    "voting_pct": 45.57,
-   "market_cap_m": 3902.4,
+   "market_cap_m": 4084.0,
    "as_of": "2025-10-19"
   },
   {
@@ -534,7 +534,7 @@
    "security": "אלקטרה",
    "capital_pct": 9.75,
    "voting_pct": 9.75,
-   "market_cap_m": 835.0,
+   "market_cap_m": 873.9,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "אלקטרה",
    "capital_pct": 8.42,
    "voting_pct": 8.42,
-   "market_cap_m": 721.1,
+   "market_cap_m": 754.7,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "אלקטרה",
    "capital_pct": 6.06,
    "voting_pct": 6.06,
-   "market_cap_m": 518.9,
+   "market_cap_m": 543.0,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "אלקטרה",
    "capital_pct": 4.92,
    "voting_pct": 4.92,
-   "market_cap_m": 421.1,
+   "market_cap_m": 440.8,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "אלקטרה",
    "capital_pct": 4.58,
    "voting_pct": 4.58,
-   "market_cap_m": 392.3,
+   "market_cap_m": 410.5,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.95,
    "voting_pct": 1.95,
-   "market_cap_m": 166.8,
+   "market_cap_m": 174.5,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.75,
    "voting_pct": 1.75,
-   "market_cap_m": 149.9,
+   "market_cap_m": 156.8,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.61,
    "voting_pct": 1.61,
-   "market_cap_m": 138.2,
+   "market_cap_m": 144.7,
    "as_of": "2026-09-30"
   },
   {
@@ -598,7 +598,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.65,
    "voting_pct": 0.65,
-   "market_cap_m": 55.5,
+   "market_cap_m": 58.1,
    "as_of": "2026-09-30"
   },
   {
@@ -606,7 +606,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.22,
    "voting_pct": 0.22,
-   "market_cap_m": 19.1,
+   "market_cap_m": 20.0,
    "as_of": "2026-02-23"
   },
   {
@@ -614,7 +614,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.08,
    "voting_pct": 0.08,
-   "market_cap_m": 7.0,
+   "market_cap_m": 7.3,
    "as_of": "2026-09-30"
   },
   {
@@ -948,7 +948,7 @@
   }
  ],
  "board_as_of": "2026-03-25",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -958,12 +958,12 @@
     "name": "אלקטרה אגח ה",
     "type": "אג\"ח",
     "par": 483914670,
-    "market_value_m": 489.044,
-    "price": 101.06,
+    "market_value_m": 490.7,
+    "price": 0.0,
     "coupon": 4.0,
     "linkage": "לא צמוד",
     "redemption": "2031-01-10",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 7390263,
@@ -971,13 +971,13 @@
     "symbol": "אלקטה.ק6",
     "name": "אלקטרה אגח ו",
     "type": "אג\"ח",
-    "par": 1059592904,
-    "market_value_m": 964.653,
-    "price": 91.04,
+    "par": 952598181,
+    "market_value_m": 851.6,
+    "price": 0.0,
     "coupon": 2.07,
     "linkage": "לא צמוד",
     "redemption": "2035-12-10",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1209121,
@@ -996,19 +996,23 @@
   ],
   "summary": {
    "count": 3,
-   "total_par": 1743507574,
-   "total_market_value_m": 1453.6970000000001,
-   "avg_coupon": 2.675086316926618,
-   "avg_years_to_final": 7.483198832677909,
+   "total_par": 1636512851,
+   "total_market_value_m": 1342.3,
+   "avg_coupon": 2.7201545130277434,
+   "avg_years_to_final": 7.354750489040015,
    "final_redemption_by_year": {
     "2031": 483914670,
-    "2035": 1059592904
+    "2035": 952598181
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 1743507574
+   },
+   {
+    "date": "2026-12-06",
+    "total_par": 1636512851
    }
   ]
  }

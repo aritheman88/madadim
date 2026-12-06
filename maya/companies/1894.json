@@ -15,7 +15,7 @@
    "sec",
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -1329,89 +1329,6 @@
     }
    ]
   },
-  "financial_debt": {
-   "label_he": "חוב פיננסי (ללא חכירות)",
-   "label_en": "Financial debt (excl. leases)",
-   "kind": "stock",
-   "unit": "USD",
-   "annual": [
-    {
-     "period": "2021",
-     "end": "2021-12-31",
-     "value": 8766000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2022",
-     "end": "2022-12-31",
-     "value": 14306000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2023",
-     "end": "2023-12-31",
-     "value": 54327000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2024",
-     "end": "2024-12-31",
-     "value": 49212000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2025",
-     "end": "2025-12-31",
-     "value": 333287000.0,
-     "source": "sec"
-    }
-   ],
-   "quarterly": [
-    {
-     "period": "2021-Q4",
-     "end": "2021-12-31",
-     "value": 8766000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2022-Q4",
-     "end": "2022-12-31",
-     "value": 14306000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2023-Q2",
-     "end": "2023-06-30",
-     "value": 24953000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2023-Q4",
-     "end": "2023-12-31",
-     "value": 54327000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2024-Q2",
-     "end": "2024-06-30",
-     "value": 56784000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2024-Q4",
-     "end": "2024-12-31",
-     "value": 49212000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2025-Q4",
-     "end": "2025-12-31",
-     "value": 333287000.0,
-     "source": "sec"
-    }
-   ],
-   "ytd": []
-  },
   "lease_liabilities": {
    "label_he": "התחייבויות חכירה",
    "label_en": "Lease liabilities",
@@ -1742,7 +1659,7 @@
    "security": "נאייקס",
    "capital_pct": 22.3,
    "voting_pct": 22.3,
-   "market_cap_m": 1419.4,
+   "market_cap_m": 1450.8,
    "as_of": "2026-02-26"
   },
   {
@@ -1750,7 +1667,7 @@
    "security": "נאייקס",
    "capital_pct": 17.39,
    "voting_pct": 17.39,
-   "market_cap_m": 1107.0,
+   "market_cap_m": 1131.5,
    "as_of": "2026-02-26"
   },
   {
@@ -1758,7 +1675,7 @@
    "security": "נאייקס",
    "capital_pct": 16.35,
    "voting_pct": 16.35,
-   "market_cap_m": 1040.6,
+   "market_cap_m": 1063.6,
    "as_of": "2026-02-26"
   },
   {
@@ -1766,13 +1683,13 @@
    "security": "נאייקס",
    "capital_pct": 5.03,
    "voting_pct": 5.03,
-   "market_cap_m": 320.2,
+   "market_cap_m": 327.3,
    "as_of": "2026-11-05"
   }
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -1782,20 +1699,20 @@
     "name": "נאייקס אגח א",
     "type": "אג\"ח",
     "par": 1004672000,
-    "market_value_m": 1036.621,
-    "price": 103.18,
+    "market_value_m": 1038.6,
+    "price": 0.0,
     "coupon": 5.9,
     "linkage": "לא צמוד",
     "redemption": "2030-09-30",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 1004672000,
-   "total_market_value_m": 1036.621,
+   "total_market_value_m": 1038.6,
    "avg_coupon": 5.9,
-   "avg_years_to_final": 3.8302532511978096,
+   "avg_years_to_final": 3.8165639972621492,
    "final_redemption_by_year": {
     "2030": 1004672000
    }

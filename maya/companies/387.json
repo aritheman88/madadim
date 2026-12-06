@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -692,7 +692,7 @@
   }
  ],
  "board_as_of": "2026-10-14",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -702,12 +702,12 @@
     "name": "אלרוב נדלן אגחו",
     "type": "אג\"ח",
     "par": 664452910,
-    "market_value_m": 765.45,
-    "price": 115.2,
+    "market_value_m": 765.6,
+    "price": 0.0,
     "coupon": 0.5,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-10-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 3870169,
@@ -716,12 +716,12 @@
     "name": "אלרוב נדלן אגחה",
     "type": "אג\"ח",
     "par": 188274763,
-    "market_value_m": 222.71,
-    "price": 118.29,
+    "market_value_m": 223.1,
+    "price": 0.0,
     "coupon": 1.5,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1207471,
@@ -730,12 +730,12 @@
     "name": "אלרוב נדלן אגחז",
     "type": "אג\"ח",
     "par": 333292500,
-    "market_value_m": 365.622,
-    "price": 109.7,
+    "market_value_m": 366.3,
+    "price": 0.0,
     "coupon": 3.47,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-06-30",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1212729,
@@ -755,9 +755,9 @@
   "summary": {
    "count": 4,
    "total_par": 1636020173,
-   "total_market_value_m": 1353.7820000000002,
+   "total_market_value_m": 1355.0,
    "avg_coupon": 1.4933671575078682,
-   "avg_years_to_final": 2.205969200399038,
+   "avg_years_to_final": 2.1922799464633775,
    "final_redemption_by_year": {
     "2027": 852727673,
     "2032": 333292500

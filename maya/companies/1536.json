@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -615,7 +615,7 @@
   }
  ],
  "board_as_of": "2024-05-16",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -625,12 +625,12 @@
     "name": "לוינשט נכ אגח ב",
     "type": "אג\"ח",
     "par": 37625800,
-    "market_value_m": 46.065,
-    "price": 122.43,
+    "market_value_m": 45.8,
+    "price": 0.0,
     "coupon": 2.3,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1182799,
@@ -639,12 +639,12 @@
     "name": "לוינשט נכ אגח ג",
     "type": "אג\"ח",
     "par": 208800000,
-    "market_value_m": 202.891,
-    "price": 97.17,
+    "market_value_m": 203.2,
+    "price": 0.0,
     "coupon": 1.9,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1208347,
@@ -664,9 +664,9 @@
   "summary": {
    "count": 3,
    "total_par": 356425800,
-   "total_market_value_m": 248.956,
+   "total_market_value_m": 249.0,
    "avg_coupon": 1.9610744491851098,
-   "avg_years_to_final": 2.7772387244742287,
+   "avg_years_to_final": 2.763549470538568,
    "final_redemption_by_year": {
     "2027": 37625800,
     "2029": 208800000

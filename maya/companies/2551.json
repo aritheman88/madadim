@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -448,7 +448,7 @@
   }
  ],
  "board_as_of": "2026-06-19",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -458,12 +458,12 @@
     "name": "מיכל פק אגח ה",
     "type": "אג\"ח מובנית",
     "par": 1154000000,
-    "market_value_m": 1161.501,
-    "price": 100.65,
+    "market_value_m": 1161.5,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2036-11-04",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1241942,
@@ -472,12 +472,12 @@
     "name": "מיכל פק אגח א",
     "type": "אג\"ח מובנית",
     "par": 4155000000,
-    "market_value_m": 4245.579,
-    "price": 102.18,
+    "market_value_m": 4246.0,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2037-02-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1243351,
@@ -486,12 +486,12 @@
     "name": "מיכל פק אגח ב",
     "type": "אג\"ח מובנית",
     "par": 1198105000,
-    "market_value_m": 1220.51,
-    "price": 101.87,
+    "market_value_m": 1221.1,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2037-02-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1244938,
@@ -500,12 +500,12 @@
     "name": "מיכל פק אגח ג",
     "type": "אג\"ח מובנית",
     "par": 600000000,
-    "market_value_m": 609.36,
-    "price": 101.56,
+    "market_value_m": 609.4,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2037-02-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1246347,
@@ -514,29 +514,48 @@
     "name": "מיכל פק אגח ד",
     "type": "אג\"ח מובנית",
     "par": 827585000,
-    "market_value_m": 840.826,
-    "price": 101.6,
+    "market_value_m": 838.6,
+    "price": 0.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2037-02-01",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
+   },
+   {
+    "id": 1250844,
+    "isin": "IL0012508441",
+    "symbol": "מיפק.ק6",
+    "name": "מיכל פק אגח ו",
+    "type": "אג\"ח מובנית",
+    "par": 876324000,
+    "market_value_m": 876.3,
+    "price": 0.0,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2041-12-03",
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
-   "count": 5,
-   "total_par": 7934690000,
-   "total_market_value_m": 8077.776,
+   "count": 6,
+   "total_par": 8811014000,
+   "total_market_value_m": 8952.9,
    "avg_coupon": null,
-   "avg_years_to_final": 10.13567715007658,
+   "avg_years_to_final": 10.606395383965927,
    "final_redemption_by_year": {
     "2036": 1154000000,
-    "2037": 6780690000
+    "2037": 6780690000,
+    "2041": 876324000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 7934690000
+   },
+   {
+    "date": "2026-12-06",
+    "total_par": 8811014000
    }
   ]
  }

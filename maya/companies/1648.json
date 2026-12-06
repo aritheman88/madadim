@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -609,7 +609,7 @@
   }
  ],
  "board_as_of": "2024-12-24",
- "parties_as_of": "2026-11-30",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -619,12 +619,12 @@
     "name": "קופרליין אגח ה",
     "type": "אג\"ח",
     "par": 164500000,
-    "market_value_m": 163.678,
-    "price": 99.5,
+    "market_value_m": 163.4,
+    "price": 0.0,
     "coupon": 6.01616,
     "linkage": "לא צמוד",
     "redemption": "2028-06-30",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    },
    {
     "id": 1204718,
@@ -633,20 +633,20 @@
     "name": "קופרליין אגח ד",
     "type": "אג\"ח",
     "par": 309200580,
-    "market_value_m": 269.005,
-    "price": 87.0,
+    "market_value_m": 274.7,
+    "price": 0.0,
     "coupon": 7.5,
     "linkage": "לא צמוד",
     "redemption": "2030-03-31",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 473700580,
-   "total_market_value_m": 432.683,
+   "total_market_value_m": 438.1,
    "avg_coupon": 6.984713149390697,
-   "avg_years_to_final": 2.721689715177934,
+   "avg_years_to_final": 2.708000461242273,
    "final_redemption_by_year": {
     "2028": 164500000,
     "2030": 309200580

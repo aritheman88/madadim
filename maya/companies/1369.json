@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-01"
+  "built": "2026-12-06"
  },
  "metrics": {
   "total_assets": {
@@ -562,14 +562,6 @@
    "as_of": "2026-10-05"
   },
   {
-   "name": "טומסון כריס(ז)",
-   "security": "פטרוטקס יהש",
-   "capital_pct": 2.23,
-   "voting_pct": 2.23,
-   "market_cap_m": 0.1,
-   "as_of": "2026-10-05"
-  },
-  {
    "name": "קולמן גולבינסקי שירה",
    "security": "פטרוטקס יהש",
    "capital_pct": 0.93,
@@ -667,22 +659,6 @@
    "holdings": []
   },
   {
-   "name": "כריס טומסון",
-   "positions": [
-    "דירקטור רגיל"
-   ],
-   "financial_expert": false,
-   "audit_committee": false,
-   "holdings": [
-    {
-     "security": "פטרוטקס יהש",
-     "balance": 112371.0,
-     "capital_pct": 2.23,
-     "as_of": "2026-10-05"
-    }
-   ]
-  },
-  {
    "name": "קנת' סטנלי",
    "positions": [
     "דירקטור רגיל"
@@ -726,8 +702,8 @@
    "holdings": []
   }
  ],
- "board_as_of": "2026-11-05",
- "parties_as_of": "2026-11-30",
+ "board_as_of": "2026-12-02",
+ "parties_as_of": "2026-12-04",
  "bonds": {
   "series": [
    {
@@ -737,20 +713,20 @@
     "name": "פטרוטקס אג ב",
     "type": "אג\"ח להמרה",
     "par": 15821112,
-    "market_value_m": 15.346,
-    "price": 97.0,
+    "market_value_m": 15.3,
+    "price": 0.0,
     "coupon": 6.34254,
     "linkage": "דולר",
     "redemption": "2029-01-25",
-    "price_date": "2026-11-30"
+    "price_date": "2026-12-04"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 15821112,
-   "total_market_value_m": 15.346,
+   "total_market_value_m": 15.3,
    "avg_coupon": 6.34254,
-   "avg_years_to_final": 2.1519507186858315,
+   "avg_years_to_final": 2.138261464750171,
    "final_redemption_by_year": {
     "2029": 15821112
    }
