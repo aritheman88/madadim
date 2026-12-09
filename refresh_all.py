@@ -17,13 +17,14 @@ README.md. It:
      registry itself is kept current by the lobbybot repo's ``lobbyist_registry``
      task (12:00/19:00); this script no longer snapshots it, so that only one
      machine sends the short-lived-registration alerts.
-  3. For every output file git now reports as modified, compares the new
-     content against HEAD with volatile timestamp keys stripped. If nothing
+  3. For every job output file (the last field of JOBS) git now reports as
+     modified, compares the new content against HEAD with volatile timestamp keys stripped. If nothing
      but a timestamp changed, the file is reverted (``git checkout --``) so
      the history doesn't churn multi-MB minified JSON for a no-op.
   4. If any real change survives, ``git add`` those files, commit with a
      generated message, and ``git push origin main`` (GitHub Pages deploys
-     straight from main).
+     straight from main). Other paths that became dirty during the run are
+     listed and left uncommitted.
 
 A single failing fetch script does NOT abort the run - the others still run
 and their changes are still committed. The process exit code is non-zero if
@@ -199,8 +200,17 @@ def main():
         return 1 if failed else 0
 
     # Decide which modified files carry a real data change.
-    changed = git("status", "--porcelain").stdout.splitlines()
-    touched = [ln[3:].strip() for ln in changed if ln.strip()]
+    # Only the jobs' own output files are candidates: anything else that became
+    # dirty during the run (e.g. someone working in the repo meanwhile) is left
+    # alone, uncommitted. On 2026-12-09 a file written mid-run got pushed.
+    outputs = {out for *_, out in JOBS}
+    dirty = dirty_paths()
+    touched = [f for f in dirty if f in outputs]
+    others = [f for f in dirty if f not in outputs]
+    if others:
+        print("\nChanged during the run but not written by a refresh job - NOT committed:")
+        for f in others:
+            print(f"      {f}")
     real, noop = [], []
     for f in touched:
         if f.endswith(".json") and only_timestamp_changed(f):
