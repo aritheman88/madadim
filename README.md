@@ -343,10 +343,10 @@ The pattern used for futures/USDA/BLS, in order:
 **Cross-page nav:** every page (root + all subpages except the full-screen `trade/` app) carries the same small
 `☰ ניווט` dropdown in the top corner of its `<header>` — a self-contained
 `<nav class="sitenav" id="sitenav">` block (scoped `.sitenav*` CSS + a tiny IIFE
-that closes it on outside-click / Escape), links to all six pages, current page
+that closes it on outside-click / Escape), links to every page, current page
 marked `class="current"`. It replaced the earlier ad-hoc row of `.navlink` /
 `.back` anchors. To add a page: drop the same block + CSS into its header and add
-one `<a>` line to the menu in all six files. On `lobbyists/` and `isi/` the dropdown is
+one `<a>` line to the menu in every file that has it (change, gas, root, isi, lobbyists, worldenergy, hitkashruyot). On `lobbyists/` and `isi/` the dropdown is
 hidden below 760px (the page keeps its own `☰` sidebar toggle there).
 
 ### worldenergy/ — Our World in Data energy dataset
@@ -423,4 +423,20 @@ SheetJS), no password gate.
   protocol links) with a per-node XLSX (info, participants or committees, sessions, decisions).
 - Big graphs run only 80 stabilization iterations off-screen, then settle visibly for 12 s before
   physics is frozen — full stabilization took ~27 s.
+
+### hitkashruyot/ — government contracts (suppliers)
+
+Searchable list of the external suppliers of 84 ministries, authorities and government hospitals,
+from the quarterly FOI contracts reports (דו"ח התקשרויות), 2021 on. Behind the `Lamas` gate.
+
+- Data is built in the lobbybot repo (`hitkashruyot/`, branch `hitkashruyot`): `build_db.py` makes a
+  local SQLite DB from the reports, `export_site.py` writes `hitkashruyot/data/` here. It is not
+  part of `refresh_all.py`; refresh by hand after new quarterly reports, then commit and push.
+- `data/meta.json`: bodies, procurement methods, coverage matrix (body x quarter).
+- `data/suppliers.json` (~7 MB, ~2.3 MB gzipped): one row per supplier: name, ח"פ (corporations
+  only), and [body, year, total ₪, orders] entries. The page filters and sums these in the browser.
+- `data/orders/NNN.json`: orders of supplier `i` are in file `i % 256`; the few suppliers with more
+  than 1,500 orders have `data/orders/s<i>.json` (flag `1` in the 6th column of their row).
+  Loaded only when a supplier is opened. The whole `orders/` folder is ~135 MB raw.
+- Totals count each order once (its latest report), ILS only; the year is the order's creation year.
 

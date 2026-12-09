@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f14">
+<title>התקשרויות ממשלה // ספקים</title>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f14;--surface:#161922;--border:#252a35;--text:#e2e8f0;--muted:#6b7585;--accent:#4ade80;--warn:#f59e0b;--danger:#f87171;}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(4px);}
+.overlay.hidden{display:none;}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:32px 36px;max-width:480px;width:90%;text-align:center;direction:rtl;}
+.modal h2{font-family:'IBM Plex Mono',monospace;color:var(--accent);margin-bottom:16px;font-size:1rem;}
+.modal p{font-size:.85rem;color:var(--text);line-height:1.7;margin-bottom:10px;}
+.modal p.warn{color:var(--warn);font-size:.78rem;margin-top:8px;}
+.modal input[type=password]{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);padding:9px 14px;font-family:'IBM Plex Mono',monospace;font-size:.9rem;border-radius:4px;outline:none;margin-top:16px;text-align:center;}
+.modal input[type=password]:focus{border-color:var(--accent);}
+.modal .err{color:var(--danger);font-size:.75rem;font-family:'IBM Plex Mono',monospace;margin-top:8px;min-height:18px;}
+.modal button{margin-top:16px;padding:9px 24px;border-radius:4px;border:none;background:var(--accent);color:var(--bg);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.82rem;font-weight:600;}
+.modal .divider{border:none;border-top:1px solid var(--border);margin:18px 0;}
+.beta-badge{background:#7c3aed22;border:1px solid #7c3aed;color:#a78bfa;font-family:'IBM Plex Mono',monospace;font-size:.65rem;padding:2px 8px;border-radius:10px;letter-spacing:.06em;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html{height:100%;overflow:hidden;}
+body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Hebrew',sans-serif;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom);}
+header{border-bottom:1px solid var(--border);padding:16px 28px;padding-top:calc(16px + env(safe-area-inset-top));display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+header h1{font-family:'IBM Plex Mono',monospace;font-size:1rem;font-weight:600;color:var(--accent);letter-spacing:.05em;}
+header p{font-size:.75rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+.menu-btn{display:none;margin-left:auto;order:99;background:var(--surface);border:1px solid var(--border);color:var(--accent);width:38px;height:38px;border-radius:4px;font-size:1.1rem;cursor:pointer;align-items:center;justify-content:center;}
+.sitenav{position:relative;margin-right:auto;align-self:center;font-family:'IBM Plex Mono',monospace;}
+.sitenav-toggle{display:flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);color:var(--accent);font-family:inherit;font-size:.75rem;padding:5px 12px;border-radius:4px;cursor:pointer;}
+.sitenav-toggle:hover{border-color:var(--accent);}
+.sitenav-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:210px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:4px;display:none;flex-direction:column;z-index:1500;box-shadow:0 10px 30px rgba(0,0,0,.45);}
+.sitenav.open .sitenav-menu{display:flex;}
+.sitenav-menu a{color:var(--text);text-decoration:none;font-size:.78rem;padding:8px 11px;border-radius:4px;white-space:nowrap;}
+.sitenav-menu a:hover{background:var(--bg);color:var(--accent);}
+.sitenav-menu a.current{color:var(--accent);opacity:.5;pointer-events:none;}
+
+.layout{display:flex;flex:1;min-height:0;position:relative;}
+.side{width:300px;min-width:260px;border-left:1px solid var(--border);display:flex;flex-direction:column;overflow-y:auto;padding:16px;gap:16px;background:var(--bg);}
+.field label{display:block;font-size:.66rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;margin-bottom:6px;}
+.field input[type=text],.field select{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:9px 10px;font-family:'IBM Plex Sans Hebrew',sans-serif;font-size:.86rem;border-radius:4px;outline:none;}
+.field input[type=text]:focus,.field select:focus{border-color:var(--accent);}
+.field .row2{display:flex;gap:8px;}
+.field .row2>div{flex:1;min-width:0;}
+.field .row2 span{display:block;font-size:.66rem;color:var(--muted);margin-bottom:4px;}
+.field .hint{font-size:.68rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-top:6px;line-height:1.5;}
+.clear-btn{padding:8px 10px;min-height:34px;border-radius:4px;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.7rem;margin-top:8px;}
+.clear-btn:hover{color:var(--text);border-color:var(--muted);}
+.side-close{display:none;}
+.xlsx-btn{padding:9px 16px;min-height:38px;border-radius:4px;border:1px solid #22c55e;background:var(--surface);color:#22c55e;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.75rem;width:100%;}
+.xlsx-btn:hover{background:#22c55e22;}
+.xlsx-btn:disabled{opacity:.3;cursor:not-allowed;}
+.side-footer{margin-top:auto;font-size:.65rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;line-height:1.6;}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40;display:none;}
+.backdrop.show{display:block;}
+
+.main{flex:1;display:flex;flex-direction:column;min-width:0;overflow:hidden;}
+.tabs{display:flex;gap:4px;padding:8px 20px 0;border-bottom:1px solid var(--border);}
+.tab{background:none;border:1px solid transparent;border-bottom:none;color:var(--muted);padding:7px 14px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;cursor:pointer;border-radius:4px 4px 0 0;}
+.tab.active{color:var(--accent);border-color:var(--border);background:var(--surface);}
+.status-bar{padding:5px 20px;font-size:.72rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;border-bottom:1px solid var(--border);min-height:28px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--muted);display:inline-block;flex-shrink:0;}
+.dot.loading{background:var(--warn);animation:pulse 1s infinite;}
+.dot.ok{background:var(--accent);}
+.dot.error{background:var(--danger);}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.pane{flex:1;overflow:auto;min-height:0;}
+.pane.hidden{display:none;}
+
+table.grid{width:100%;border-collapse:collapse;font-size:.8rem;}
+table.grid th{position:sticky;top:0;background:var(--surface);color:var(--muted);font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.68rem;text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap;z-index:2;}
+table.grid th.sortable{cursor:pointer;}
+table.grid th.sortable:hover,table.grid th.sorted{color:var(--accent);}
+table.grid td{padding:7px 10px;border-bottom:1px solid #1b1f29;vertical-align:top;}
+table.grid td.num{font-family:'IBM Plex Mono',monospace;text-align:left;white-space:nowrap;direction:ltr;}
+table.grid td.mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);white-space:nowrap;}
+table.grid tr.click{cursor:pointer;}
+table.grid tr.click:hover td{background:#1a1e28;}
+td .sub{display:block;font-size:.68rem;color:var(--muted);margin-top:2px;}
+.more{display:block;margin:14px auto;}
+
+.cov{border-collapse:collapse;font-size:.7rem;}
+.cov th{position:sticky;top:0;background:var(--surface);color:var(--muted);font-family:'IBM Plex Mono',monospace;font-weight:400;padding:6px 3px;border-bottom:1px solid var(--border);white-space:nowrap;z-index:2;}
+.cov th.yr{writing-mode:vertical-rl;transform:rotate(180deg);height:62px;}
+.cov td{padding:0;border:1px solid var(--bg);}
+.cov td.name{position:sticky;right:0;background:var(--bg);padding:4px 10px;white-space:nowrap;font-size:.76rem;z-index:1;max-width:300px;overflow:hidden;text-overflow:ellipsis;}
+.cov td.c{width:26px;height:22px;text-align:center;font-family:'IBM Plex Mono',monospace;}
+.c.ok{background:#166534;color:#bbf7d0;}
+.c.pub{background:#854d0e;color:#fde68a;}
+.c.miss{background:#7f1d1d;color:#fecaca;}
+.c.pre{background:#1f232c;}
+.cov-legend{display:flex;gap:14px;flex-wrap:wrap;padding:10px 20px;font-size:.72rem;color:var(--muted);}
+.cov-legend span.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-left:5px;vertical-align:-2px;}
+.cov-note{padding:0 20px 12px;font-size:.72rem;color:var(--muted);line-height:1.6;max-width:900px;}
+
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(1100px,92vw);background:var(--bg);border-right:1px solid var(--border);box-shadow:8px 0 30px rgba(0,0,0,.5);z-index:60;transform:translateX(-102%);transition:transform .22s ease;display:flex;flex-direction:column;}
+.drawer.show{transform:translateX(0);}
+.drawer-head{padding:16px 20px;padding-top:calc(16px + env(safe-area-inset-top));border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:flex-start;}
+.drawer-head h2{font-size:1.05rem;font-weight:600;}
+.drawer-head .meta{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);margin-top:4px;line-height:1.6;}
+.drawer-head .x{margin-right:auto;background:none;border:1px solid var(--border);color:var(--muted);border-radius:4px;padding:6px 10px;cursor:pointer;font-size:.85rem;}
+.drawer-tools{display:flex;gap:10px;align-items:center;padding:8px 20px;border-bottom:1px solid var(--border);flex-wrap:wrap;font-size:.74rem;color:var(--muted);}
+.drawer-tools label{display:flex;gap:6px;align-items:center;cursor:pointer;}
+.drawer-tools .xlsx-btn{width:auto;min-height:30px;padding:5px 12px;margin-right:auto;}
+.drawer-body{flex:1;overflow:auto;}
+.bodysum{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px;}
+.chip{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:3px 10px;font-size:.72rem;}
+.chip b{font-family:'IBM Plex Mono',monospace;font-weight:400;color:var(--accent);margin-right:4px;}
+.purpose{max-width:340px;}
+.tag{display:inline-block;font-size:.64rem;padding:1px 6px;border-radius:8px;border:1px solid var(--border);color:var(--muted);margin-top:3px;}
+.tag.ex{border-color:#854d0e;color:#fbbf24;}
+.tag.td{border-color:#166534;color:#86efac;}
+
+@media (max-width:760px){
+  header{padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));gap:10px;}
+  header p{flex-basis:100%;order:3;}
+  header .sitenav{display:none;}
+  .menu-btn{display:flex;}
+  .side{position:fixed;top:var(--header-h,60px);bottom:0;right:0;width:min(300px,82vw);min-width:0;box-shadow:-6px 0 24px rgba(0,0,0,.4);transform:translateX(100%);transition:transform .22s ease;z-index:45;}
+  .side.open{transform:translateX(0);}
+  .field input[type=text],.field select{font-size:16px;}
+  .side-close{display:block;margin-bottom:4px;}
+  .drawer{width:100vw;}
+  .hide-m{display:none;}
+  .modal{padding:26px 22px;}
+  .modal input[type=password]{font-size:16px;}
+}
+</style>
+</head>
+<body>
+
+<div class="overlay hidden" id="disclaimerOverlay">
+  <div class="modal">
+    <h2>התקשרויות ממשלה // ספקים</h2>
+    <p>אין להסתמך על הנתונים המופיעים באתר זה לצורך ביצוע עסקאות ו/או פעולות.</p>
+    <p>מטרת הנתונים היא להוות כלי עזר בלבד בצירוף עם נתונים או חישובים אחרים.</p>
+    <p>אתר לובי 99 לא אחראי בכל אופן לכל נזק ו/או הפסד שעלול להיגרם או ייגרם כתוצאה מהסתמכות על הנתונים.</p>
+    <hr class="divider">
+    <p class="warn">גרסת בטא — הנתונים עשויים להכיל שגיאות</p>
+    <button onclick="showPassword()">הבנתי, המשך</button>
+  </div>
+</div>
+
+<div class="overlay hidden" id="passwordOverlay">
+  <div class="modal">
+    <h2>// גישה מוגבלת</h2>
+    <p>הזן סיסמה להמשך</p>
+    <input type="password" id="pwInput" placeholder="סיסמה" onkeydown="if(event.key==='Enter')checkPassword()">
+    <div class="err" id="pwErr"></div>
+    <button onclick="checkPassword()">כניסה</button>
+  </div>
+</div>
+
+<script>
+showDisclaimer();
+// Shown once per browser; same localStorage flags as every other madadim.net page.
+function showDisclaimer(){
+  try{ if(localStorage.getItem('madadim_disclaimer_ok')==='1'){ showPassword(); return; } }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.remove('hidden');
+}
+function dismissDisclaimer(){
+  try{ localStorage.setItem('madadim_disclaimer_ok','1'); }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.add('hidden');
+}
+function showPassword(){
+  dismissDisclaimer();
+  try{ if(localStorage.getItem('madadim_pw_ok')==='1') return; }catch(e){}
+  document.getElementById('passwordOverlay').classList.remove('hidden');
+  setTimeout(()=>document.getElementById('pwInput').focus(),100);
+}
+function checkPassword(){
+  const val = document.getElementById('pwInput').value;
+  if(val === 'Lamas'){
+    try{ localStorage.setItem('madadim_pw_ok','1'); }catch(e){}
+    document.getElementById('passwordOverlay').classList.add('hidden');
+  } else {
+    const err = document.getElementById('pwErr');
+    err.textContent = 'סיסמה שגויה';
+    document.getElementById('pwInput').value='';
+    setTimeout(()=>err.textContent='', 2000);
+  }
+}
+</script>
+
+<header>
+  <h1>התקשרויות ממשלה // ספקים</h1>
+  <span class="beta-badge">BETA</span>
+  <p id="genDate">ספקים של משרדי הממשלה ויחידות הסמך, מתוך דוחות ההתקשרויות הרבעוניים</p>
+  <nav class="sitenav" id="sitenav">
+    <button type="button" class="sitenav-toggle" aria-haspopup="true" aria-expanded="false"
+      onclick="var n=this.closest('.sitenav');this.setAttribute('aria-expanded',n.classList.toggle('open'))">☰ ניווט</button>
+    <div class="sitenav-menu">
+      <a href="/">מדדי מחירים — CBS</a>
+      <a href="/change/">חישוב שינוי מחיר</a>
+      <a href="/gas/">גז — יבוא ומחיר</a>
+      <a href="/worldenergy/">אנרגיה עולמית</a>
+      <a href="/lobbyists/">מפת שדלנים</a>
+      <a href="/isi/">ועדות מכון התקנים</a>
+      <a href="/trade/">מפת יבוא</a>
+      <a href="/maya/">נתונים כספיים — חברות</a>
+      <a class="current" href="/hitkashruyot/">התקשרויות ממשלה</a>
+    </div>
+  </nav>
+  <button class="menu-btn" id="menuBtn" onclick="openSidebar()" aria-label="תפריט">☰</button>
+</header>
+<script>
+(function(){
+  var n=document.getElementById('sitenav');
+  function close(){ if(!n) return; n.classList.remove('open'); var b=n.querySelector('.sitenav-toggle'); if(b) b.setAttribute('aria-expanded','false'); }
+  document.addEventListener('click',function(e){ if(n && !n.contains(e.target)) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+
+<div class="layout">
+  <div class="backdrop" id="backdrop" onclick="closeSidebar()"></div>
+  <div class="side" id="side">
+    <button class="clear-btn side-close" onclick="closeSidebar()">✕ סגור</button>
+    <div class="field">
+      <label>חיפוש ספק — שם או ח"פ</label>
+      <input type="text" id="q" placeholder='לדוגמה: מקינזי, 513002832' oninput="onFilter(true)">
+    </div>
+    <div class="field">
+      <label>גוף מזמין</label>
+      <select id="body" onchange="onFilter()"></select>
+    </div>
+    <div class="field">
+      <label>שנת יצירת ההזמנה</label>
+      <div class="row2">
+        <div><span>משנה</span><select id="y1" onchange="onFilter()"></select></div>
+        <div><span>עד שנה</span><select id="y2" onchange="onFilter()"></select></div>
+      </div>
+      <div class="hint">הזמנות שנוצרו לפני 2021 מופיעות כשהן עדיין פעילות בדוחות 2021 ואילך.</div>
+      <button class="clear-btn" onclick="resetFilters()">איפוס סינון</button>
+    </div>
+    <button class="xlsx-btn" id="xlsxBtn" onclick="downloadSuppliers()" disabled>⬇ הורדת רשימת הספקים (XLSX)</button>
+    <div class="side-footer" id="sideFooter">
+      המקור: דוחות התקשרויות רבעוניים שפרסמו הגופים במאגר התשובות של היחידה לחופש המידע (gov.il), 2021 ואילך.<br>
+      הסכומים: ערך ההזמנה כולל מע"מ כפי שדווח. כל הזמנה נספרת פעם אחת, לפי הדוח האחרון שבו הופיעה. הזמנות במטבע זר לא נכללות בסכומים.<br>
+      ח"פ מוצג לתאגידים בלבד.
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="tabs">
+      <button class="tab active" id="tabSup" onclick="setTab('sup')">ספקים</button>
+      <button class="tab" id="tabCov" onclick="setTab('cov')">כיסוי הדוחות</button>
+    </div>
+    <div class="status-bar">
+      <span class="dot loading" id="dot"></span>
+      <span id="statusText">טוען...</span>
+    </div>
+    <div class="pane" id="paneSup">
+      <table class="grid">
+        <thead><tr>
+          <th style="width:40px">#</th>
+          <th class="sortable" data-k="name" onclick="setSort('name')">ספק</th>
+          <th class="hide-m">ח"פ</th>
+          <th class="hide-m">גופים מזמינים</th>
+          <th class="sortable" data-k="n" onclick="setSort('n')">הזמנות</th>
+          <th class="sortable sorted" data-k="t" onclick="setSort('t')">סכום הזמנות (₪)</th>
+        </tr></thead>
+        <tbody id="supBody"></tbody>
+      </table>
+      <button class="clear-btn more" id="moreBtn" onclick="renderMore()" style="display:none">הצג עוד</button>
+    </div>
+    <div class="pane hidden" id="paneCov">
+      <div class="cov-legend">
+        <span><span class="sw" style="background:#166534"></span>נטען</span>
+        <span><span class="sw" style="background:#854d0e"></span>פורסם ולא נטען (העבר עכבר לסיבה)</span>
+        <span><span class="sw" style="background:#7f1d1d"></span>לא פורסם</span>
+        <span><span class="sw" style="background:#1f232c"></span>לפני הדוח הראשון של הגוף</span>
+      </div>
+      <div class="cov-note">פרסום הדוחות לפי מאגר התשובות של היחידה לחופש המידע. "לא נטען" פירושו שהדוח פורסם כ-PDF בלבד, שהקישור שבור, שהקובץ חסום להורדה אוטומטית (רוב דוחות בתי החולים), או שהקובץ שהועלה אינו דוח הזמנות. לחיצה על שם גוף מסננת את רשימת הספקים לפיו.</div>
+      <div style="padding:0 20px 20px;overflow:auto"><table class="cov" id="covTable"></table></div>
+    </div>
+  </div>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <div>
+      <h2 id="dName"></h2>
+      <div class="meta" id="dMeta"></div>
+    </div>
+    <button class="x" onclick="closeDrawer()">✕</button>
+  </div>
+  <div class="bodysum" id="dBodies"></div>
+  <div class="drawer-tools">
+    <label><input type="checkbox" id="dAll" onchange="renderOrders()"> כל ההזמנות (בלי סינון הגוף והשנים)</label>
+    <span id="dCount"></span>
+    <button class="xlsx-btn" onclick="downloadOrders()">⬇ ההזמנות (XLSX)</button>
+  </div>
+  <div class="drawer-body">
+    <table class="grid">
+      <thead><tr>
+        <th>נוצרה</th><th>גוף</th><th>מטרת ההתקשרות</th><th>ערך ההזמנה</th><th class="hide-m">חשבוניות מצטבר</th>
+        <th>אופן רכישה</th><th class="hide-m">בתוקף עד</th><th class="hide-m">דוח</th>
+      </tr></thead>
+      <tbody id="dOrders"></tbody>
+    </table>
+    <button class="clear-btn more" id="dMore" onclick="renderOrders(true)" style="display:none">הצג עוד</button>
+  </div>
+</div>
+
+<script>
+let META = null, SUP = [], NORM = [];
+let filtered = [], shown = 0, sortKey = 't';
+let cur = null, curOrders = [], curShown = 0, curFiltered = [];
+const PAGE = 200;
+const shardCache = new Map();
+
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const norm = s => String(s).replace(/בע"מ|בע״מ|בעמ/g,' ').replace(/["'״׳.,()\-–_/\\]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+const fmtN = n => n == null ? '' : Math.round(n).toLocaleString('he-IL');
+function fmtBig(n){
+  if(n >= 1e9) return '₪' + (n/1e9).toFixed(1) + ' מיליארד';
+  if(n >= 1e6) return '₪' + (n/1e6).toFixed(1) + ' מיליון';
+  return '₪' + fmtN(n);
+}
+const fmtD = d => d && /^\d{4}-\d\d-\d\d/.test(d) ? `${d.slice(8,10)}/${d.slice(5,7)}/${d.slice(0,4)}` : (d || '');
+
+function setStatus(state, msg){
+  document.getElementById('dot').className = 'dot ' + state;
+  document.getElementById('statusText').textContent = msg;
+}
+function setHeaderHeightVar(){
+  document.documentElement.style.setProperty('--header-h', document.querySelector('header').offsetHeight + 'px');
+}
+window.addEventListener('resize', setHeaderHeightVar);
+setHeaderHeightVar();
+function openSidebar(){ document.getElementById('side').classList.add('open'); document.getElementById('backdrop').classList.add('show'); }
+function closeSidebar(){ document.getElementById('side').classList.remove('open'); document.getElementById('backdrop').classList.remove('show'); }
+
+async function init(){
+  setStatus('loading', 'טוען נתונים...');
+  try{
+    const [m, s] = await Promise.all([fetch('data/meta.json'), fetch('data/suppliers.json')]);
+    if(!m.ok || !s.ok) throw new Error('HTTP ' + (m.ok ? s.status : m.status));
+    META = await m.json();
+    SUP = (await s.json()).rows;
+  } catch(e){ setStatus('error', 'שגיאה בטעינת הנתונים: ' + e.message); return; }
+  NORM = SUP.map(r => norm(r[0]) + ' ' + r[1]);
+
+  // body select, grouped by type
+  const sel = document.getElementById('body');
+  const types = ['משרד', 'רשות / יחידה', 'בית חולים'];
+  let html = '<option value="">כל הגופים</option>';
+  types.forEach(t => {
+    const items = META.bodies.map((b, i) => [b, i]).filter(([b]) => b.type === t && b.n_orders > 0)
+      .sort((a, b) => a[0].name.localeCompare(b[0].name, 'he'));
+    if(items.length) html += `<optgroup label="${t === 'משרד' ? 'משרדים' : t === 'בית חולים' ? 'בתי חולים' : 'רשויות ויחידות'}">` +
+      items.map(([b, i]) => `<option value="${i}">${esc(b.name)}</option>`).join('') + '</optgroup>';
+  });
+  sel.innerHTML = html;
+
+  const years = new Set();
+  SUP.forEach(r => r[4].forEach(e => years.add(e[1])));
+  const ys = [...years].sort();
+  const opts = ys.map(y => `<option value="${y}">${y}</option>`).join('');
+  document.getElementById('y1').innerHTML = opts;
+  document.getElementById('y2').innerHTML = opts;
+  document.getElementById('y1').value = ys[0];
+  document.getElementById('y2').value = ys[ys.length - 1];
+
+  const nOrders = META.bodies.reduce((a, b) => a + b.n_orders, 0);
+  document.getElementById('genDate').textContent =
+    `${fmtN(SUP.length)} ספקים · ${fmtN(nOrders)} הזמנות · ${META.bodies.filter(b => b.n_orders).length} גופים · ${META.quarters[0]}–${META.quarters[META.quarters.length-1]} · עודכן ${fmtD(META.generated)}`;
+
+  readHash();
+  renderCoverage();
+  document.getElementById('xlsxBtn').disabled = false;
+  onFilter();
+}
+
+// ---- state in the URL hash: #q=...&b=...&y1=...&y2=...&tab=cov
+function readHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  if(h.get('q')) document.getElementById('q').value = h.get('q');
+  if(h.get('b') && META.bodies[+h.get('b')]) document.getElementById('body').value = h.get('b');
+  ['y1','y2'].forEach(k => { if(h.get(k)) document.getElementById(k).value = h.get(k); });
+  if(h.get('tab') === 'cov') setTab('cov', true);
+}
+function writeHash(){
+  const h = new URLSearchParams();
+  const q = document.getElementById('q').value.trim();
+  if(q) h.set('q', q);
+  const b = document.getElementById('body').value; if(b) h.set('b', b);
+  const y1 = document.getElementById('y1'), y2 = document.getElementById('y2');
+  if(y1.selectedIndex > 0) h.set('y1', y1.value);
+  if(y2.selectedIndex < y2.options.length - 1) h.set('y2', y2.value);
+  if(document.getElementById('tabCov').classList.contains('active')) h.set('tab', 'cov');
+  history.replaceState(null, '', h.toString() ? '#' + h.toString() : location.pathname);
+}
+
+function getFilter(){
+  let y1 = +document.getElementById('y1').value, y2 = +document.getElementById('y2').value;
+  if(y1 > y2) [y1, y2] = [y2, y1];
+  const b = document.getElementById('body').value;
+  return { q: norm(document.getElementById('q').value), b: b === '' ? null : +b, y1, y2 };
+}
+const entryIn = (e, f) => (f.b === null || e[0] === f.b) && e[1] >= f.y1 && e[1] <= f.y2;
+
+let filterTimer = null;
+function onFilter(debounce){
+  clearTimeout(filterTimer);
+  if(debounce){ filterTimer = setTimeout(() => onFilter(false), 200); return; }
+  const f = getFilter();
+  const terms = f.q ? f.q.split(' ') : [];
+  filtered = [];
+  let tot = 0, n = 0;
+  for(let i = 0; i < SUP.length; i++){
+    if(terms.length && !terms.every(t => NORM[i].includes(t))) continue;
+    let t = 0, c = 0;
+    const bodies = new Set();
+    for(const e of SUP[i][4]) if(entryIn(e, f)){ t += e[2]; c += e[3]; bodies.add(e[0]); }
+    if(!c) continue;
+    filtered.push({ i, t, c, bodies: [...bodies] });
+    tot += t; n += c;
+  }
+  sortFiltered();
+  shown = 0;
+  document.getElementById('supBody').innerHTML = '';
+  renderMore();
+  const label = f.b !== null ? META.bodies[f.b].name + ' · ' : '';
+  setStatus(filtered.length ? 'ok' : 'error',
+    filtered.length ? `${label}${fmtN(filtered.length)} ספקים · ${fmtN(n)} הזמנות · ${fmtBig(tot)} · ${f.y1}–${f.y2}`
+                    : 'אין תוצאות');
+  writeHash();
+}
+function sortFiltered(){
+  if(sortKey === 't') filtered.sort((a, b) => b.t - a.t);
+  else if(sortKey === 'n') filtered.sort((a, b) => b.c - a.c);
+  else filtered.sort((a, b) => SUP[a.i][0].localeCompare(SUP[b.i][0], 'he'));
+}
+function setSort(k){
+  sortKey = k;
+  document.querySelectorAll('#paneSup th.sortable').forEach(th => th.classList.toggle('sorted', th.dataset.k === k));
+  sortFiltered(); shown = 0; document.getElementById('supBody').innerHTML = ''; renderMore();
+}
+function bodiesText(ids){
+  const names = ids.map(b => META.bodies[b].name);
+  return names.length <= 2 ? names.join(', ') : `${names.slice(0, 2).join(', ')} ועוד ${names.length - 2}`;
+}
+function renderMore(){
+  const rows = filtered.slice(shown, shown + PAGE).map((r, k) => {
+    const s = SUP[r.i];
+    return `<tr class="click" onclick="openSupplier(${r.i})"><td class="mono">${shown + k + 1}</td>` +
+      `<td>${esc(s[0])}</td><td class="mono hide-m">${s[1]}</td>` +
+      `<td class="hide-m" style="font-size:.74rem;color:var(--muted)">${esc(bodiesText(r.bodies))}</td>` +
+      `<td class="num">${fmtN(r.c)}</td><td class="num">${fmtN(r.t)}</td></tr>`;
+  }).join('');
+  document.getElementById('supBody').insertAdjacentHTML('beforeend', rows);
+  shown += PAGE;
+  document.getElementById('moreBtn').style.display = shown < filtered.length ? 'block' : 'none';
+}
+function resetFilters(){
+  document.getElementById('q').value = '';
+  document.getElementById('body').value = '';
+  const y1 = document.getElementById('y1'), y2 = document.getElementById('y2');
+  y1.selectedIndex = 0; y2.selectedIndex = y2.options.length - 1;
+  onFilter();
+}
+
+function setTab(t, noHash){
+  document.getElementById('tabSup').classList.toggle('active', t === 'sup');
+  document.getElementById('tabCov').classList.toggle('active', t === 'cov');
+  document.getElementById('paneSup').classList.toggle('hidden', t !== 'sup');
+  document.getElementById('paneCov').classList.toggle('hidden', t !== 'cov');
+  if(!noHash && META) writeHash();
+}
+
+// ---- supplier drawer
+async function loadOrders(i){
+  const own = SUP[i][5] === 1;
+  const url = own ? `data/orders/s${i}.json` : `data/orders/${String(i % META.nshard).padStart(3, '0')}.json`;
+  if(!shardCache.has(url)){
+    const p = fetch(url).then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+    shardCache.set(url, p);
+    p.catch(() => shardCache.delete(url));
+  }
+  const data = await shardCache.get(url);
+  return own ? data : data[i];
+}
+async function openSupplier(i){
+  cur = i;
+  const s = SUP[i];
+  document.getElementById('dName').textContent = s[0];
+  document.getElementById('dMeta').textContent = [s[1] ? `ח"פ ${s[1]}` : '', `${fmtN(s[3])} הזמנות`, `סה"כ ${fmtBig(s[2])}`].filter(Boolean).join(' · ');
+  const byBody = new Map();
+  s[4].forEach(e => { const v = byBody.get(e[0]) || [0, 0]; v[0] += e[2]; v[1] += e[3]; byBody.set(e[0], v); });
+  document.getElementById('dBodies').innerHTML = [...byBody].sort((a, b) => b[1][0] - a[1][0])
+    .map(([b, v]) => `<span class="chip">${esc(META.bodies[b].name)}<b>${fmtBig(v[0])} · ${fmtN(v[1])}</b></span>`).join('');
+  document.getElementById('dOrders').innerHTML = '<tr><td colspan="8" class="mono">טוען הזמנות...</td></tr>';
+  document.getElementById('dMore').style.display = 'none';
+  document.getElementById('drawer').classList.add('show');
+  try{
+    const orders = await loadOrders(i);
+    if(cur !== i) return;
+    curOrders = orders || [];
+    renderOrders();
+  } catch(e){
+    document.getElementById('dOrders').innerHTML = `<tr><td colspan="8" class="mono">שגיאה בטעינת ההזמנות: ${esc(e.message)}</td></tr>`;
+  }
+}
+function closeDrawer(){ document.getElementById('drawer').classList.remove('show'); cur = null; }
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeDrawer(); });
+
+// order columns: body, year, report, created, valid_until, purpose, value, currency, invoiced, method, exemption, tender_ref, order_number, unit
+function renderOrders(more){
+  if(!more){
+    const f = getFilter();
+    const all = document.getElementById('dAll').checked;
+    curFiltered = all ? curOrders : curOrders.filter(o => (f.b === null || o[0] === f.b) && o[1] >= f.y1 && o[1] <= f.y2);
+    curShown = 0;
+    document.getElementById('dOrders').innerHTML = '';
+    document.getElementById('dCount').textContent = `${fmtN(curFiltered.length)} מתוך ${fmtN(curOrders.length)} הזמנות`;
+  }
+  const rows = curFiltered.slice(curShown, curShown + PAGE).map(o => {
+    const m = o[9] == null ? '' : META.methods[o[9]];
+    const isEx = /פטור/.test(m);
+    const detail = [o[10] && `סיבת פטור: ${o[10]}`, o[11] && `מכרז/פנייה: ${o[11]}`, o[12] && `הזמנה ${o[12]}`].filter(Boolean).join(' · ');
+    return `<tr><td class="mono">${fmtD(o[3])}</td>` +
+      `<td style="font-size:.74rem">${esc(META.bodies[o[0]].name)}${o[13] ? `<span class="sub">${esc(o[13])}</span>` : ''}</td>` +
+      `<td class="purpose">${esc(o[5])}${detail ? `<span class="sub">${esc(detail)}</span>` : ''}</td>` +
+      `<td class="num">${fmtN(o[6])}${o[7] ? ' ' + esc(o[7]) : ''}</td><td class="num hide-m">${fmtN(o[8])}</td>` +
+      `<td>${m ? `<span class="tag ${isEx ? 'ex' : /מכרז/.test(m) ? 'td' : ''}">${esc(m)}</span>` : ''}</td>` +
+      `<td class="mono hide-m">${fmtD(o[4])}</td><td class="mono hide-m">${esc(o[2])}</td></tr>`;
+  }).join('');
+  document.getElementById('dOrders').insertAdjacentHTML('beforeend', rows ||
+    (curShown ? '' : '<tr><td colspan="8" class="mono">אין הזמנות בסינון הנוכחי — סמנו "כל ההזמנות"</td></tr>'));
+  curShown += PAGE;
+  document.getElementById('dMore').style.display = curShown < curFiltered.length ? 'block' : 'none';
+}
+
+// ---- coverage
+function renderCoverage(){
+  const qs = META.quarters;
+  let html = '<thead><tr><th style="text-align:right;position:sticky;right:0;z-index:3">גוף</th>' +
+    qs.map(q => `<th class="yr">${q}</th>`).join('') + '</tr></thead><tbody>';
+  const order = ['משרד', 'רשות / יחידה', 'בית חולים'];
+  META.bodies.map((b, i) => [b, i]).filter(([b, i]) => META.coverage[i])
+    .sort((a, b) => order.indexOf(a[0].type) - order.indexOf(b[0].type) || a[0].name.localeCompare(b[0].name, 'he'))
+    .forEach(([b, i]) => {
+      html += `<tr><td class="name"><a href="#" style="color:var(--text);text-decoration:none" onclick="pickBody(${i});return false" title="${esc(b.name)}">${esc(b.name)}</a></td>` +
+        META.coverage[i].map((c, k) => {
+          const cls = c === 1 ? 'ok' : c === 0 ? 'miss' : c === -1 ? 'pre' : 'pub';
+          const tip = c === 1 ? 'נטען' : c === 0 ? 'לא פורסם' : c === -1 ? 'לפני הדוח הראשון' : c;
+          return `<td class="c ${cls}" title="${esc(qs[k] + ': ' + tip)}">${c === 1 ? '✓' : c === 0 ? '✗' : ''}</td>`;
+        }).join('') + '</tr>';
+    });
+  document.getElementById('covTable').innerHTML = html + '</tbody>';
+}
+function pickBody(i){
+  document.getElementById('body').value = META.bodies[i].n_orders ? i : '';
+  setTab('sup');
+  onFilter();
+}
+
+// ---- XLSX
+function downloadSuppliers(){
+  const f = getFilter();
+  const rows = filtered.map(r => ({
+    'ספק': SUP[r.i][0], 'ח"פ': SUP[r.i][1],
+    'גופים מזמינים': r.bodies.map(b => META.bodies[b].name).join(', '),
+    'הזמנות': r.c, 'סכום הזמנות (₪)': r.t,
+  }));
+  const wb = XLSX.utils.book_new();
+  const ws = XLSX.utils.json_to_sheet(rows);
+  ws['!views'] = [{ RTL: true }];
+  XLSX.utils.book_append_sheet(wb, ws, 'ספקים');
+  const tag = f.b !== null ? '_' + META.bodies[f.b].name.replace(/[^֐-׿a-zA-Z0-9]+/g, '_') : '';
+  XLSX.writeFile(wb, `hitkashruyot_suppliers${tag}_${f.y1}-${f.y2}.xlsx`);
+}
+function downloadOrders(){
+  if(cur === null) return;
+  const rows = curFiltered.map(o => ({
+    'ספק': SUP[cur][0], 'ח"פ': SUP[cur][1], 'גוף': META.bodies[o[0]].name, 'יחידה': o[13],
+    'תאריך יצירה': o[3], 'בתוקף עד': o[4], 'מטרת ההתקשרות': o[5], 'ערך ההזמנה': o[6], 'מטבע': o[7] || 'ILS',
+    'חשבוניות מצטבר': o[8], 'אופן רכישה': o[9] == null ? '' : META.methods[o[9]], 'סיבת פטור': o[10],
+    'מכרז/פנייה': o[11], 'מספר הזמנה': o[12], 'דוח אחרון': o[2],
+  }));
+  const wb = XLSX.utils.book_new();
+  const ws = XLSX.utils.json_to_sheet(rows);
+  ws['!views'] = [{ RTL: true }];
+  XLSX.utils.book_append_sheet(wb, ws, 'הזמנות');
+  XLSX.writeFile(wb, `hitkashruyot_${SUP[cur][0].replace(/[^֐-׿a-zA-Z0-9]+/g, '_').slice(0, 40)}.xlsx`);
+}
+
+init();
+</script>
+</body>
+</html>
