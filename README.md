@@ -82,7 +82,7 @@ same month a year earlier) computed at fetch time.
 | Yahoo Finance futures | `fetch_yahoo_futures.py` | `futures.json` | `FUT_` | varies by contract | — |
 | USDA MARS dairy | `fetch_usda_dairy.py` | `usda_dairy.json` | `USDA_` | to 1993 | `usda_key` |
 | BLS CPI-U food items | `fetch_bls_food_cpi.py` | `bls_food_cpi.json` | `BLS_` | to 1913 (aggregates) | `bls_key` |
-| Bank of Israel FX | `boi_update.py` | `boi_rates.json` | `BOI_` | to 1948 | — |
+| Bank of Israel (FX, policy rate, yields, inflation expectations, mortgage rates) | `boi_update.py` | `boi_rates.json` | `BOI_` | FX to 1948; rate 1994; yields 2008; mortgages 2011 | — |
 | Eurostat HICP | `fetch_eurostat_hicp.py` | `eurostat_hicp.json` | `EUROSTAT_CP...` | full | — |
 | Eurostat HICP (live/minr) | `fetch_eurostat_hicp_live.py` | `eurostat_hicp_live.json` | `EUROSTAT_LIVECP...` | full | — |
 | Eurostat agri producer prices | `fetch_eurostat_agri.py` | `eurostat_agri.json` | `EUROSTAT_AGRI...` | full | — |
@@ -188,7 +188,15 @@ all (tea only exists folded into "other beverage materials"). Soybeans and corn 
 index them. Both are already covered elsewhere on the site (Yahoo futures `ZS=F`/`ZC=F`, World
 Bank Pink Sheet).
 
-### Bank of Israel FX / Eurostat HICP & agri producer prices
+### Bank of Israel / Eurostat HICP & agri producer prices
+`boi_update.py` pulls series from four BOI SDMX dataflows: `EXR` (USD, EUR), `BR` (policy rate,
+daily averaged to monthly), `ZCM` (capital-market and forecaster inflation expectations,
+nominal/real zero-coupon government yields) and `BIR_MRTG_99` (new housing-loan rates by track,
+whole banking system, ~3-month lag). Series list lives in `SERIES` at the top of the script;
+`index.html` builds its catalog entries from the JSON, so adding a series needs no HTML change.
+Rate-type series keep zero/negative values (real yields went negative 2020–21) and have no
+`pct_year` (a % change of a %-rate is meaningless).
+
 Straightforward monthly pulls from each institution's own official API (`edge.boi.org.il`,
 `ec.europa.eu/eurostat/api/dissemination`). Eurostat's *live* JSON-stat API returns an
 `ASYNCHRONOUS_RESPONSE` (HTTP 413) error for the queries this site needs even filtered to one

@@ -75,7 +75,7 @@ CHILD_ENV = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
 
 # (label, working dir, [command args], output file relative to REPO or None)
 JOBS = [
-    ("Bank of Israel FX",        REPO,      ["boi_update.py"],                 "boi_rates.json"),
+    ("Bank of Israel",           REPO,      ["boi_update.py"],                 "boi_rates.json"),
     ("World Bank Pink Sheet",    REPO,      ["pink_sheet_update.py"],          "pink_sheet.json"),
     ("Eurostat agri prices",     REPO,      ["fetch_eurostat_agri.py"],        "eurostat_agri.json"),
     ("Eurostat HICP (frozen)",   REPO,      ["fetch_eurostat_hicp.py"],        "eurostat_hicp.json"),

@@ -859,30 +859,24 @@ async function loadBlsFoodCpi() {
   }
 }
 
-// ── Bank of Israel exchange rates ─────────────────────────────────────────────
-const BOI_SERIES = [
-  { code: "BOI_USD_ILS", name: "USD / NIS", from: "1948-05" },
-  { code: "BOI_EUR_ILS", name: "EUR / NIS", from: "1999-01" },
-];
-
-// Inject BOI exchange rate entries into catalog
-BOI_SERIES.forEach(s => CATALOG.push({
-  code:    s.code,
-  name:    s.name,
-  from:    s.from,
-  to:      new Date().toISOString().slice(0, 7),
-  subject: "Exchange Rates · ₪",
-  source:  "boi",
-}));
-
+// ── Bank of Israel (FX, policy rate, yields, inflation expectations, mortgages) ──
+// Catalog entries come from boi_rates.json itself (built by boi_update.py).
 async function loadBoiRates() {
   try {
     const res = await fetch('boi_rates.json');
     if (!res.ok) return;
     const boi = await res.json();
     boi.series.forEach(s => { WB_DATA[s.code] = s.data; });
+    CATALOG.push(...boi.series.map(s => ({
+      code:    s.code,
+      name:    s.name,
+      from:    s.data[0]?.date  || '',
+      to:      s.data[s.data.length - 1]?.date || '',
+      subject: `${s.category} · ${s.unit}`,
+      source:  'boi',
+    })));
     filterCatalog();
-    console.log(`[BOI] ${boi.series.length} exchange rate series loaded (updated ${boi.updated})`);
+    console.log(`[BOI] ${boi.series.length} series loaded (updated ${boi.updated})`);
   } catch(e) {
     console.warn('[BOI] Not available:', e.message);
   }
