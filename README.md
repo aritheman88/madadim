@@ -427,16 +427,16 @@ SheetJS), no password gate.
 ### hitkashruyot/ — government contracts (suppliers)
 
 Searchable list of the external suppliers of 84 ministries, authorities and government hospitals,
-from the quarterly FOI contracts reports (דו"ח התקשרויות), 2021 on. Behind the `Lamas` gate.
+from the quarterly FOI contracts reports (דו"ח התקשרויות), 2015 on. Behind the `Lamas` gate.
 
 - Data is built in the lobbybot repo (`hitkashruyot/`, branch `hitkashruyot`): `build_db.py` makes a
   local SQLite DB from the reports, `export_site.py` writes `hitkashruyot/data/` here. It is not
   part of `refresh_all.py`; refresh by hand after new quarterly reports, then commit and push.
 - `data/meta.json`: bodies, procurement methods, coverage matrix (body x quarter).
-- `data/suppliers.json` (~7 MB, ~2.3 MB gzipped): one row per supplier: name, ח"פ (corporations
+- `data/suppliers.json` (~11 MB, ~3.4 MB gzipped): one row per supplier: name, ח"פ (corporations
   only), and [body, year, total ₪, orders] entries. The page filters and sums these in the browser.
 - `data/orders/NNN.json`: orders of supplier `i` are in file `i % 256`; the few suppliers with more
   than 1,500 orders have `data/orders/s<i>.json` (flag `1` in the 6th column of their row).
-  Loaded only when a supplier is opened. The whole `orders/` folder is ~135 MB raw.
+  Loaded only when a supplier is opened. The whole `orders/` folder is ~240 MB raw.
 - Totals count each order once (its latest report), ILS only; the year is the order's creation year.
 
