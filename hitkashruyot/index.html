@@ -91,6 +91,7 @@ td .sub{display:block;font-size:.68rem;color:var(--muted);margin-top:2px;}
 .c.pub{background:#854d0e;color:#fde68a;}
 .c.miss{background:#7f1d1d;color:#fecaca;}
 .c.pre{background:#1f232c;}
+.c.nx{background:repeating-linear-gradient(135deg,#1e3a5f 0 4px,#24486f 4px 8px);color:#bfdbfe;}
 .cov-legend{display:flex;gap:14px;flex-wrap:wrap;padding:10px 20px;font-size:.72rem;color:var(--muted);}
 .cov-legend span.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-left:5px;vertical-align:-2px;}
 .cov-note{padding:0 20px 12px;font-size:.72rem;color:var(--muted);line-height:1.6;max-width:900px;}
@@ -271,9 +272,10 @@ function checkPassword(){
         <span><span class="sw" style="background:#166534"></span>נטען</span>
         <span><span class="sw" style="background:#854d0e"></span>פורסם ולא נטען (העבר עכבר לסיבה)</span>
         <span><span class="sw" style="background:#7f1d1d"></span>לא פורסם</span>
+        <span><span class="sw" style="background:repeating-linear-gradient(135deg,#1e3a5f 0 3px,#24486f 3px 6px)"></span>הגוף לא היה קיים (טרם הוקם, אוחד או בוטל; העבר עכבר לפרטים)</span>
         <span><span class="sw" style="background:#1f232c"></span>לפני הדוח הראשון של הגוף</span>
       </div>
-      <div class="cov-note">פרסום הדוחות לפי מאגר התשובות של היחידה לחופש המידע. "לא נטען" פירושו שהדוח פורסם כ-PDF בלבד, שהקישור שבור, שהקובץ חסום להורדה אוטומטית (רוב דוחות בתי החולים), או שהקובץ שהועלה אינו דוח הזמנות. לחיצה על שם גוף מסננת את רשימת הספקים לפיו.</div>
+      <div class="cov-note">פרסום הדוחות לפי מאגר התשובות של היחידה לחופש המידע. "לא נטען" פירושו שהדוח פורסם כ-PDF בלבד, שהקישור שבור, שהקובץ חסום להורדה אוטומטית (רוב דוחות בתי החולים), או שהקובץ שהועלה אינו דוח הזמנות. משרדים שהוקמו, אוחדו או בוטלו במהלך התקופה (כמו המשרד לנושאים אסטרטגיים, שמוזג במשרד החוץ ב-2021 והוקם מחדש ב-2023) מסומנים בכחול ברבעונים שבהם לא היו קיימים. לחיצה על שם גוף מסננת את רשימת הספקים לפיו.</div>
       <div style="padding:0 20px 20px;overflow:auto"><table class="cov" id="covTable"></table></div>
     </div>
   </div>
@@ -546,8 +548,10 @@ function renderCoverage(){
     .forEach(([b, i]) => {
       html += `<tr><td class="name"><a href="#" style="color:var(--text);text-decoration:none" onclick="pickBody(${i});return false" title="${esc(b.name)}">${esc(b.name)}</a></td>` +
         META.coverage[i].map((c, k) => {
-          const cls = c === 1 ? 'ok' : c === 0 ? 'miss' : c === -1 ? 'pre' : 'pub';
-          const tip = c === 1 ? 'נטען' : c === 0 ? 'לא פורסם' : c === -1 ? 'לפני הדוח הראשון' : c;
+          const nx = typeof c === 'number' && c <= -2;   // the body did not exist then
+          const cls = c === 1 ? 'ok' : c === 0 ? 'miss' : c === -1 ? 'pre' : nx ? 'nx' : 'pub';
+          const tip = c === 1 ? 'נטען' : c === 0 ? 'לא פורסם' : c === -1 ? 'לפני הדוח הראשון'
+            : nx ? 'הגוף לא היה קיים: ' + (b.changes || [])[-2 - c] : c;
           return `<td class="c ${cls}" title="${esc(qs[k] + ': ' + tip)}">${c === 1 ? '✓' : c === 0 ? '✗' : ''}</td>`;
         }).join('') + '</tr>';
     });
