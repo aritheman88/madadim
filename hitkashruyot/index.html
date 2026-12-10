@@ -546,7 +546,7 @@ function renderCoverage(){
   META.bodies.map((b, i) => [b, i]).filter(([b, i]) => META.coverage[i])
     .sort((a, b) => order.indexOf(a[0].type) - order.indexOf(b[0].type) || a[0].name.localeCompare(b[0].name, 'he'))
     .forEach(([b, i]) => {
-      html += `<tr><td class="name"><a href="#" style="color:var(--text);text-decoration:none" onclick="pickBody(${i});return false" title="${esc(b.name)}">${esc(b.name)}</a></td>` +
+      html += `<tr><td class="name"><a href="#" style="color:var(--text);text-decoration:none" onclick="pickBody(${i});return false" title="${esc(b.note ? b.name + ": " + b.note : b.name)}">${esc(b.name)}${b.note ? " *" : ""}</a></td>` +
         META.coverage[i].map((c, k) => {
           const nx = typeof c === 'number' && c <= -2;   // the body did not exist then
           const cls = c === 1 ? 'ok' : c === 0 ? 'miss' : c === -1 ? 'pre' : nx ? 'nx' : 'pub';
