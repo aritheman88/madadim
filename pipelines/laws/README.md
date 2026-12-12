@@ -46,6 +46,16 @@ cited/citing laws, laws that borrow its definitions, its defined terms and Reshu
 There's no full-text search across all laws on the site (69M characters is too much to ship to a
 browser); full-text search lives in the MCP server, and in the future a backend.
 
+## The network page (madadim.net/laws/network)
+
+`python network.py` (1 min, reads `data/laws.db`) writes `../../laws/network/data.json` (1.4 MB):
+6,152 laws that cite or are cited by another law, 39,779 directed law-to-law links, 34 Louvain
+communities named after their two most-cited laws. Node area = number of laws citing it; color =
+primary / secondary / other legislation. Layout is two-level (`grouped_layout`): communities placed
+by a force layout of the community graph, then each community's own layout inside its circle. A
+single ForceAtlas2 run (plain or LinLog) drew one undifferentiated ball, so it was dropped. Rerun
+after every `build.py db`.
+
 ## The research agent (MCP server)
 
 `server.py` exposes the DB to Claude as tools: `find_law`, `search_text` (FTS5, expands Hebrew
@@ -63,8 +73,11 @@ claude mcp add israeli-law -- C:/Users/Ariel/PycharmProjects/MyPythonScripts/cbs
 
 The "✦ שאלו את ספר החוקים" panel on the page posts to an AWS Lambda Function URL in **eu-central-1**
 (il-central-1 has no Function URLs): `madadim-laws-chat`, code `chat/app.py` + `lawtools.py`.
-It runs the same 7 tools on **claude-sonnet-5-5** (effort medium, prompt caching, server-side
-refusal fallback). `laws.db` sits in the private bucket `madadim-laws-data-<acct>-eu-central-1` and is
+It runs the same 7 tools plus Anthropic's web search (`web_search_20260318`, max 4 per question) on
+**claude-sonnet-5-5** (effort high, up to 20 model calls, prompt caching, server-side refusal
+fallback). The prompt has it answer from its own knowledge first, then confirm every law and section
+in the corpus, mark what it couldn't confirm "(לא אומת בנוסח החוק)", and put web findings in a
+separate "עדכונים מהרשת" section with links. `laws.db` sits in the private bucket `madadim-laws-data-<acct>-eu-central-1` and is
 copied to `/tmp` on a cold start (~20 s first answer, then ~10-25 s).
 
 Money guards, outermost first:
@@ -73,10 +86,12 @@ Money guards, outermost first:
   (gitignored) by the deploy script.
 - DynamoDB `madadim-laws-chat-usage`: 30 questions per IP per day (IPs stored only as salted hashes,
   TTL 3 days) and $3/day site-wide (env `MAX_PER_IP`, `MAX_DAY_USD` on the function).
-- Reserved concurrency 3; 12 messages per conversation; 2,000 characters per question; 10 model calls
-  per question. The browser sends only question/answer text, never tool results.
+- Reserved concurrency 3; 12 messages per conversation; 2,000 characters per question; 20 model calls
+  and 4 web searches per question. The browser sends only question/answer text, never tool results.
 
-Measured: ~$0.02-0.04 per question. Deploy or update: `bash chat/deploy.sh` (add `--db` after a
+Measured: ~$0.02-0.04 per simple question; a broad one (the household-appliance import question)
+took 87 s, 55 tool steps and **$0.51**, so the $50 month is ~100 broad questions and the $3/day cap
+~6. Levers if that's too much: fewer steps (12-14), fewer searches, or effort medium. Deploy or update: `bash chat/deploy.sh` (add `--db` after a
 rebuild of laws.db). Spend today: `aws dynamodb get-item --region eu-central-1 --table-name
 madadim-laws-chat-usage --key '{"pk":{"S":"day#YYYY-MM-DD"}}'`. `chat_cost_test.py` reruns the cost test.
 

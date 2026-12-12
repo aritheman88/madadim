@@ -82,11 +82,11 @@ if aws lambda get-function --function-name $FN >/dev/null 2>&1; then
   aws lambda update-function-code --function-name $FN --zip-file fileb://chat/build.zip >/dev/null
   aws lambda wait function-updated --function-name $FN
   aws lambda update-function-configuration --function-name $FN --environment "file://$ENVF" \
-    --timeout 180 --memory-size 1024 --ephemeral-storage Size=1024 >/dev/null
+    --timeout 300 --memory-size 1024 --ephemeral-storage Size=1024 >/dev/null
 else
   aws lambda create-function --function-name $FN --runtime python3.13 --handler app.handler \
     --role "arn:aws:iam::$ACCT:role/$ROLE" --zip-file fileb://chat/build.zip --environment "file://$ENVF" \
-    --timeout 180 --memory-size 1024 --ephemeral-storage Size=1024 --architectures x86_64 >/dev/null
+    --timeout 300 --memory-size 1024 --ephemeral-storage Size=1024 --architectures x86_64 >/dev/null
 fi
 aws lambda wait function-updated --function-name $FN
 # at most 3 questions in flight at once: a hard ceiling on burst spend

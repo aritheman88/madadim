@@ -123,6 +123,8 @@ mark{background:#f59e0b55;color:inherit;border-radius:2px;}
 .msg.bot ul,.msg.bot ol{margin:4px 18px 8px 0;} .msg.bot li{margin:2px 0;}
 .msg.bot a{color:var(--link);border-bottom:1px dotted var(--link);}
 .msg.bot a:hover{text-decoration:none;}
+.msg.bot a.ext{color:#fbbf24;border-bottom-color:#fbbf24;}
+.msg details li a{font-family:'IBM Plex Sans Hebrew',sans-serif;}
 .msg.err{background:#f8717114;border:1px solid #f8717155;color:#fecaca;}
 .msg details{margin-top:8px;font-size:.72rem;color:var(--muted);}
 .msg details summary{cursor:pointer;}
@@ -210,6 +212,7 @@ function checkPassword(){
   <h1><a href="#">ספר החוקים // חיפוש וקשרים</a></h1>
   <span class="beta-badge">BETA</span>
   <p id="sub">כל חוקי ותקנות מדינת ישראל, מתוך ספר החוקים הפתוח בוויקיטקסט</p>
+  <a href="network/" style="font-family:'IBM Plex Mono',monospace;font-size:.75rem">רשת החוקים ←</a>
   <nav class="sitenav" id="sitenav">
     <button type="button" class="sitenav-toggle" aria-haspopup="true" aria-expanded="false"
       onclick="var n=this.closest('.sitenav');this.setAttribute('aria-expanded',n.classList.toggle('open'))">☰ ניווט</button>
@@ -366,6 +369,7 @@ function renderHome(){
       <div class="stat"><b>${fmt(META.definitions)}</b><span>מונחים מוגדרים</span></div>
       <div class="stat"><b>${fmt(META.external)}</b><span>הפניות בין חוקים</span></div>
     </div>
+    <p><a class="btn" style="display:inline-block;font-size:.8rem" href="network/">רשת החוקים: מפה של כל ההפניות בין החוקים ←</a></p>
     <h3 style="margin:22px 0 8px;font-size:.95rem">חוקי היסוד</h3>
     <ul class="top">${basics.map(l=>`<li><a href="#/${l.id}">${esc(l.t)}</a></li>`).join('')}</ul>
     <h3 style="margin:22px 0 8px;font-size:.95rem">החוקים שהכי הרבה חוקים אחרים מפנים אליהם</h3>
@@ -457,7 +461,7 @@ function renderRel(L){
   const defs = [...new Map(L.defs.map(d=>[d[0],d])).values()];
   const lent = {};
   for (const [from, term] of L.lent) (lent[from] ||= new Set()).add(term);
-  let h = '';
+  let h = `<a class="btn" style="display:inline-block;margin-bottom:6px" href="network/#${L.id}">הצגה ברשת החוקים ←</a>`;
   if (toc.length) h += `<h3>תוכן</h3><div class="toc">${list(toc.map(([p]) =>
       `<a href="#/${L.id}/${encodeURIComponent(p[1])}">${esc((p[2]?p[2]+' – ':'')+p[3])}</a>`), 30)}</div>`;
   h += `<h3>חוק זה מפנה אל (${L.out.length})</h3>` + (L.out.length ? list(L.out.map(o => row(o.id, o.refs.length)), 15) : '<div class="empty">אין הפניות לחוקים אחרים</div>');
@@ -505,7 +509,7 @@ function copyLaw(){
 // ---------------------------------------------------------------- chat
 const CHAT_URL = 'https://tk4xhxfr4zvm23z5y6mpcjga5a0mczpk.lambda-url.eu-central-1.on.aws/';
 const TOOL_HE = {find_law:'חיפוש חוק', search_text:'חיפוש בנוסח', get_law:'תוכן החוק', get_sections:'קריאת סעיפים',
-                 citations:'הפניות', define:'הגדרה', related_laws:'חוקים קשורים'};
+                 citations:'הפניות', define:'הגדרה', related_laws:'חוקים קשורים', web_search:'חיפוש ברשת'};
 const EXAMPLES = ['באילו מקרים רשות ציבורית רשאית לסרב לבקשה לפי חוק חופש המידע?',
                   'מה החובות של שדלן (לוביסט) שפועל בכנסת?',
                   'אילו חוקים משתמשים בהגדרה של "עובד הציבור" מחוק העונשין?'];
@@ -525,7 +529,9 @@ function md(s){
   const inline = t => esc(t)
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/\[([^\]]+)\]\((#\/[^)\s][^)]*)\)/g, (m, label, href) =>
-      `<a href="${href.replace(/"/g,'%22').replace(/ /g,'%20')}">${label}</a>`);
+      `<a href="${href.replace(/"/g,'%22').replace(/ /g,'%20')}">${label}</a>`)
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, (m, label, href) =>
+      `<a href="${href.replace(/"/g,'%22')}" target="_blank" rel="noopener nofollow" class="ext">${label} ↗</a>`);
   const out = []; let list = null;
   for (const raw of s.split('\n')){
     const line = raw.trim();
@@ -560,8 +566,8 @@ function renderChat(pending){
   }
   log.innerHTML = CHAT.map(m => m.role === 'user' ? `<div class="msg user">${esc(m.content)}</div>`
     : m.error ? `<div class="msg err">${esc(m.content)}</div>`
-    : `<div class="msg bot">${md(m.content)}${m.steps && m.steps.length ? `<details><summary>מה נבדק (${m.steps.length})</summary><ul>${m.steps.map(s => `<li>${esc(stepLabel(s))}</li>`).join('')}</ul></details>` : ''}</div>`
-  ).join('') + (pending ? '<div class="thinking">מחפש ובודק בספר החוקים</div>' : '');
+    : `<div class="msg bot">${md(m.content)}${m.sources && m.sources.length ? `<details><summary>מקורות מהרשת (${m.sources.length})</summary><ul>${m.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title)} ↗</a></li>`).join('')}</ul></details>` : ''}${m.steps && m.steps.length ? `<details><summary>מה נבדק (${m.steps.length})</summary><ul>${m.steps.map(s => `<li>${esc(stepLabel(s))}</li>`).join('')}</ul></details>` : ''}</div>`
+  ).join('') + (pending ? '<div class="thinking">מחפש ובודק בספר החוקים (עד כדקה–שתיים)</div>' : '');
   log.scrollTop = log.scrollHeight;
 }
 function askExample(btn){ document.getElementById('chatIn').value = btn.textContent; sendChat(); }
@@ -580,7 +586,7 @@ async function sendChat(e){
     const r = await fetch(CHAT_URL, {method:'POST', headers:{'Content-Type':'application/json'},
                                      body: JSON.stringify({messages: history.slice(-12)})});
     const d = await r.json().catch(() => ({}));
-    if (r.ok && d.answer) CHAT.push({role:'assistant', content:d.answer, steps:d.steps || []});
+    if (r.ok && d.answer) CHAT.push({role:'assistant', content:d.answer, steps:d.steps || [], sources:d.sources || []});
     else CHAT.push({role:'assistant', error:true, content:d.error || `שגיאה (${r.status}). נסו שוב.`});
   } catch(err){
     CHAT.push({role:'assistant', error:true, content:'אין חיבור לשרת הצ׳אט. נסו שוב.'});

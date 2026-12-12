@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f14">
+<title>רשת החוקים // מי מפנה למי</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f14;--surface:#161922;--border:#252a35;--text:#e2e8f0;--muted:#8a94a6;--accent:#4ade80;--warn:#f59e0b;--danger:#f87171;--link:#7dd3fc;
+  --primary:#338ced;--secondary:#e76624;--other:#6b7585;}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(4px);}
+.overlay.hidden{display:none;}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:32px 36px;max-width:480px;width:90%;text-align:center;}
+.modal h2{font-family:'IBM Plex Mono',monospace;color:var(--accent);margin-bottom:16px;font-size:1rem;}
+.modal p{font-size:.85rem;line-height:1.7;margin-bottom:10px;}
+.modal p.warn{color:var(--warn);font-size:.78rem;margin-top:8px;}
+.modal input[type=password]{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);padding:9px 14px;font-family:'IBM Plex Mono',monospace;font-size:.9rem;border-radius:4px;outline:none;margin-top:16px;text-align:center;}
+.modal .err{color:var(--danger);font-size:.75rem;font-family:'IBM Plex Mono',monospace;margin-top:8px;min-height:18px;}
+.modal button{margin-top:16px;padding:9px 24px;border-radius:4px;border:none;background:var(--accent);color:var(--bg);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.82rem;font-weight:600;}
+.modal .divider{border:none;border-top:1px solid var(--border);margin:18px 0;}
+.beta-badge{background:#7c3aed22;border:1px solid #7c3aed;color:#a78bfa;font-family:'IBM Plex Mono',monospace;font-size:.65rem;padding:2px 8px;border-radius:10px;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html,body{height:100%;overflow:hidden;}
+body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Hebrew',sans-serif;display:flex;flex-direction:column;}
+a{color:var(--link);text-decoration:none;} a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:14px 24px;padding-top:calc(14px + env(safe-area-inset-top));display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+header h1{font-family:'IBM Plex Mono',monospace;font-size:1rem;font-weight:600;color:var(--accent);}
+header p{font-size:.75rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+header .back{font-size:.78rem;margin-right:auto;font-family:'IBM Plex Mono',monospace;}
+.layout{flex:1;display:flex;min-height:0;}
+.side{width:320px;border-left:1px solid var(--border);display:flex;flex-direction:column;overflow-y:auto;padding:14px;gap:14px;}
+.field label{display:block;font-size:.66rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;margin-bottom:6px;}
+.field input[type=text],.field select{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:8px 10px;font-family:inherit;font-size:.84rem;border-radius:4px;outline:none;}
+.field input:focus,.field select:focus{border-color:var(--accent);}
+.field input[type=range]{width:100%;accent-color:var(--accent);}
+.hint{font-size:.68rem;color:var(--muted);margin-top:4px;line-height:1.5;}
+.results{max-height:180px;overflow-y:auto;margin-top:4px;}
+.results a{display:block;font-size:.78rem;padding:4px 2px;color:var(--text);border-bottom:1px solid #1a1e28;}
+.legend .row{display:flex;align-items:center;gap:8px;font-size:.78rem;padding:3px 0;cursor:pointer;user-select:none;}
+.legend .row.off{opacity:.35;}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;}
+.sizes{display:flex;align-items:flex-end;gap:14px;margin-top:6px;}
+.sizes div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.66rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+.sizes span{display:block;border-radius:50%;border:1.5px solid var(--muted);}
+.btn{padding:6px 12px;border-radius:4px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.72rem;}
+.btn:hover{border-color:var(--accent);color:var(--accent);}
+.stage{flex:1;position:relative;min-width:0;}
+canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none;}
+canvas.drag{cursor:grabbing;}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:8px 10px;font-size:.78rem;line-height:1.55;max-width:320px;box-shadow:0 8px 24px rgba(0,0,0,.5);display:none;z-index:5;}
+.tip b{display:block;font-size:.84rem;}
+.tip .m{color:var(--muted);font-size:.7rem;}
+.zoom{position:absolute;left:12px;bottom:12px;display:flex;flex-direction:column;gap:4px;z-index:4;}
+.zoom .btn{width:34px;height:34px;padding:0;font-size:1rem;}
+.panel{position:absolute;top:12px;left:12px;width:340px;max-height:calc(100% - 24px);overflow-y:auto;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px;z-index:4;display:none;box-shadow:0 10px 30px rgba(0,0,0,.45);}
+.panel h3{font-size:.95rem;line-height:1.45;margin-bottom:6px;}
+.panel .m{font-size:.72rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-bottom:8px;line-height:1.6;}
+.panel h4{font-size:.7rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin:12px 0 4px;font-weight:400;letter-spacing:.06em;}
+.panel .r{display:flex;gap:8px;font-size:.78rem;padding:3px 0;border-bottom:1px solid #1a1e28;align-items:baseline;}
+.panel .r .n{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:.68rem;min-width:24px;text-align:left;}
+.panel .x{float:left;background:none;border:none;color:var(--muted);cursor:pointer;font-size:1rem;}
+.panel details summary{cursor:pointer;font-size:.72rem;color:var(--muted);padding:4px 0;}
+.tablewrap{position:absolute;inset:0;overflow:auto;background:var(--bg);padding:16px 24px;display:none;z-index:6;}
+.tablewrap table{border-collapse:collapse;width:100%;font-size:.8rem;}
+.tablewrap th,.tablewrap td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--border);}
+.tablewrap th{color:var(--muted);font-weight:400;font-family:'IBM Plex Mono',monospace;font-size:.7rem;position:sticky;top:0;background:var(--bg);}
+.tablewrap td.n{font-family:'IBM Plex Mono',monospace;text-align:left;}
+.foot{font-size:.66rem;color:var(--muted);line-height:1.6;margin-top:auto;}
+.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:.85rem;}
+@media (max-width:820px){
+  .layout{flex-direction:column-reverse;}
+  .side{width:auto;max-height:42vh;border-left:none;border-top:1px solid var(--border);}
+  .panel{width:auto;right:12px;}
+  .field input[type=text],.field select{font-size:16px;}
+  header .back{flex-basis:100%;margin-right:0;}
+}
+</style>
+</head>
+<body>
+
+<div class="overlay hidden" id="disclaimerOverlay">
+  <div class="modal">
+    <h2>רשת החוקים // מי מפנה למי</h2>
+    <p>אין להסתמך על הנתונים המופיעים באתר זה לצורך ביצוע עסקאות ו/או פעולות.</p>
+    <p>מטרת הנתונים היא להוות כלי עזר בלבד בצירוף עם נתונים או חישובים אחרים.</p>
+    <p>אתר לובי 99 לא אחראי בכל אופן לכל נזק ו/או הפסד שעלול להיגרם או ייגרם כתוצאה מהסתמכות על הנתונים.</p>
+    <hr class="divider">
+    <p class="warn">גרסת בטא — הנתונים עשויים להכיל שגיאות</p>
+    <button onclick="showPassword()">הבנתי, המשך</button>
+  </div>
+</div>
+<div class="overlay hidden" id="passwordOverlay">
+  <div class="modal">
+    <h2>// גישה מוגבלת</h2>
+    <p>הזן סיסמה להמשך</p>
+    <input type="password" id="pwInput" placeholder="סיסמה" onkeydown="if(event.key==='Enter')checkPassword()">
+    <div class="err" id="pwErr"></div>
+    <button onclick="checkPassword()">כניסה</button>
+  </div>
+</div>
+<script>
+showDisclaimer();
+function showDisclaimer(){
+  try{ if(localStorage.getItem('madadim_disclaimer_ok')==='1'){ showPassword(); return; } }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.remove('hidden');
+}
+function dismissDisclaimer(){
+  try{ localStorage.setItem('madadim_disclaimer_ok','1'); }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.add('hidden');
+}
+function showPassword(){
+  dismissDisclaimer();
+  try{ if(localStorage.getItem('madadim_pw_ok')==='1') return; }catch(e){}
+  document.getElementById('passwordOverlay').classList.remove('hidden');
+  setTimeout(()=>document.getElementById('pwInput').focus(),100);
+}
+function checkPassword(){
+  const val = document.getElementById('pwInput').value;
+  if(val === 'Lamas'){
+    try{ localStorage.setItem('madadim_pw_ok','1'); }catch(e){}
+    document.getElementById('passwordOverlay').classList.add('hidden');
+  } else {
+    const err = document.getElementById('pwErr');
+    err.textContent = 'סיסמה שגויה';
+    document.getElementById('pwInput').value='';
+    setTimeout(()=>err.textContent='', 2000);
+  }
+}
+</script>
+
+<header>
+  <h1>רשת החוקים // מי מפנה למי</h1>
+  <span class="beta-badge">BETA</span>
+  <p id="sub">טוען…</p>
+  <a class="back" href="../">← חזרה לספר החוקים</a>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <div class="field">
+      <label>חיפוש חוק</label>
+      <input type="text" id="q" placeholder="למשל: חוק החברות" autocomplete="off">
+      <div class="results" id="results"></div>
+    </div>
+    <div class="field">
+      <label>קהילה (קבוצת חוקים שמפנים זה לזה)</label>
+      <select id="comm"><option value="">כל הקהילות</option></select>
+      <div class="hint">הקהילות חושבו אוטומטית (אלגוריתם Louvain) לפי ההפניות, ונקראות על שם החוקים המצוטטים ביותר בהן.</div>
+    </div>
+    <div class="field">
+      <label>מצוטט לפחות <span id="minLbl">0</span> פעמים</label>
+      <input type="range" id="min" min="0" max="60" step="1" value="0">
+    </div>
+    <div class="field legend">
+      <label>סוג (לחיצה מסתירה או מציגה)</label>
+      <div class="row" data-k="0"><span class="dot" style="background:var(--primary)"></span>חקיקה ראשית: חוקים, פקודות, חוקי יסוד</div>
+      <div class="row" data-k="1"><span class="dot" style="background:var(--secondary)"></span>חקיקת משנה: תקנות, צווים, כללים</div>
+      <div class="row" data-k="2"><span class="dot" style="background:var(--other)"></span>אחר: הודעות, אכרזות, אמנות</div>
+      <label style="margin-top:10px">גודל: מספר החוקים שמפנים אליו</label>
+      <div class="sizes" id="sizes"></div>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button class="btn" onclick="resetView()">איפוס תצוגה</button>
+      <button class="btn" id="tblBtn" onclick="toggleTable()">טבלה</button>
+    </div>
+    <div class="foot">כל נקודה היא חוק, תקנה או צו; קו מחבר שני חוקים כשאחד מפנה לשני. הנתונים: ספר החוקים הפתוח בוויקיטקסט (CC BY-SA 4.0), ההפניות כפי שסומנו שם. אינו הנוסח הרשמי.</div>
+  </aside>
+  <div class="stage" id="stage">
+    <canvas id="cv" aria-label="רשת ההפניות בין החוקים"></canvas>
+    <div class="loading" id="loading">טוען את הרשת…</div>
+    <div class="tip" id="tip"></div>
+    <div class="panel" id="panel"></div>
+    <div class="zoom"><button class="btn" onclick="zoomBy(1.4)" aria-label="הגדלה">+</button><button class="btn" onclick="zoomBy(1/1.4)" aria-label="הקטנה">−</button></div>
+    <div class="tablewrap" id="tablewrap"></div>
+  </div>
+</div>
+
+<script>
+const COLORS = ['#338ced', '#e76624', '#6b7585'];   // validated: blue/orange pass all-pairs CVD on #0d0f14
+const KIND_HE = ['חקיקה ראשית', 'חקיקת משנה', 'אחר'];
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d'), stage = document.getElementById('stage');
+let N = [], E = [], C = [], OUT = [], IN = [], meta = {};
+let view = {x: 0, y: 0, k: 1}, W = 0, H = 0, dpr = 1;
+let hover = -1, sel = -1, commSel = -1, minCited = 0, kindOn = [true, true, true];
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = n => Number(n).toLocaleString('he-IL');
+const fold = s => String(s).normalize('NFKD').replace(/[֑-ׇ]/g,'').replace(/[״"”“׳'’]/g,'').replace(/[־–—\-]/g,' ').replace(/\s+/g,' ').trim();
+const short = t => t.replace(/\s*\[[^\]]*\]/,'').replace(/,?\s*(ה?תש|תר)[^,]*$/,'');
+// area grows with the count of citing laws
+const radius = c => 1.3 + 0.75 * Math.sqrt(c);
+
+async function init(){
+  const d = await (await fetch('data.json')).json();
+  meta = d.meta; C = d.communities;
+  N = d.nodes.map(([id, t, x, y, cited, cites, kind, comm, year]) =>
+        ({id, t, x, y, cited, cites, kind, comm, year, r: radius(cited), f: fold(t)}));
+  E = d.edges;
+  OUT = N.map(() => []); IN = N.map(() => []);
+  for (const [a, b, w] of E){ OUT[a].push([b, w]); IN[b].push([a, w]); }
+  document.getElementById('sub').textContent = `${fmt(meta.nodes)} חוקים · ${fmt(meta.edges)} קשרי הפניה · ${meta.communities} קהילות`;
+  const sel_ = document.getElementById('comm');
+  C.forEach(c => { if (c.size >= 15) sel_.insertAdjacentHTML('beforeend', `<option value="${c.id}">${esc(c.label)} (${c.size})</option>`); });
+  bind(); resize(); resetView(); document.getElementById('loading').remove();
+  const fromHash = () => { const m = location.hash.match(/^#(\d+)$/);
+    if (m){ const i = N.findIndex(n => n.id === +m[1]); if (i >= 0 && i !== sel) select(i, true); } };
+  window.addEventListener('hashchange', fromHash); fromHash();
+}
+
+function resize(){
+  const r = stage.getBoundingClientRect(); dpr = window.devicePixelRatio || 1;
+  W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; draw();
+}
+// the size legend shows circles exactly as drawn at the current zoom
+function drawSizes(){
+  document.getElementById('sizes').innerHTML = [10, 100, 500].map(c => {
+    const px = Math.max(3, Math.round(sr({r: radius(c)}) * 2));
+    return `<div><span style="width:${px}px;height:${px}px"></span>${c}</div>`; }).join('');
+}
+function resetView(){ commSel = -1; document.getElementById('comm').value = ''; fit(N.map((_, i) => i)); }
+function fit(idx){
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (const i of idx){ const n = N[i]; x0 = Math.min(x0, n.x); x1 = Math.max(x1, n.x); y0 = Math.min(y0, n.y); y1 = Math.max(y1, n.y); }
+  const k = Math.min(W / (x1 - x0 + 60), H / (y1 - y0 + 60), 8);
+  view = {k, x: W / 2 - k * (x0 + x1) / 2, y: H / 2 - k * (y0 + y1) / 2}; draw();
+}
+const sx = x => view.x + x * view.k, sy = y => view.y + y * view.k;
+const visible = n => kindOn[n.kind] && n.cited >= minCited;
+// node radius on screen: grows with zoom, but slower, so dense areas stay readable
+const sr = n => Math.max(1.2, n.r * Math.pow(view.k, 0.6));
+
+function neighborSet(i){ const s = new Set([i]); for (const [j] of OUT[i]) s.add(j); for (const [j] of IN[i]) s.add(j); return s; }
+
+let raf = 0;
+function draw(){ if (!raf) raf = requestAnimationFrame(render); }
+let lastK = 0;
+function render(){
+  raf = 0;
+  if (Math.abs(view.k - lastK) > 1e-6){ lastK = view.k; drawSizes(); }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  const focus = sel >= 0 ? neighborSet(sel) : null;
+  const inComm = n => commSel < 0 || n.comm === commSel;
+  // edges: recessive hairlines; the selection's edges stand out
+  ctx.lineWidth = 0.6;
+  ctx.strokeStyle = focus || commSel >= 0 ? 'rgba(148,163,184,0.025)' : 'rgba(148,163,184,0.045)';
+  ctx.beginPath();
+  for (const [a, b] of E){
+    const A = N[a], B = N[b];
+    if (!visible(A) || !visible(B)) continue;
+    ctx.moveTo(sx(A.x), sy(A.y)); ctx.lineTo(sx(B.x), sy(B.y));
+  }
+  ctx.stroke();
+  if (commSel >= 0 && !focus){
+    ctx.strokeStyle = 'rgba(226,232,240,0.16)'; ctx.beginPath();
+    for (const [a, b] of E){ const A = N[a], B = N[b];
+      if (A.comm === commSel && B.comm === commSel && visible(A) && visible(B)){ ctx.moveTo(sx(A.x), sy(A.y)); ctx.lineTo(sx(B.x), sy(B.y)); } }
+    ctx.stroke();
+  }
+  if (focus){
+    ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(226,232,240,0.55)'; ctx.beginPath();
+    for (const [j] of OUT[sel]) { ctx.moveTo(sx(N[sel].x), sy(N[sel].y)); ctx.lineTo(sx(N[j].x), sy(N[j].y)); }
+    for (const [j] of IN[sel])  { ctx.moveTo(sx(N[sel].x), sy(N[sel].y)); ctx.lineTo(sx(N[j].x), sy(N[j].y)); }
+    ctx.stroke();
+  }
+  // nodes, smallest first so hubs sit on top; a 1px surface ring separates overlaps
+  for (let i = N.length - 1; i >= 0; i--){
+    const n = N[i]; if (!visible(n)) continue;
+    const x = sx(n.x), y = sy(n.y), r = sr(n);
+    if (x < -r || y < -r || x > W + r || y > H + r) continue;
+    const dim = (focus && !focus.has(i)) || (!focus && !inComm(n));
+    ctx.globalAlpha = dim ? 0.12 : 1;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832);
+    ctx.fillStyle = COLORS[n.kind]; ctx.fill();
+    if (r > 3){ ctx.lineWidth = 1; ctx.strokeStyle = '#0d0f14'; ctx.stroke(); }
+  }
+  ctx.globalAlpha = 1;
+  if (sel >= 0){ const n = N[sel]; ctx.lineWidth = 2; ctx.strokeStyle = '#e2e8f0'; ctx.beginPath(); ctx.arc(sx(n.x), sy(n.y), sr(n) + 3, 0, 6.2832); ctx.stroke(); }
+  if (hover >= 0 && hover !== sel){ const n = N[hover]; ctx.lineWidth = 1.5; ctx.strokeStyle = '#e2e8f0'; ctx.beginPath(); ctx.arc(sx(n.x), sy(n.y), sr(n) + 2, 0, 6.2832); ctx.stroke(); }
+  labels(focus);
+}
+
+function labels(focus){
+  ctx.direction = 'rtl'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const placed = [];
+  const free = (x, y, w, h) => { for (const p of placed) if (Math.abs(p.x - x) * 2 < p.w + w && Math.abs(p.y - y) * 2 < p.h + h) return false; placed.push({x, y, w, h}); return true; };
+  const label = (n, i, strong) => {
+    const x = sx(n.x), y = sy(n.y) - sr(n) - 8;
+    if (x < 0 || x > W || y < 0 || y > H) return;
+    const t = short(n.t); ctx.font = `${strong ? 600 : 400} ${strong ? 13 : 11.5}px 'IBM Plex Sans Hebrew', sans-serif`;
+    const w = ctx.measureText(t).width + 8;
+    if (!free(x, y, w, 16)) return;
+    ctx.lineWidth = 3.5; ctx.strokeStyle = 'rgba(13,15,20,0.9)'; ctx.strokeText(t, x, y);
+    ctx.fillStyle = strong ? '#f1f5f9' : '#cbd5e1'; ctx.fillText(t, x, y);
+  };
+  if (sel >= 0) label(N[sel], sel, true);
+  if (hover >= 0) label(N[hover], hover, true);
+  // community names when zoomed out
+  if (view.k < 1.6 && !focus){
+    ctx.font = "600 12px 'IBM Plex Sans Hebrew', sans-serif";
+    for (const c of C.slice(0, 14)){
+      if (commSel >= 0 && c.id !== commSel) continue;
+      const x = sx(c.x), y = sy(c.y), t = c.label, w = ctx.measureText(t).width + 10;
+      if (!free(x, y, w, 18)) continue;
+      ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(13,15,20,0.92)'; ctx.strokeText(t, x, y);
+      ctx.fillStyle = '#94a3b8'; ctx.fillText(t, x, y);
+    }
+  }
+  // names of the biggest visible nodes, as space allows
+  const budget = view.k < 1.6 ? 0 : 60;   // zoomed out: community names only
+  let shown = 0;
+  for (let i = 0; i < N.length && shown < budget; i++){
+    const n = N[i]; if (!visible(n) || (focus && !focus.has(i)) || (!focus && commSel >= 0 && n.comm !== commSel)) continue;
+    if (sr(n) < 5) continue;
+    label(n, i, false); shown++;
+  }
+}
+
+function pick(mx, my){
+  let best = -1, bd = Infinity;
+  for (let i = 0; i < N.length; i++){
+    const n = N[i]; if (!visible(n)) continue;
+    const dx = sx(n.x) - mx, dy = sy(n.y) - my, d = dx * dx + dy * dy, r = Math.max(sr(n), 6);
+    if (d < r * r && d < bd){ bd = d; best = i; }
+  }
+  return best;
+}
+
+function tip(i, mx, my){
+  const el = document.getElementById('tip');
+  if (i < 0){ el.style.display = 'none'; return; }
+  const n = N[i], c = C[n.comm];
+  el.innerHTML = `<b>${esc(n.t)}</b>${KIND_HE[n.kind]}${n.year ? ' · ' + n.year : ''}<br>
+    מפנים אליו <b style="display:inline">${fmt(n.cited)}</b> חוקים · הוא מפנה אל ${fmt(n.cites)}<div class="m">קהילה: ${esc(c.label)}</div>`;
+  el.style.display = 'block';
+  const w = el.offsetWidth, h = el.offsetHeight;
+  el.style.left = Math.min(W - w - 8, Math.max(8, mx + 14)) + 'px';
+  el.style.top = Math.min(H - h - 8, Math.max(8, my + 14)) + 'px';
+}
+
+function select(i, center){
+  sel = i; const p = document.getElementById('panel');
+  if (i < 0){ p.style.display = 'none'; history.replaceState(null, '', location.pathname); draw(); return; }
+  const n = N[i], c = C[n.comm];
+  history.replaceState(null, '', '#' + n.id);
+  const row = ([j, w]) => `<div class="r"><span class="n">${w}</span><a href="#" data-i="${j}">${esc(N[j].t)}</a></div>`;
+  const list = (arr, cap) => { arr = [...arr].sort((a, b) => b[1] - a[1]);
+    return arr.slice(0, cap).map(row).join('') + (arr.length > cap ? `<details><summary>עוד ${arr.length - cap}</summary>${arr.slice(cap).map(row).join('')}</details>` : ''); };
+  p.innerHTML = `<button class="x" onclick="select(-1)" aria-label="סגירה">✕</button>
+    <h3>${esc(n.t)}</h3>
+    <div class="m">${KIND_HE[n.kind]}${n.year ? ' · ' + n.year : ''} · קהילה: ${esc(c.label)}</div>
+    <a class="btn" style="display:inline-block" href="../#/${n.id}">פתיחה בספר החוקים ←</a>
+    <h4>מפנים אליו (${IN[i].length}) · המספר: כמה הפניות</h4>${IN[i].length ? list(IN[i], 12) : '<div class="m">אף חוק אינו מפנה אליו</div>'}
+    <h4>הוא מפנה אל (${OUT[i].length})</h4>${OUT[i].length ? list(OUT[i], 12) : '<div class="m">אינו מפנה לחוקים אחרים</div>'}`;
+  p.style.display = 'block';
+  if (center){ view.k = Math.max(view.k, 2.2); view.x = W / 2 - n.x * view.k; view.y = H / 2 - n.y * view.k; }
+  draw();
+}
+
+function zoomBy(f, cx = W / 2, cy = H / 2){
+  const k = Math.min(40, Math.max(0.15, view.k * f)); f = k / view.k;
+  view.x = cx - (cx - view.x) * f; view.y = cy - (cy - view.y) * f; view.k = k; draw();
+}
+
+function bind(){
+  window.addEventListener('resize', resize);
+  const pts = new Map(); let moved = false, start = null, pinch = null;
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, {x: e.offsetX, y: e.offsetY}); moved = false; start = {x: e.offsetX, y: e.offsetY, vx: view.x, vy: view.y}; if (pts.size === 2){ const [a, b] = [...pts.values()]; pinch = {d: Math.hypot(a.x - b.x, a.y - b.y), k: view.k}; } });
+  cv.addEventListener('pointermove', e => {
+    if (pts.has(e.pointerId)){
+      pts.set(e.pointerId, {x: e.offsetX, y: e.offsetY});
+      if (pts.size === 2 && pinch){ const [a, b] = [...pts.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); zoomBy(pinch.k * d / pinch.d / view.k, (a.x + b.x) / 2, (a.y + b.y) / 2); moved = true; return; }
+      const dx = e.offsetX - start.x, dy = e.offsetY - start.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3){ moved = true; cv.classList.add('drag'); view.x = start.vx + dx; view.y = start.vy + dy; tip(-1); draw(); }
+      return;
+    }
+    const i = pick(e.offsetX, e.offsetY);
+    if (i !== hover){ hover = i; draw(); }
+    tip(i, e.offsetX, e.offsetY); cv.style.cursor = i >= 0 ? 'pointer' : '';
+  });
+  const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; cv.classList.remove('drag');
+    if (!moved && e.type === 'pointerup'){ const i = pick(e.offsetX, e.offsetY); select(i, false); } };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('pointerleave', () => { hover = -1; tip(-1); draw(); });
+  cv.addEventListener('wheel', e => { e.preventDefault(); zoomBy(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); }, {passive: false});
+  document.getElementById('panel').addEventListener('click', e => { const a = e.target.closest('a[data-i]'); if (a){ e.preventDefault(); select(+a.dataset.i, true); } });
+  document.getElementById('q').addEventListener('input', e => {
+    const words = fold(e.target.value).split(' ').filter(Boolean);
+    document.getElementById('results').innerHTML = words.length ? N.map((n, i) => [n, i]).filter(([n]) => words.every(w => n.f.includes(w)))
+      .slice(0, 30).map(([n, i]) => `<a href="#" data-i="${i}">${esc(n.t)} <span class="hint">(${n.cited})</span></a>`).join('') || '<div class="hint">לא נמצא (או שהחוק אינו קשור לחוקים אחרים)</div>' : '';
+  });
+  document.getElementById('results').addEventListener('click', e => { const a = e.target.closest('a[data-i]'); if (a){ e.preventDefault(); select(+a.dataset.i, true); } });
+  document.getElementById('comm').addEventListener('change', e => {
+    commSel = e.target.value === '' ? -1 : +e.target.value; select(-1);
+    if (commSel >= 0) fit(N.map((n, i) => n.comm === commSel ? i : -1).filter(i => i >= 0)); else fit(N.map((_, i) => i));
+  });
+  document.getElementById('min').addEventListener('input', e => { minCited = +e.target.value; document.getElementById('minLbl').textContent = minCited; draw(); });
+  document.querySelectorAll('.legend .row').forEach(r => r.addEventListener('click', () => {
+    const k = +r.dataset.k; kindOn[k] = !kindOn[k]; r.classList.toggle('off', !kindOn[k]); draw(); }));
+}
+
+function toggleTable(){
+  const t = document.getElementById('tablewrap'), on = t.style.display !== 'block';
+  t.style.display = on ? 'block' : 'none'; document.getElementById('tblBtn').textContent = on ? 'מפה' : 'טבלה';
+  if (on && !t.innerHTML){
+    t.innerHTML = `<table><thead><tr><th>#</th><th>חוק</th><th>סוג</th><th>מפנים אליו</th><th>הוא מפנה אל</th><th>קהילה</th></tr></thead><tbody>` +
+      N.slice(0, 300).map((n, i) => `<tr><td class="n">${i + 1}</td><td><a href="../#/${n.id}">${esc(n.t)}</a></td><td>${KIND_HE[n.kind]}</td><td class="n">${fmt(n.cited)}</td><td class="n">${fmt(n.cites)}</td><td>${esc(C[n.comm].label)}</td></tr>`).join('') +
+      `</tbody></table><p class="hint" style="margin-top:8px">300 החוקים שהכי הרבה חוקים אחרים מפנים אליהם.</p>`;
+  }
+}
+
+init();
+</script>
+</body>
+</html>

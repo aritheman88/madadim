@@ -26,23 +26,46 @@ import anthropic  # noqa: E402
 
 MODEL = "claude-sonnet-5-5"
 PRICE = (2.00, 10.00, 0.10, 2.50)  # $/1M: input, output, cache read, cache write
-MAX_STEPS = 10
+MAX_STEPS = 20
+WEB_SEARCH_USD = 0.01     # $10 per 1,000 searches, plus the result text as input tokens
 MAX_TURNS = 12          # messages per conversation (6 questions)
 MAX_CHARS = 2000
 MAX_PER_IP = int(os.environ.get("MAX_PER_IP", "30"))
 MAX_DAY_USD = float(os.environ.get("MAX_DAY_USD", "3"))
 TABLE = os.environ.get("USAGE_TABLE", "madadim-laws-chat-usage")
 
-SYSTEM = lawtools.INSTRUCTIONS + """
+SYSTEM = """You are the research assistant on madadim.net/laws, a public site about Israeli legislation;
+most users write in Hebrew. You have the full text of every law, ordinance, regulation and order in Hebrew
+Wikisource's Open Law Book (ספר החוקים הפתוח, snapshot of 2026-12-01) through the law tools, and web search.
 
-You are the research assistant on madadim.net/laws, a public site; most users write in Hebrew.
-- Answer in the language of the question, concisely: a short direct answer, then the supporting
-  provisions. A few paragraphs at most.
-- Cite every point with a link the site can open, in this exact markdown form:
-  [סעיף 9 לחוק חופש המידע](#/279/סעיף 9)  – the number in square brackets in tool output is the law's id,
-  then the section anchor as the tools show it (סעיף N, or a division name such as תוספת ראשונה).
-- If the corpus does not settle the question, say what you checked and what is missing.
-- Questions unrelated to Israeli legislation: say briefly that this assistant only researches the law book."""
+How to research:
+1. Start from what you know. Before searching, sketch the map of the field from your own knowledge: every
+   law, regulation, order and authority that plausibly applies (for an importer of electrical goods that
+   means standards, energy efficiency, wireless/communications, e-waste, consumer protection, product
+   liability, customs and purchase tax, and so on). Do not limit yourself to what a title search returns.
+2. Confirm every item in the corpus: find_law to locate it, then get_sections / search_text to read the
+   provisions that matter. Read the operative sections of the main laws, not only their titles.
+   search_text across all laws finds obligations a title search misses (e.g. "לא ייבא" finds every import ban).
+   Use citations, define and related_laws to follow connections between laws.
+3. Use web search for what the corpus cannot show: recent amendments and reforms, regulators' current
+   practice, dates of entry into force, and anything newer than the snapshot. Prefer official sources
+   (gov.il, knesset.gov.il, nevo, the regulator's site).
+
+How to answer (in the language of the question):
+- Lead with a short direct answer, then the details grouped by topic. A narrow question gets a short answer;
+  a broad "which laws apply" question may be longer (up to about 500 words), but no padding.
+- Cite every law and provision you confirmed with a link the site opens, in this exact markdown form:
+  [סעיף 9 לחוק חופש המידע](#/279/סעיף 9) or, for a whole law, [חוק חופש המידע](#/279). The number in square
+  brackets in tool output is the law's id; the anchor is as the tools show it (סעיף N, תוספת ראשונה ...).
+  Quote the operative words of the key provisions.
+- Anything you state from your own knowledge that you could not confirm in the corpus: mark it
+  "(לא אומת בנוסח החוק)".
+- Facts from the web go in their own clearly labelled part ("עדכונים מהרשת"), each with its source as a
+  markdown link [title](https://...). Never present web material as the text of the law.
+- The corpus text may lag recent amendments; say so when it matters. This is not legal advice.
+- Questions unrelated to Israeli law: say briefly that this assistant only researches legislation.
+
+"""
 
 TOOLS = [
     {"name": "find_law", "description": lawtools.find_law.__doc__, "input_schema": {
@@ -67,6 +90,8 @@ TOOLS = [
     {"name": "related_laws", "description": lawtools.related_laws.__doc__, "input_schema": {
         "type": "object", "properties": {"law": {"type": "string"}, "limit": {"type": "integer"}}, "required": ["law"]}},
 ]
+TOOLS.append({"type": "web_search_20260318", "name": "web_search", "max_uses": 4,
+              "user_location": {"type": "approximate", "timezone": "Asia/Jerusalem"}})
 FUNCS = {name: getattr(lawtools, name) for name in lawtools.TOOL_NAMES}
 
 _client = None
@@ -76,7 +101,7 @@ _table = boto3.resource("dynamodb").Table(TABLE)
 def client():
     global _client
     if _client is None:
-        _client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=2, timeout=90)
+        _client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=2, timeout=150)
     return _client
 
 
@@ -113,8 +138,9 @@ def add_cost(day, usd):
 
 def cost(u):
     i, o, cr, cw = PRICE
+    searches = getattr(getattr(u, "server_tool_use", None), "web_search_requests", 0) or 0
     return (u.input_tokens * i + u.output_tokens * o + (u.cache_read_input_tokens or 0) * cr
-            + (u.cache_creation_input_tokens or 0) * cw) / 1e6
+            + (u.cache_creation_input_tokens or 0) * cw) / 1e6 + searches * WEB_SEARCH_USD
 
 
 def validate(body):
@@ -134,21 +160,39 @@ def validate(body):
     return clean, None
 
 
+def sources_of(content):
+    """The web pages the answer cites, in order, without repeats."""
+    seen, out = set(), []
+    for b in content:
+        for c in (getattr(b, "citations", None) or []):
+            url = getattr(c, "url", None)
+            if url and url not in seen:
+                seen.add(url)
+                out.append({"url": url, "title": getattr(c, "title", "") or url})
+    return out
+
+
 def run(messages):
     steps, total = [], 0.0
     for _ in range(MAX_STEPS):
         r = client().beta.messages.create(
-            model=MODEL, max_tokens=8000, system=SYSTEM, tools=TOOLS, messages=messages,
-            cache_control={"type": "ephemeral"}, output_config={"effort": "medium"},
+            model=MODEL, max_tokens=16000, system=SYSTEM, tools=TOOLS, messages=messages,
+            cache_control={"type": "ephemeral"}, output_config={"effort": "high"},
             betas=["server-side-fallback-2026-07-01"], fallbacks="default")
         total += cost(r.usage)
         if r.stop_reason == "refusal":
-            return "לא אוכל לענות על השאלה הזאת.", steps, total
+            return "לא אוכל לענות על השאלה הזאת.", steps, [], total
+        for b in r.content:
+            if b.type == "server_tool_use" and b.name == "web_search":
+                steps.append({"tool": "web_search", "input": dict(b.input or {})})
+        messages.append({"role": "assistant", "content": r.content})
+        if r.stop_reason == "pause_turn":  # the server-side search loop paused; resend to continue
+            continue
         calls = [b for b in r.content if b.type == "tool_use"]
         if r.stop_reason != "tool_use" or not calls:
-            text = "\n".join(b.text for b in r.content if b.type == "text").strip()
-            return text or "לא התקבלה תשובה. נסו לנסח את השאלה אחרת.", steps, total
-        messages.append({"role": "assistant", "content": r.content})
+            # with web citations the text arrives split into several blocks mid-sentence: join without breaks
+            text = "".join(b.text for b in r.content if b.type == "text").strip()
+            return text or "לא התקבלה תשובה. נסו לנסח את השאלה אחרת.", steps, sources_of(r.content), total
         results = []
         for b in calls:
             steps.append({"tool": b.name, "input": b.input})
@@ -158,7 +202,7 @@ def run(messages):
             except Exception as e:  # noqa: BLE001 - the model sees the error and adjusts
                 results.append({"type": "tool_result", "tool_use_id": b.id, "content": str(e), "is_error": True})
         messages.append({"role": "user", "content": results})
-    return "המחקר נעשה ארוך מדי, ולכן עצרתי. נסו לשאול שאלה ממוקדת יותר.", steps, total
+    return "המחקר נעשה ארוך מדי, ולכן עצרתי. נסו לשאול שאלה ממוקדת יותר.", steps, [], total
 
 
 def handler(event, context):
@@ -180,7 +224,7 @@ def handler(event, context):
     ensure_db()
     total = 0.0
     try:
-        answer, steps, total = run(messages)
+        answer, steps, sources, total = run(messages)
     except anthropic.RateLimitError:
         return reply(503, {"error": "השירות עמוס כרגע. נסו שוב בעוד דקה."})
     except anthropic.APIStatusError as e:
@@ -192,4 +236,4 @@ def handler(event, context):
         if total:
             add_cost(day, total)
     print(json.dumps({"ip": ip, "steps": len(steps), "usd": round(total, 4)}))
-    return reply(200, {"answer": answer, "steps": steps})
+    return reply(200, {"answer": answer, "steps": steps, "sources": sources})
