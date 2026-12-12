@@ -3,7 +3,8 @@
     python build.py extract <dump.xml.bz2>   dump -> data/raw/laws.jsonl, titles.txt
     python build.py db                       laws.jsonl -> data/laws.db (SQLite + FTS5)
     python build.py web                      laws.db -> ../../laws/data/ (static JSON for madadim.net/laws)
-    python build.py all <dump.xml.bz2>       all three
+    python build.py search                   laws.db -> data/laws_search.db (full-text index for the site)
+    python build.py all <dump.xml.bz2>       all four
 
 The wiki markup is parsed by vendor/wikitext.py and vendor/generate.py:analyze(), copied
 unchanged from github.com/kaminskypavel/lean-israeli-law (Apache-2.0, commit in
@@ -245,6 +246,36 @@ def build_web():
     print(f"web: {len(laws)} laws -> {WEB} ({total / 2**20:.0f} MB)")
 
 
+def build_search():
+    """data/laws_search.db for the site's full-text search (Lambda madadim-laws-search): every
+    provision's heading + text, normalized (textnorm.norm), in an FTS5 trigram index, so any
+    substring of 3+ characters is an index lookup (2 characters: a scan, under a second)."""
+    from textnorm import norm
+    out = os.path.join(HERE, "data", "laws_search.db")
+    if os.path.exists(out):
+        os.remove(out)
+    t = time.time()
+    src = sqlite3.connect(DB)
+    db = sqlite3.connect(out)
+    db.executescript("""
+      CREATE VIRTUAL TABLE t USING fts5(text, tokenize='trigram', detail=none);
+      CREATE TABLE prov (id INTEGER PRIMARY KEY, pageid INTEGER NOT NULL, i INTEGER NOT NULL,
+                         anchor TEXT NOT NULL, number TEXT NOT NULL);""")
+    rows = src.execute("SELECT pageid, anchor, number, heading, text, "
+                       "ROW_NUMBER() OVER (PARTITION BY pageid ORDER BY ordinal) - 1 "
+                       "FROM provision ORDER BY pageid, ordinal")
+    n = 0
+    for n, (pid, anchor, number, heading, text, i) in enumerate(rows, 1):
+        db.execute("INSERT INTO prov VALUES (?, ?, ?, ?, ?)", (n, pid, i, anchor, number))
+        db.execute("INSERT INTO t(rowid, text) VALUES (?, ?)", (n, norm((heading + " " if heading else "") + text)))
+    db.commit()
+    db.execute("INSERT INTO t(t) VALUES ('optimize')")
+    db.commit()
+    db.execute("VACUUM")
+    db.close()
+    print(f"search: {n} provisions -> {out} ({os.path.getsize(out) / 2**20:.0f} MB, {time.time() - t:.0f}s)")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd in ("extract", "all"):
@@ -253,5 +284,7 @@ if __name__ == "__main__":
         build_db()
     if cmd in ("web", "all"):
         build_web()
-    if cmd not in ("extract", "db", "web", "all"):
+    if cmd in ("search", "all"):
+        build_search()
+    if cmd not in ("extract", "db", "web", "search", "all"):
         sys.exit(__doc__)
