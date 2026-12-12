@@ -52,17 +52,37 @@ browser); full-text search lives in the MCP server, and in the future a backend.
 prefixes ו/ה/ב/ל/מ/ש/כ), `get_law` (outline), `get_sections`, `citations` (in/out, law or section),
 `define` (where a term is defined + who borrows it), `related_laws` (references, borrowed
 definitions, cosine-normalized co-citation). Local and read-only, with no API cost beyond the Claude
-subscription.
+subscription. The tools themselves are in `lawtools.py`, shared with the chat box.
 
 ```sh
 python -m venv .venv && .venv/Scripts/python -m pip install "mcp>=2"   # mcp 2.x: MCPServer, not FastMCP
 claude mcp add israeli-law -- C:/Users/Ariel/PycharmProjects/MyPythonScripts/cbs/pipelines/laws/.venv/Scripts/python.exe C:/Users/Ariel/PycharmProjects/MyPythonScripts/cbs/pipelines/laws/server.py
 ```
 
+## The chat box (live since 2026-12-12)
+
+The "✦ שאלו את ספר החוקים" panel on the page posts to an AWS Lambda Function URL in **eu-central-1**
+(il-central-1 has no Function URLs): `madadim-laws-chat`, code `chat/app.py` + `lawtools.py`.
+It runs the same 7 tools on **claude-sonnet-5-5** (effort medium, prompt caching, server-side
+refusal fallback). `laws.db` sits in the private bucket `madadim-laws-data-<acct>-eu-central-1` and is
+copied to `/tmp` on a cold start (~20 s first answer, then ~10-25 s).
+
+Money guards, outermost first:
+- Claude Console: workspace **madadim-laws** has a **$50/month** limit (the Lobby 99 org's $70 cap
+  also applies). The Lambda's key belongs to that workspace and is read from `pipelines/laws/.env`
+  (gitignored) by the deploy script.
+- DynamoDB `madadim-laws-chat-usage`: 30 questions per IP per day (IPs stored only as salted hashes,
+  TTL 3 days) and $3/day site-wide (env `MAX_PER_IP`, `MAX_DAY_USD` on the function).
+- Reserved concurrency 3; 12 messages per conversation; 2,000 characters per question; 10 model calls
+  per question. The browser sends only question/answer text, never tool results.
+
+Measured: ~$0.02-0.04 per question. Deploy or update: `bash chat/deploy.sh` (add `--db` after a
+rebuild of laws.db). Spend today: `aws dynamodb get-item --region eu-central-1 --table-name
+madadim-laws-chat-usage --key '{"pk":{"S":"day#YYYY-MM-DD"}}'`. `chat_cost_test.py` reruns the cost test.
+
 ## Ideas not done yet
 
-- A chat box on madadim.net/laws using the same tools. Needs a small backend (Lambda/Worker) holding
-  an API key, and costs money per question: decide before building.
+- Stream the answer (Python Lambda URLs can't stream; would need Node or a web adapter).
 - Corpus-wide analyses: definitions of the same term that disagree across laws, sections citing
   repealed/missing laws (617 references point outside the corpus), most-amended laws, regulator powers.
 - Monthly refresh task once the format is settled.
