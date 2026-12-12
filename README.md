@@ -346,7 +346,7 @@ The pattern used for futures/USDA/BLS, in order:
 that closes it on outside-click / Escape), links to every page, current page
 marked `class="current"`. It replaced the earlier ad-hoc row of `.navlink` /
 `.back` anchors. To add a page: drop the same block + CSS into its header and add
-one `<a>` line to the menu in every file that has it (change, gas, root, isi, lobbyists, worldenergy, hitkashruyot). On `lobbyists/` and `isi/` the dropdown is
+one `<a>` line to the menu in every file that has it (change, gas, root, isi, lobbyists, worldenergy, hitkashruyot, laws). On `lobbyists/` and `isi/` the dropdown is
 hidden below 760px (the page keeps its own `☰` sidebar toggle there).
 
 ### worldenergy/ — Our World in Data energy dataset
@@ -423,6 +423,15 @@ SheetJS), no password gate.
   protocol links) with a per-node XLSX (info, participants or committees, sessions, decisions).
 - Big graphs run only 80 stabilization iterations off-screen, then settle visibly for 12 s before
   physics is frozen — full stabilization took ~27 s.
+
+### laws/ — the law book (all Israeli laws and regulations, with cross-references)
+
+Full text of the 6,204 laws, ordinances, regulations and orders in Hebrew Wikisource's Open Law
+Book, with section-level references between laws and borrowed definitions. Behind the `Lamas` gate.
+Built by `pipelines/laws/build.py` from the monthly Wikisource dump (parser vendored from
+kaminskypavel/lean-israeli-law); `laws/data/` is ~150 MB of per-law JSON. Refresh by hand. The same
+pipeline has an MCP server (`pipelines/laws/server.py`) that lets Claude research the corpus. See
+`pipelines/laws/README.md`.
 
 ### hitkashruyot/ — government contracts (suppliers)
 

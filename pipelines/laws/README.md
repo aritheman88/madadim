@@ -1,0 +1,68 @@
+# laws — Israeli law corpus (madadim.net/laws + an MCP research server)
+
+Every law, ordinance, regulation and order in Hebrew Wikisource's **Open Law Book** (ספר החוקים הפתוח):
+6,204 documents, 196,119 provisions, 73,129 defined terms, 123,617 references between laws
+(dump of 2026-12-01). Started 2026-12-12.
+
+## Where it comes from
+
+Same source and parser as Pavel Kaminsky's
+[lean-israeli-law](https://github.com/kaminskypavel/lean-israeli-law): the monthly Hebrew Wikisource
+XML dump, every main-namespace page containing `{{ח:התחלה}}`. `vendor/` holds his `wikitext.py`,
+`generate.py` and `export_db.py` **unchanged** (Apache-2.0, `vendor/LICENSE`, commit in
+`vendor/UPSTREAM_COMMIT`). We call his `generate.analyze()` and skip the Lean output. Our counts match
+his README exactly; that's the check that the vendored parser runs right here.
+
+The text is CC BY-SA 4.0, credited to Wikisource contributors (the page footer says so). It is
+**not the official text** (Reshumot is) and can lag recent amendments: each law carries its
+Wikisource revision date.
+
+## Build
+
+```sh
+# 1. dump (~470 MB; new one monthly at https://dumps.wikimedia.org/hewikisource/)
+curl -L -o C:/Users/Ariel/lawsdata/dump/hewikisource-YYYYMMDD-pages-articles.xml.bz2 \
+  https://dumps.wikimedia.org/hewikisource/YYYYMMDD/hewikisource-YYYYMMDD-pages-articles.xml.bz2
+# 2. extract (4 min) -> db (2 min) -> web (1 min)
+PYTHONUTF8=1 python build.py all C:/Users/Ariel/lawsdata/dump/hewikisource-YYYYMMDD-pages-articles.xml.bz2
+```
+
+`PYTHONUTF8=1` matters on Windows: the vendored code opens files without an encoding.
+
+Outputs:
+- `data/laws.db` (gitignored, ~250 MB): tables `law`, `provision` (+ FTS5 `provision_fts`),
+  `definition`, `ref` (section → other law/section), `internal_ref`, `borrow` ("כהגדרתו ב..."),
+  `publication` (Reshumot links), `meta`.
+- `../../laws/data/` (committed, ~150 MB): `index.json` (all titles + counts) and `law/<pageid>.json`
+  (provisions, definitions, references in and out per section, publications). The page
+  `laws/index.html` reads only these.
+
+## The site page (madadim.net/laws)
+
+Static, same gate/disclaimer as the other pages. Title search with type filter and sort; each law
+renders in full with its table of contents. Under every section are chips for the sections of
+other laws it cites (←), the laws that cite it (→), and borrowed definitions. The side panel lists
+cited/citing laws, laws that borrow its definitions, its defined terms and Reshumot publications.
+There's no full-text search across all laws on the site (69M characters is too much to ship to a
+browser); full-text search lives in the MCP server, and in the future a backend.
+
+## The research agent (MCP server)
+
+`server.py` exposes the DB to Claude as tools: `find_law`, `search_text` (FTS5, expands Hebrew
+prefixes ו/ה/ב/ל/מ/ש/כ), `get_law` (outline), `get_sections`, `citations` (in/out, law or section),
+`define` (where a term is defined + who borrows it), `related_laws` (references, borrowed
+definitions, cosine-normalized co-citation). Local and read-only, with no API cost beyond the Claude
+subscription.
+
+```sh
+python -m venv .venv && .venv/Scripts/python -m pip install "mcp>=2"   # mcp 2.x: MCPServer, not FastMCP
+claude mcp add israeli-law -- C:/Users/Ariel/PycharmProjects/MyPythonScripts/cbs/pipelines/laws/.venv/Scripts/python.exe C:/Users/Ariel/PycharmProjects/MyPythonScripts/cbs/pipelines/laws/server.py
+```
+
+## Ideas not done yet
+
+- A chat box on madadim.net/laws using the same tools. Needs a small backend (Lambda/Worker) holding
+  an API key, and costs money per question: decide before building.
+- Corpus-wide analyses: definitions of the same term that disagree across laws, sections citing
+  repealed/missing laws (617 references point outside the corpus), most-amended laws, regulator powers.
+- Monthly refresh task once the format is settled.

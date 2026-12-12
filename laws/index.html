@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f14">
+<title>ספר החוקים // חיפוש וקשרים</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0f14;--surface:#161922;--border:#252a35;--text:#e2e8f0;--muted:#6b7585;--accent:#4ade80;--warn:#f59e0b;--danger:#f87171;--link:#7dd3fc;}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(4px);}
+.overlay.hidden{display:none;}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:32px 36px;max-width:480px;width:90%;text-align:center;direction:rtl;}
+.modal h2{font-family:'IBM Plex Mono',monospace;color:var(--accent);margin-bottom:16px;font-size:1rem;}
+.modal p{font-size:.85rem;color:var(--text);line-height:1.7;margin-bottom:10px;}
+.modal p.warn{color:var(--warn);font-size:.78rem;margin-top:8px;}
+.modal input[type=password]{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);padding:9px 14px;font-family:'IBM Plex Mono',monospace;font-size:.9rem;border-radius:4px;outline:none;margin-top:16px;text-align:center;}
+.modal .err{color:var(--danger);font-size:.75rem;font-family:'IBM Plex Mono',monospace;margin-top:8px;min-height:18px;}
+.modal button{margin-top:16px;padding:9px 24px;border-radius:4px;border:none;background:var(--accent);color:var(--bg);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.82rem;font-weight:600;}
+.modal .divider{border:none;border-top:1px solid var(--border);margin:18px 0;}
+.beta-badge{background:#7c3aed22;border:1px solid #7c3aed;color:#a78bfa;font-family:'IBM Plex Mono',monospace;font-size:.65rem;padding:2px 8px;border-radius:10px;letter-spacing:.06em;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+html{height:100%;overflow:hidden;}
+body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Hebrew',sans-serif;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;}
+a{color:var(--link);text-decoration:none;}
+a:hover{text-decoration:underline;}
+header{border-bottom:1px solid var(--border);padding:16px 28px;padding-top:calc(16px + env(safe-area-inset-top));display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+header h1{font-family:'IBM Plex Mono',monospace;font-size:1rem;font-weight:600;color:var(--accent);letter-spacing:.05em;}
+header h1 a{color:inherit;}
+header p{font-size:.75rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+.menu-btn{display:none;margin-left:auto;order:99;background:var(--surface);border:1px solid var(--border);color:var(--accent);width:38px;height:38px;border-radius:4px;font-size:1.1rem;cursor:pointer;align-items:center;justify-content:center;}
+.sitenav{position:relative;margin-right:auto;align-self:center;font-family:'IBM Plex Mono',monospace;}
+.sitenav-toggle{display:flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);color:var(--accent);font-family:inherit;font-size:.75rem;padding:5px 12px;border-radius:4px;cursor:pointer;}
+.sitenav-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:210px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:4px;display:none;flex-direction:column;z-index:1500;box-shadow:0 10px 30px rgba(0,0,0,.45);}
+.sitenav.open .sitenav-menu{display:flex;}
+.sitenav-menu a{color:var(--text);font-size:.78rem;padding:8px 11px;border-radius:4px;white-space:nowrap;}
+.sitenav-menu a:hover{background:var(--bg);color:var(--accent);text-decoration:none;}
+.sitenav-menu a.current{color:var(--accent);opacity:.5;pointer-events:none;}
+
+.layout{display:flex;flex:1;min-height:0;}
+.side{width:340px;min-width:280px;border-left:1px solid var(--border);display:flex;flex-direction:column;background:var(--bg);}
+.side-top{padding:14px 14px 8px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--border);}
+.side input[type=text],.side select{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:9px 10px;font-family:inherit;font-size:.86rem;border-radius:4px;outline:none;}
+.side input:focus,.side select:focus{border-color:var(--accent);}
+.row2{display:flex;gap:6px;}
+.row2>*{flex:1;min-width:0;}
+.count{font-size:.68rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+.list{flex:1;overflow-y:auto;}
+.item{display:block;padding:8px 14px;border-bottom:1px solid #1a1e28;color:var(--text);font-size:.84rem;line-height:1.45;cursor:pointer;}
+.item:hover{background:var(--surface);text-decoration:none;}
+.item.sel{background:#4ade8014;border-right:2px solid var(--accent);}
+.item .sub{display:block;font-size:.66rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+.kind{display:inline-block;font-size:.6rem;padding:0 6px;border-radius:8px;border:1px solid var(--border);color:var(--muted);margin-left:4px;font-family:'IBM Plex Sans Hebrew',sans-serif;}
+.kind.basic{border-color:#a16207;color:#fcd34d;}
+.kind.law{border-color:#166534;color:#86efac;}
+.kind.regulation{border-color:#1e40af;color:#93c5fd;}
+.kind.ordinance{border-color:#9f1239;color:#fda4af;}
+
+.main{flex:1;display:flex;min-width:0;}
+.doc{flex:1;overflow-y:auto;padding:22px 34px 80px;min-width:0;}
+.rel{width:330px;border-right:1px solid var(--border);overflow-y:auto;padding:16px;background:#0f1218;}
+.doc h2{font-size:1.3rem;font-weight:600;line-height:1.4;margin-bottom:8px;}
+.meta{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);line-height:1.8;margin-bottom:14px;}
+.toolbar{display:flex;gap:8px;align-items:center;margin:10px 0 16px;flex-wrap:wrap;}
+.toolbar input{flex:1;min-width:180px;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:7px 10px;font-family:inherit;font-size:.84rem;border-radius:4px;outline:none;}
+.toolbar input:focus{border-color:var(--accent);}
+.btn{padding:6px 12px;border-radius:4px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.72rem;}
+.btn:hover{border-color:var(--accent);color:var(--accent);}
+.prov{padding:10px 0;border-bottom:1px solid #1a1e28;scroll-margin-top:12px;}
+.prov.division{border-bottom:none;padding:22px 0 6px;}
+.prov.division .hd{font-size:1.02rem;font-weight:600;color:var(--accent);}
+.prov.flash{animation:flash 2s ease;}
+@keyframes flash{0%{background:#4ade8033;}100%{background:transparent;}}
+.prov.hidden{display:none;}
+.num{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-weight:600;margin-left:8px;font-size:.86rem;}
+.hd{font-weight:600;font-size:.92rem;}
+.amend{display:block;font-size:.68rem;color:var(--muted);margin-top:2px;}
+.txt{white-space:pre-wrap;line-height:1.85;font-size:.92rem;margin-top:4px;font-family:'IBM Plex Sans Hebrew',sans-serif;}
+.row .txt{font-size:.82rem;color:#cbd5e1;}
+mark{background:#f59e0b55;color:inherit;border-radius:2px;}
+.refs{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;}
+.chip{font-size:.68rem;padding:2px 8px;border-radius:10px;border:1px solid var(--border);color:var(--muted);background:var(--surface);cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.chip:hover{border-color:var(--link);color:var(--link);text-decoration:none;}
+.chip.out::before{content:"← ";}
+.chip.in{border-color:#3b2f63;color:#a78bfa;}
+.chip.in::before{content:"→ ";}
+.rel h3{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);letter-spacing:.08em;margin:16px 0 8px;font-weight:400;}
+.rel h3:first-child{margin-top:0;}
+.rel .r{display:flex;gap:8px;align-items:baseline;padding:5px 0;font-size:.8rem;line-height:1.45;border-bottom:1px solid #1a1e28;}
+.rel .r .n{font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--accent);min-width:28px;text-align:left;}
+.rel details summary{cursor:pointer;font-size:.72rem;color:var(--muted);padding:4px 0;}
+.rel .empty{font-size:.74rem;color:var(--muted);}
+.toc a{display:block;font-size:.76rem;padding:3px 0;color:var(--text);}
+.toc a:hover{color:var(--accent);}
+.home{max-width:860px;}
+.home h2{margin-bottom:10px;}
+.home p{line-height:1.8;font-size:.9rem;color:#cbd5e1;margin-bottom:10px;}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:12px 16px;min-width:140px;}
+.stat b{display:block;font-family:'IBM Plex Mono',monospace;font-size:1.25rem;color:var(--accent);font-weight:600;}
+.stat span{font-size:.72rem;color:var(--muted);}
+.top li{font-size:.86rem;padding:4px 0;list-style:none;}
+.top li .n{font-family:'IBM Plex Mono',monospace;color:var(--accent);display:inline-block;min-width:44px;font-size:.78rem;}
+.foot{font-size:.7rem;color:var(--muted);line-height:1.7;margin-top:28px;border-top:1px solid var(--border);padding-top:12px;}
+.loading{color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:.8rem;padding:30px 0;}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40;display:none;}
+.backdrop.show{display:block;}
+@media (max-width:1150px){ .rel{display:none;} .rel.inline{display:block;width:auto;border:none;background:none;padding:0;margin-top:30px;} }
+@media (max-width:760px){
+  header{padding:12px 16px;gap:10px;}
+  header p{flex-basis:100%;order:3;}
+  header .sitenav{display:none;}
+  .menu-btn{display:flex;}
+  .side{position:fixed;top:var(--header-h,60px);bottom:0;right:0;width:min(340px,88vw);z-index:45;transform:translateX(100%);transition:transform .22s ease;box-shadow:-6px 0 24px rgba(0,0,0,.4);}
+  .side.open{transform:translateX(0);}
+  .side input[type=text],.side select,.toolbar input{font-size:16px;}
+  .doc{padding:16px 16px 80px;}
+  .modal{padding:26px 22px;}
+}
+</style>
+</head>
+<body>
+
+<div class="overlay hidden" id="disclaimerOverlay">
+  <div class="modal">
+    <h2>ספר החוקים // חיפוש וקשרים</h2>
+    <p>אין להסתמך על הנתונים המופיעים באתר זה לצורך ביצוע עסקאות ו/או פעולות.</p>
+    <p>מטרת הנתונים היא להוות כלי עזר בלבד בצירוף עם נתונים או חישובים אחרים.</p>
+    <p>אתר לובי 99 לא אחראי בכל אופן לכל נזק ו/או הפסד שעלול להיגרם או ייגרם כתוצאה מהסתמכות על הנתונים.</p>
+    <hr class="divider">
+    <p class="warn">גרסת בטא — הנתונים עשויים להכיל שגיאות</p>
+    <button onclick="showPassword()">הבנתי, המשך</button>
+  </div>
+</div>
+<div class="overlay hidden" id="passwordOverlay">
+  <div class="modal">
+    <h2>// גישה מוגבלת</h2>
+    <p>הזן סיסמה להמשך</p>
+    <input type="password" id="pwInput" placeholder="סיסמה" onkeydown="if(event.key==='Enter')checkPassword()">
+    <div class="err" id="pwErr"></div>
+    <button onclick="checkPassword()">כניסה</button>
+  </div>
+</div>
+<script>
+showDisclaimer();
+function showDisclaimer(){
+  try{ if(localStorage.getItem('madadim_disclaimer_ok')==='1'){ showPassword(); return; } }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.remove('hidden');
+}
+function dismissDisclaimer(){
+  try{ localStorage.setItem('madadim_disclaimer_ok','1'); }catch(e){}
+  document.getElementById('disclaimerOverlay').classList.add('hidden');
+}
+function showPassword(){
+  dismissDisclaimer();
+  try{ if(localStorage.getItem('madadim_pw_ok')==='1') return; }catch(e){}
+  document.getElementById('passwordOverlay').classList.remove('hidden');
+  setTimeout(()=>document.getElementById('pwInput').focus(),100);
+}
+function checkPassword(){
+  const val = document.getElementById('pwInput').value;
+  if(val === 'Lamas'){
+    try{ localStorage.setItem('madadim_pw_ok','1'); }catch(e){}
+    document.getElementById('passwordOverlay').classList.add('hidden');
+  } else {
+    const err = document.getElementById('pwErr');
+    err.textContent = 'סיסמה שגויה';
+    document.getElementById('pwInput').value='';
+    setTimeout(()=>err.textContent='', 2000);
+  }
+}
+</script>
+
+<header id="hdr">
+  <h1><a href="#">ספר החוקים // חיפוש וקשרים</a></h1>
+  <span class="beta-badge">BETA</span>
+  <p id="sub">כל חוקי ותקנות מדינת ישראל, מתוך ספר החוקים הפתוח בוויקיטקסט</p>
+  <nav class="sitenav" id="sitenav">
+    <button type="button" class="sitenav-toggle" aria-haspopup="true" aria-expanded="false"
+      onclick="var n=this.closest('.sitenav');this.setAttribute('aria-expanded',n.classList.toggle('open'))">☰ ניווט</button>
+    <div class="sitenav-menu">
+      <a href="/">מדדי מחירים — CBS</a>
+      <a href="/change/">חישוב שינוי מחיר</a>
+      <a href="/gas/">גז — יבוא ומחיר</a>
+      <a href="/worldenergy/">אנרגיה עולמית</a>
+      <a href="/lobbyists/">מפת שדלנים</a>
+      <a href="/isi/">ועדות מכון התקנים</a>
+      <a href="/trade/">מפת יבוא</a>
+      <a href="/maya/">נתונים כספיים — חברות</a>
+      <a href="/hitkashruyot/">התקשרויות ממשלה</a>
+      <a class="current" href="/laws/">ספר החוקים</a>
+    </div>
+  </nav>
+  <button class="menu-btn" onclick="toggleSide()" aria-label="תפריט">☰</button>
+</header>
+
+<div class="layout">
+  <aside class="side" id="side">
+    <div class="side-top">
+      <input type="text" id="q" placeholder="חיפוש בשם החוק… (למשל: חופש המידע)" autocomplete="off">
+      <div class="row2">
+        <select id="fKind">
+          <option value="">כל הסוגים</option>
+          <option value="basic">חוקי יסוד</option>
+          <option value="law">חוקים</option>
+          <option value="ordinance">פקודות</option>
+          <option value="regulation">תקנות</option>
+          <option value="order">צווים</option>
+          <option value="rules">כללים</option>
+          <option value="notice">הודעות</option>
+          <option value="proclamation">אכרזות</option>
+          <option value="treaty">אמנות והסכמים</option>
+          <option value="other">אחר</option>
+        </select>
+        <select id="fSort">
+          <option value="cited">הכי מצוטטים</option>
+          <option value="title">לפי שם</option>
+          <option value="new">חדשים קודם</option>
+          <option value="old">ישנים קודם</option>
+          <option value="size">הכי ארוכים</option>
+        </select>
+      </div>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="list" id="list"></div>
+  </aside>
+  <div class="backdrop" id="backdrop" onclick="toggleSide(false)"></div>
+  <main class="main">
+    <div class="doc" id="doc"><div class="loading">טוען…</div></div>
+    <div class="rel" id="rel"></div>
+  </main>
+</div>
+
+<script>
+(function(){
+  var n=document.getElementById('sitenav');
+  function close(){ n.classList.remove('open'); n.querySelector('.sitenav-toggle').setAttribute('aria-expanded','false'); }
+  document.addEventListener('click',function(e){ if(!n.contains(e.target)) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+
+const KIND = {basic:'חוק יסוד',law:'חוק',ordinance:'פקודה',regulation:'תקנות',order:'צו',rules:'כללים',
+              notice:'הודעה',proclamation:'אכרזה',treaty:'אמנה',other:'אחר'};
+let LAWS = [], BYID = {}, META = {}, CUR = null;
+const cache = new Map();
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = n => Number(n).toLocaleString('he-IL');
+// Fold the spellings a searcher won't type: niqqud, gershayim, maqaf, quotes, dashes.
+const fold = s => String(s).normalize('NFKD').replace(/[֑-ׇ]/g,'')
+  .replace(/[״"”“׳'’]/g,'').replace(/[־–—\-]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+
+function toggleSide(open){
+  const s=document.getElementById('side'), b=document.getElementById('backdrop');
+  const on = open===undefined ? !s.classList.contains('open') : open;
+  s.classList.toggle('open',on); b.classList.toggle('show',on);
+}
+function setHeaderH(){ document.documentElement.style.setProperty('--header-h', document.getElementById('hdr').offsetHeight+'px'); }
+window.addEventListener('resize', setHeaderH);
+
+async function init(){
+  setHeaderH();
+  const r = await fetch('data/index.json');
+  const d = await r.json();
+  META = d.meta; LAWS = d.laws;
+  for (const l of LAWS){ l.f = fold(l.t); BYID[l.id] = l; }
+  const dd = META.dump.date || '';
+  document.getElementById('sub').textContent =
+    `${fmt(META.laws)} חוקים, תקנות וצווים · ויקיטקסט, ${dd.slice(6,8)}/${dd.slice(4,6)}/${dd.slice(0,4)}`;
+  for (const id of ['q','fKind','fSort']) document.getElementById(id).addEventListener('input', renderList);
+  renderList();
+  window.addEventListener('hashchange', route);
+  route();
+}
+
+function renderList(){
+  const q = fold(document.getElementById('q').value), kind = document.getElementById('fKind').value;
+  const sort = document.getElementById('fSort').value;
+  const words = q ? q.split(' ') : [];
+  let rows = LAWS.filter(l => (!kind || l.k===kind) && words.every(w => l.f.includes(w)));
+  const by = {cited:(a,b)=>b.i-a.i||b.c-a.c, title:(a,b)=>a.t.localeCompare(b.t,'he'),
+              new:(a,b)=>(b.y||0)-(a.y||0), old:(a,b)=>(a.y||9999)-(b.y||9999), size:(a,b)=>b.c-a.c}[sort];
+  rows.sort(by);
+  if (q) rows.sort((a,b) => (b.f.startsWith(q)?1:0)-(a.f.startsWith(q)?1:0));  // stable: prefix hits first
+  document.getElementById('count').textContent = `${fmt(rows.length)} תוצאות` + (rows.length>400?' · מוצגות 400 הראשונות':'');
+  document.getElementById('list').innerHTML = rows.slice(0,400).map(l =>
+    `<a class="item${CUR&&CUR.id===l.id?' sel':''}" href="#/${l.id}">${esc(l.t)}
+     <span class="sub"><span class="kind ${l.k}">${KIND[l.k]}</span> ${l.n} סעיפים · מצוטט ע״י ${l.i} · מצטט ${l.o}</span></a>`).join('');
+}
+
+async function getLaw(id){
+  if (!cache.has(id)) cache.set(id, fetch(`data/law/${id}.json`).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }));
+  return cache.get(id);
+}
+
+function route(){
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/,''));
+  if (!h){ CUR=null; renderHome(); renderList(); return; }
+  const [id, ...rest] = h.split('/');
+  openLaw(+id, rest.join('/'));
+  if (window.innerWidth<=760) toggleSide(false);
+}
+
+function renderHome(){
+  document.getElementById('rel').innerHTML = '';
+  const top = [...LAWS].sort((a,b)=>b.i-a.i).slice(0,25);
+  const basics = LAWS.filter(l=>l.k==='basic').sort((a,b)=>a.t.localeCompare(b.t,'he'));
+  document.getElementById('doc').innerHTML = `<div class="home">
+    <h2>ספר החוקים של מדינת ישראל</h2>
+    <p>הנוסח המלא של כל החוקים, הפקודות, התקנות והצווים שבספר החוקים הפתוח של ויקיטקסט, עם הקשרים ביניהם:
+    איזה חוק מפנה לאיזה סעיף בחוק אחר, ואיזה מונח שאול מהגדרה בחוק אחר. בחרו חוק מהרשימה או חפשו לפי שם.</p>
+    <div class="stats">
+      <div class="stat"><b>${fmt(META.laws)}</b><span>חוקים, תקנות וצווים</span></div>
+      <div class="stat"><b>${fmt(META.provisions)}</b><span>סעיפים ושורות</span></div>
+      <div class="stat"><b>${fmt(META.definitions)}</b><span>מונחים מוגדרים</span></div>
+      <div class="stat"><b>${fmt(META.external)}</b><span>הפניות בין חוקים</span></div>
+    </div>
+    <h3 style="margin:22px 0 8px;font-size:.95rem">חוקי היסוד</h3>
+    <ul class="top">${basics.map(l=>`<li><a href="#/${l.id}">${esc(l.t)}</a></li>`).join('')}</ul>
+    <h3 style="margin:22px 0 8px;font-size:.95rem">החוקים שהכי הרבה חוקים אחרים מפנים אליהם</h3>
+    <ul class="top">${top.map(l=>`<li><span class="n">${l.i}</span><a href="#/${l.id}">${esc(l.t)}</a></li>`).join('')}</ul>
+    ${footer()}</div>`;
+}
+
+function footer(){
+  return `<div class="foot">המקור: <a href="https://he.wikisource.org/wiki/ויקיטקסט:ספר_החוקים_הפתוח" target="_blank" rel="noopener">ספר החוקים הפתוח</a>
+  בוויקיטקסט, מפי כותביו (רישיון CC BY-SA 4.0), לפי הקובץ של ${esc(META.dump.date||'')}. הפענוח מבוסס על
+  <a href="https://github.com/kaminskypavel/lean-israeli-law" target="_blank" rel="noopener">lean-israeli-law</a> של פבל קמינסקי.
+  זה אינו הנוסח הרשמי של החוק (הנוסח הרשמי הוא זה שפורסם ברשומות) ואינו ייעוץ משפטי.</div>`;
+}
+
+const title = id => BYID[id] ? BYID[id].t : `#${id}`;
+const lawLink = (id, anchor, label, cls) =>
+  `<a class="chip ${cls}" href="#/${id}${anchor?'/'+encodeURIComponent(anchor):''}" title="${esc(title(id)+(anchor?' · '+anchor:''))}">${esc(label)}</a>`;
+const short = t => t.replace(/,?\s*(ה?תש|תר)[^,]*$/,'').replace(/\s*\[[^\]]*\]/,'');
+
+async function openLaw(id, anchor){
+  const docEl = document.getElementById('doc');
+  if (!CUR || CUR.id !== id){
+    docEl.innerHTML = '<div class="loading">טוען…</div>';
+    let L;
+    try { L = await getLaw(id); } catch(e){ docEl.innerHTML = '<div class="loading">החוק לא נמצא.</div>'; return; }
+    CUR = L; renderLaw(L); renderList();
+  }
+  if (anchor){
+    const el = document.getElementById('a:'+anchor);
+    if (el){ el.scrollIntoView({block:'start'}); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+  } else docEl.scrollTop = 0;
+}
+
+function renderLaw(L){
+  // per-section relations: site -> outgoing [id, anchor]; anchor -> incoming [id, site]
+  const outAt = {}, inAt = {};
+  for (const o of L.out) for (const [site, a] of o.refs) (outAt[site] ||= []).push([o.id, a]);
+  for (const o of L.inc) for (const [a, site] of o.refs) (inAt[a] ||= []).push([o.id, site]);
+  const borrowAt = {};
+  for (const [site, term, to, found] of L.borrows) (borrowAt[site] ||= []).push([to, term, found]);
+
+  const year = L.y ? ` · ${L.y}` : '';
+  const wiki = `https://he.wikisource.org/wiki/${encodeURIComponent(L.page.replace(/ /g,'_'))}`;
+  let html = `<h2>${esc(L.t)}</h2>
+    <div class="meta"><span class="kind ${L.k}">${KIND[L.k]}</span>${year} · ${fmt(L.p.length)} סעיפים
+      · <a href="${wiki}" target="_blank" rel="noopener">בוויקיטקסט</a> (גרסה ${L.rev}, ${L.ts.slice(0,10)})</div>
+    <div class="toolbar"><input id="inLaw" placeholder="חיפוש בתוך החוק…" autocomplete="off">
+      <span class="count" id="inLawCount"></span>
+      <button class="btn" onclick="copyLaw()">העתק טקסט</button></div>
+    <div id="provs">`;
+  L.p.forEach(([kind, anchor, number, heading, amend, text], i) => {
+    const idAttr = anchor ? ` id="a:${esc(anchor)}"` : '';
+    let refs = '';
+    if (anchor && kind !== 'division'){
+      const outs = dedupe(outAt[anchor] || []), ins = dedupe(inAt[anchor] || []), bs = borrowAt[anchor] || [];
+      refs = outs.map(([id,a]) => lawLink(id, a, short(title(id)) + (a?' · '+a:''), 'out')).join('')
+           + bs.map(([id,term]) => lawLink(id, '', `”${term}“ כהגדרתו ב${short(title(id))}`, 'out')).join('')
+           + (ins.length ? (ins.length > 6
+               ? `<details><summary class="chip in">${ins.length} הפניות מחוקים אחרים לסעיף זה</summary><div class="refs">${ins.map(([id,s])=>lawLink(id,s,short(title(id))+(s?' · '+s:''),'in')).join('')}</div></details>`
+               : ins.map(([id,s]) => lawLink(id, s, short(title(id)) + (s?' · '+s:''), 'in')).join('')) : '');
+      if (refs) refs = `<div class="refs">${refs}</div>`;
+    }
+    const num = number ? `<span class="num">${esc(number)}.</span>` : '';
+    const hd = heading ? `<span class="hd">${esc(heading)}</span>` : '';
+    const am = amend ? `<span class="amend">${esc(amend)}</span>` : '';
+    const body = kind === 'division' ? (text ? `<div class="txt">${esc(text)}</div>` : '') : `<div class="txt">${esc(text)}</div>`;
+    html += `<div class="prov ${kind}" data-i="${i}"${idAttr}>${num}${hd}${am}${body}${refs}</div>`;
+  });
+  html += `</div><div class="rel inline" id="relInline"></div>${footer()}`;
+  document.getElementById('doc').innerHTML = html;
+  document.getElementById('inLaw').addEventListener('input', e => searchIn(e.target.value));
+  const rel = renderRel(L);
+  document.getElementById('rel').innerHTML = rel;
+  document.getElementById('relInline').innerHTML = rel;
+}
+
+function dedupe(pairs){
+  const seen = new Set();
+  return pairs.filter(p => { const k = p.join('|'); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+
+function renderRel(L){
+  const toc = L.p.map((p,i)=>[p,i]).filter(([p]) => p[0]==='division' && p[3]);
+  const row = (id, n, extra='') => `<div class="r"><span class="n">${n}</span><a href="#/${id}">${esc(title(id))}</a>${extra}</div>`;
+  const list = (arr, cap) => {
+    const head = arr.slice(0,cap).join(''), rest = arr.slice(cap);
+    return head + (rest.length ? `<details><summary>עוד ${rest.length}</summary>${rest.join('')}</details>` : '');
+  };
+  const defs = [...new Map(L.defs.map(d=>[d[0],d])).values()];
+  const lent = {};
+  for (const [from, term] of L.lent) (lent[from] ||= new Set()).add(term);
+  let h = '';
+  if (toc.length) h += `<h3>תוכן</h3><div class="toc">${list(toc.map(([p]) =>
+      `<a href="#/${L.id}/${encodeURIComponent(p[1])}">${esc((p[2]?p[2]+' – ':'')+p[3])}</a>`), 30)}</div>`;
+  h += `<h3>חוק זה מפנה אל (${L.out.length})</h3>` + (L.out.length ? list(L.out.map(o => row(o.id, o.refs.length)), 15) : '<div class="empty">אין הפניות לחוקים אחרים</div>');
+  h += `<h3>מפנים אל חוק זה (${L.inc.length})</h3>` + (L.inc.length ? list(L.inc.map(o => row(o.id, o.refs.length)), 15) : '<div class="empty">אף חוק אחר אינו מפנה לחוק זה</div>');
+  const lentIds = Object.keys(lent);
+  if (lentIds.length) h += `<h3>שואלים הגדרות מחוק זה (${lentIds.length})</h3>` + list(lentIds.map(id =>
+      row(id, lent[id].size, `<span class="count"> ${esc([...lent[id]].slice(0,3).join(', '))}</span>`)), 10);
+  if (defs.length) h += `<h3>מונחים מוגדרים (${defs.length})</h3>` + list(defs.map(([t, k, s]) =>
+      `<div class="r"><a href="#/${L.id}/${encodeURIComponent(s)}">${esc(t)}</a><span class="count">${esc(s)}</span></div>`), 25);
+  if (L.missing.length) h += `<h3>מפנה לדפים שאינם בספר (${L.missing.length})</h3>` + list(L.missing.map(t => `<div class="r">${esc(t)}</div>`), 5);
+  if (L.pubs.length) h += `<h3>פרסומים ברשומות (${L.pubs.length})</h3>` + list(L.pubs.map(([c, lab, url]) =>
+      `<div class="r">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(c)}</a>` : esc(c)} <span class="count">${esc(lab)}</span></div>`), 8);
+  return h;
+}
+
+let searchTimer;
+function searchIn(q){
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    const provs = document.querySelectorAll('#provs .prov');
+    const words = fold(q) ? q.trim().split(/\s+/) : [];
+    let hits = 0;
+    provs.forEach(el => {
+      const i = +el.dataset.i, p = CUR.p[i];
+      const t = el.querySelector('.txt');
+      if (t) t.innerHTML = esc(p[5]);
+      if (!words.length){ el.classList.remove('hidden'); return; }
+      const hay = p[3] + ' ' + p[5];
+      const ok = words.every(w => hay.includes(w));
+      el.classList.toggle('hidden', !ok && p[0] !== 'division');
+      if (ok){
+        hits++;
+        if (t){ let s = esc(p[5]); for (const w of words) s = s.split(esc(w)).join(`<mark>${esc(w)}</mark>`); t.innerHTML = s; }
+      }
+    });
+    document.getElementById('inLawCount').textContent = words.length ? `${hits} סעיפים` : '';
+  }, 150);
+}
+
+function copyLaw(){
+  const t = CUR.t + '\n\n' + CUR.p.map(p => [p[2] && p[2]+'.', p[3], p[5]].filter(Boolean).join(' ')).join('\n\n');
+  navigator.clipboard.writeText(t);
+}
+
+init();
+</script>
+</body>
+</html>
