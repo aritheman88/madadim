@@ -43,8 +43,25 @@ Static, same gate/disclaimer as the other pages. Title search with type filter a
 renders in full with its table of contents. Under every section are chips for the sections of
 other laws it cites (←), the laws that cite it (→), and borrowed definitions. The side panel lists
 cited/citing laws, laws that borrow its definitions, its defined terms and Reshumot publications.
-There's no full-text search across all laws on the site (69M characters is too much to ship to a
-browser); full-text search lives in the MCP server, and in the future a backend.
+The search bar has two modes: law names (in the browser) and **full text** ("בכל הטקסט"), which
+finds any string of 2+ characters anywhere in the corpus. It's an exact substring match after
+`textnorm.norm` (niqqud, gershayim/quote and maqaf/dash variants ignored). Results are grouped by law
+with snippets; a click opens the law at that section with every occurrence marked.
+
+## Full-text search backend (live since 2026-12-13)
+
+`build.py search` writes `data/laws_search.db` (190 MB, 36 s): every provision's heading + text,
+normalized, in an FTS5 **trigram** index (`detail=none`), plus a `prov` table (pageid, position,
+anchor, number). Lambda `madadim-laws-search` (`chat/search_app.py` + `textnorm.py`, no
+dependencies, eu-central-1) copies it from the chat's S3 bucket to `/tmp` on a cold start (~3 s)
+and answers in 5-50 ms for 3+ characters. 1-2 characters can't use the index; they're a scan
+(`instr`, ~0.6 s; the Lambda runtime's older SQLite returns nothing for short trigram LIKEs). No
+Claude, so no API cost. Guards: 1,500 searches per IP per day (counter `s#ip#...` in the chat's
+DynamoDB table) and reserved concurrency 10. At most 5,000 matching sections per query; snippets
+for the 150 laws with the most hits.
+
+Deploy: `bash chat/deploy_search.sh` (`--db` after `build.py search`). The page's `SEARCH_URL` is
+the function URL it prints.
 
 ## The network page (madadim.net/laws/network)
 

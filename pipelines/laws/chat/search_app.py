@@ -78,9 +78,14 @@ def snippet(text, q):
 
 def search(q, law=None):
     con = db()
-    like = q.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
-    where = "t.text LIKE ? ESCAPE '\\'" if like != q else "t.text LIKE ?"
-    args = [f"%{like}%"]
+    if len(q) < 3:
+        # the trigram index can't serve 1-2 characters; older SQLite (the Lambda runtime's) then
+        # returns nothing for LIKE, so scan explicitly (~0.6 s)
+        where, args = "instr(lower(t.text), ?) > 0", [q.lower()]
+    else:
+        like = q.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+        where = "t.text LIKE ? ESCAPE '\\'" if like != q else "t.text LIKE ?"
+        args = [f"%{like}%"]
     if law:
         where += " AND p.pageid = ?"
         args.append(int(law))

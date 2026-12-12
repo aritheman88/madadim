@@ -46,6 +46,16 @@ header p{font-size:.75rem;color:var(--muted);font-family:'IBM Plex Mono',monospa
 .row2>*{flex:1;min-width:0;}
 .count{font-size:.68rem;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
 .list{flex:1;overflow-y:auto;}
+.seg{display:flex;border:1px solid var(--border);border-radius:4px;overflow:hidden;}
+.seg button{flex:1;background:var(--surface);border:none;color:var(--muted);padding:6px 4px;font-family:inherit;font-size:.76rem;cursor:pointer;}
+.seg button.on{background:#4ade801f;color:var(--accent);font-weight:600;}
+.hit{display:block;padding:4px 14px 4px 22px;font-size:.76rem;line-height:1.55;color:#cbd5e1;cursor:pointer;}
+.hit:hover{background:var(--surface);text-decoration:none;}
+.hit b{color:var(--muted);font-weight:400;font-family:'IBM Plex Mono',monospace;font-size:.68rem;margin-left:4px;}
+.hitlaw{border-bottom:1px solid #1a1e28;padding-bottom:6px;}
+.hitlaw .item{border-bottom:none;padding-bottom:2px;}
+.more{display:block;padding:2px 22px 4px;font-size:.7rem;color:var(--link);cursor:pointer;}
+.note{padding:12px 14px;font-size:.78rem;color:var(--muted);line-height:1.6;}
 .item{display:block;padding:8px 14px;border-bottom:1px solid #1a1e28;color:var(--text);font-size:.84rem;line-height:1.45;cursor:pointer;}
 .item:hover{background:var(--surface);text-decoration:none;}
 .item.sel{background:#4ade8014;border-right:2px solid var(--accent);}
@@ -236,6 +246,10 @@ function checkPassword(){
   <aside class="side" id="side">
     <div class="side-top">
       <input type="text" id="q" placeholder="חיפוש בשם החוק… (למשל: חופש המידע)" autocomplete="off">
+      <div class="seg" role="group" aria-label="היכן לחפש">
+        <button type="button" id="mTitle" class="on" onclick="setMode('title')">בשמות החוקים</button>
+        <button type="button" id="mText" onclick="setMode('text')">בכל הטקסט</button>
+      </div>
       <div class="row2">
         <select id="fKind">
           <option value="">כל הסוגים</option>
@@ -321,13 +335,18 @@ async function init(){
   const dd = META.dump.date || '';
   document.getElementById('sub').textContent =
     `${fmt(META.laws)} חוקים, תקנות וצווים · ויקיטקסט, ${dd.slice(6,8)}/${dd.slice(4,6)}/${dd.slice(0,4)}`;
-  for (const id of ['q','fKind','fSort']) document.getElementById(id).addEventListener('input', renderList);
-  renderList();
+  document.getElementById('q').addEventListener('input', onQuery);
+  document.getElementById('q').addEventListener('keydown', e => { if (e.key === 'Enter' && MODE === 'text') runText(0); });
+  document.getElementById('fKind').addEventListener('input', () => MODE === 'text' ? renderText() : renderList());
+  document.getElementById('fSort').addEventListener('input', renderList);
+  let m = 'title'; try { m = localStorage.getItem('laws_q_mode') || 'title'; } catch(e){}
+  setMode(m, true);
   window.addEventListener('hashchange', route);
   route();
 }
 
 function renderList(){
+  if (MODE === 'text'){ renderText(); return; }
   const q = fold(document.getElementById('q').value), kind = document.getElementById('fKind').value;
   const sort = document.getElementById('fSort').value;
   const words = q ? q.split(' ') : [];
@@ -395,12 +414,13 @@ async function openLaw(id, anchor){
     docEl.innerHTML = '<div class="loading">טוען…</div>';
     let L;
     try { L = await getLaw(id); } catch(e){ docEl.innerHTML = '<div class="loading">החוק לא נמצא.</div>'; return; }
-    CUR = L; renderLaw(L); renderList();
+    CUR = L; renderLaw(L); if (MODE === 'title') renderList();
   }
   if (anchor){
     const el = document.getElementById('a:'+anchor);
     if (el){ el.scrollIntoView({block:'start'}); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
   } else docEl.scrollTop = 0;
+  if (HL && HL.id === id) applyHL();
 }
 
 function renderLaw(L){
@@ -500,6 +520,126 @@ function searchIn(q){
     document.getElementById('inLawCount').textContent = words.length ? `${hits} סעיפים` : '';
   }, 150);
 }
+
+// ---------------------------------------------------------------- full-text search
+// The server (Lambda madadim-laws-search, pipelines/laws/chat/search_app.py) matches an exact substring
+// after normalization; normq mirrors pipelines/laws/textnorm.py so highlights land on the same text.
+const SEARCH_URL = 'https://2we5ibwgj7o4h6uhcfqugomfra0majnf.lambda-url.eu-central-1.on.aws/';
+const NQ_TR = {'״':'"','׳':"'",'”':'"','“':'"','„':'"','’':"'",'‘':"'",'־':'-','–':'-','—':'-'};
+const NIQ = /[֑-ֽֿ-ׇ]/;
+let MODE = 'title', TEXT = null, textTimer = 0, textSeq = 0, HL = null;
+
+// normalized string + for each normalized char the [start, end) of the original chars behind it
+function normMap(s){
+  let out = '', st = [], en = [];
+  for (let i = 0; i < s.length; i++){
+    const c = s[i];
+    if (NIQ.test(c)){ if (en.length) en[en.length-1] = i + 1; continue; }
+    if (/\s/.test(c)){
+      if (out.endsWith(' ')){ en[en.length-1] = i + 1; continue; }
+      out += ' '; st.push(i); en.push(i + 1); continue;
+    }
+    out += NQ_TR[c] || c; st.push(i); en.push(i + 1);
+  }
+  return {out: out.toLowerCase(), st, en};
+}
+const normq = s => normMap(s).out.trim();
+
+// esc(text) with every occurrence of the normalized query wrapped in <mark>; returns [html, count]
+function markNorm(text, q){
+  const m = normMap(text); let html = '', last = 0, n = 0, from = 0;
+  if (!q) return [esc(text), 0];
+  for (;;){
+    const k = m.out.indexOf(q, from); if (k < 0) break;
+    const a = m.st[k], b = m.en[k + q.length - 1];
+    html += esc(text.slice(last, a)) + '<mark>' + esc(text.slice(a, b)) + '</mark>'; last = b; n++; from = k + q.length;
+  }
+  return [html + esc(text.slice(last)), n];
+}
+
+function applyHL(){
+  const q = HL.q; let total = 0;
+  document.querySelectorAll('#provs .prov').forEach(el => {
+    const p = CUR.p[+el.dataset.i];
+    for (const [sel, txt] of [['.hd', p[3]], ['.txt', p[5]]]){
+      const t = el.querySelector(sel); if (!t || !txt) continue;
+      const [h, n] = markNorm(txt, q); t.innerHTML = h; total += n;
+    }
+  });
+  document.getElementById('inLawCount').textContent = `${total} מופעים של „${HL.raw}”`;
+  const el = document.querySelector(`#provs .prov[data-i="${HL.i}"]`);
+  if (el){ el.scrollIntoView({block:'center'}); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+  HL = null;
+}
+
+function setMode(m, quiet){
+  MODE = m === 'text' ? 'text' : 'title';
+  try { localStorage.setItem('laws_q_mode', MODE); } catch(e){}
+  document.getElementById('mTitle').classList.toggle('on', MODE === 'title');
+  document.getElementById('mText').classList.toggle('on', MODE === 'text');
+  const q = document.getElementById('q');
+  q.placeholder = MODE === 'text' ? 'חיפוש כל מחרוזת בנוסח כל החוקים… (למשל: רשות התחרות)' : 'חיפוש בשם החוק… (למשל: חופש המידע)';
+  document.getElementById('fSort').disabled = MODE === 'text';
+  if (MODE === 'text') runText(0); else renderList();
+  if (!quiet) q.focus();
+}
+
+function onQuery(){ if (MODE === 'text') runText(450); else renderList(); }
+
+function runText(delay){
+  clearTimeout(textTimer);
+  const raw = document.getElementById('q').value, q = normq(raw);
+  if (q.length < 2){ TEXT = null; renderText(); return; }
+  if (TEXT && TEXT.q === q) { renderText(); return; }
+  textTimer = setTimeout(async () => {
+    const seq = ++textSeq;
+    document.getElementById('count').textContent = 'מחפש…';
+    try {
+      const r = await fetch(SEARCH_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({q: raw})});
+      const d = await r.json();
+      if (seq !== textSeq) return;
+      TEXT = r.ok ? {...d, q, raw: raw.trim()} : {q, raw, error: d.error || 'שגיאה בחיפוש'};
+    } catch(e){ if (seq === textSeq) TEXT = {q, raw, error: 'החיפוש לא זמין כרגע'}; }
+    if (seq === textSeq) renderText();
+  }, delay);
+}
+
+function renderText(){
+  const list = document.getElementById('list'), count = document.getElementById('count');
+  if (!TEXT){
+    count.textContent = '';
+    list.innerHTML = `<div class="note">חיפוש של כל מחרוזת (לפחות 2 תווים) בנוסח המלא של כל ${fmt(META.laws||0)} החוקים, התקנות והצווים.
+      החיפוש מתעלם מניקוד ומצורות שונות של גרשיים ומקף. Enter מחפש מיד.</div>`;
+    return;
+  }
+  if (TEXT.error){ count.textContent = ''; list.innerHTML = `<div class="note">${esc(TEXT.error)}</div>`; return; }
+  const kind = document.getElementById('fKind').value;
+  const laws = TEXT.laws.filter(g => BYID[g.id] && (!kind || BYID[g.id].k === kind));
+  const hits = laws.reduce((a, g) => a + g.n, 0);
+  count.textContent = `${fmt(hits)} סעיפים ב־${fmt(laws.length)} חוקים` + (TEXT.capped ? ' · מוצגים 5,000 הסעיפים הראשונים' : '')
+    + (laws.length > 300 ? ' · מוצגים 300 החוקים הראשונים' : '');
+  if (!laws.length){ list.innerHTML = `<div class="note">לא נמצא „${esc(TEXT.raw)}”.</div>`; return; }
+  const href = (id, h) => `#/${id}${h && h[1] ? '/' + encodeURIComponent(h[1]) : ''}`;
+  list.innerHTML = laws.slice(0, 300).map(g => {
+    const l = BYID[g.id], hs = g.hits || [], first = hs[0];
+    const rows = hs.map(h => `<a class="hit" href="${href(g.id, h)}" data-id="${g.id}" data-i="${h[0]}">${h[2] ? `<b>${esc(h[2])}.</b>` : ''}${esc(h[3])}<mark>${esc(h[4])}</mark>${esc(h[5])}</a>`).join('');
+    const more = g.n > hs.length ? `<a class="more" href="${href(g.id, first)}" data-id="${g.id}" data-i="${first ? first[0] : 0}">${hs.length ? `עוד ${g.n - hs.length} בחוק זה ←` : 'פתיחה עם הסימונים ←'}</a>` : '';
+    return `<div class="hitlaw"><a class="item${CUR && CUR.id === g.id ? ' sel' : ''}" href="${href(g.id, first)}" data-id="${g.id}" data-i="${first ? first[0] : 0}">${esc(l.t)}
+      <span class="sub"><span class="kind ${l.k}">${KIND[l.k]}</span> ${g.n} סעיפים עם „${esc(TEXT.raw)}”</span></a>${rows}${more}</div>`;
+  }).join('');
+}
+
+// a click on a result opens the law at that section with every occurrence marked
+document.addEventListener('click', e => {
+  const a = e.target.closest('#list a[data-i]'); if (!a || !TEXT) return;
+  e.preventDefault();
+  const id = +a.dataset.id;
+  HL = {id, i: +a.dataset.i, q: TEXT.q, raw: TEXT.raw};
+  const target = a.getAttribute('href');
+  if (location.hash === target){ if (CUR && CUR.id === id){ renderLaw(CUR); applyHL(); } else route(); }
+  else location.hash = target;
+  if (window.innerWidth <= 760) toggleSide(false);
+});
 
 function copyLaw(){
   const t = CUR.t + '\n\n' + CUR.p.map(p => [p[2] && p[2]+'.', p[3], p[5]].filter(Boolean).join(' ')).join('\n\n');
