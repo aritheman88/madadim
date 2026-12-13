@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -926,7 +926,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 990000000.0,
+     "value": 268000000.0,
      "source": "maya",
      "derived": true
     }
@@ -965,7 +965,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 1473000000.0,
+     "value": 751000000.0,
      "source": "maya"
     }
    ]
@@ -2237,7 +2237,7 @@
   }
  ],
  "board_as_of": "2026-11-23",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -2247,20 +2247,20 @@
     "name": "תעש אוירית אגחד",
     "type": "אג\"ח",
     "par": 154450422,
-    "market_value_m": 155.0,
-    "price": 0.0,
+    "market_value_m": 155.006,
+    "price": 100.36,
     "coupon": 4.3776,
     "linkage": "לא צמוד",
     "redemption": "2027-04-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 154450422,
-   "total_market_value_m": 155.0,
+   "total_market_value_m": 155.006,
    "avg_coupon": 4.3776,
-   "avg_years_to_final": 0.31759069130732376,
+   "avg_years_to_final": 0.29842573579739906,
    "final_redemption_by_year": {
     "2027": 154450422
    }

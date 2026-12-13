@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -621,7 +621,7 @@
   }
  ],
  "board_as_of": "2025-11-19",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -631,12 +631,12 @@
     "name": "פאוורג'ן אגח ב",
     "type": "אג\"ח",
     "par": 198029832,
-    "market_value_m": 231.3,
-    "price": 0.0,
+    "market_value_m": 231.259,
+    "price": 116.78,
     "coupon": 2.95,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1231331,
@@ -645,20 +645,20 @@
     "name": "פאוורג'ן אגח ג",
     "type": "אג\"ח",
     "par": 361000000,
-    "market_value_m": 365.3,
-    "price": 0.0,
+    "market_value_m": 364.971,
+    "price": 101.1,
     "coupon": 3.42,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 559029832,
-   "total_market_value_m": 596.6,
+   "total_market_value_m": 596.23,
    "avg_coupon": 3.2535079530424773,
-   "avg_years_to_final": 3.005488613363364,
+   "avg_years_to_final": 2.9863236578534385,
    "final_redemption_by_year": {
     "2027": 198029832,
     "2030": 361000000

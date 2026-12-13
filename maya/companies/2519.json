@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -626,7 +626,7 @@
   }
  ],
  "board_as_of": "2026-03-30",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -636,20 +636,20 @@
     "name": "תורג'מן אגח א",
     "type": "אג\"ח",
     "par": 123000000,
-    "market_value_m": 126.6,
-    "price": 0.0,
+    "market_value_m": 126.629,
+    "price": 102.95,
     "coupon": 3.93,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 123000000,
-   "total_market_value_m": 126.6,
+   "total_market_value_m": 126.629,
    "avg_coupon": 3.93,
-   "avg_years_to_final": 3.0691307323750854,
+   "avg_years_to_final": 3.049965776865161,
    "final_redemption_by_year": {
     "2029": 123000000
    }

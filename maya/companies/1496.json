@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -930,7 +930,7 @@
   }
  ],
  "board_as_of": "2023-03-01",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -940,12 +940,12 @@
     "name": "שלמה נדלן אגח ד",
     "type": "אג\"ח",
     "par": 431951988,
-    "market_value_m": 430.0,
-    "price": 0.0,
+    "market_value_m": 430.44,
+    "price": 99.65,
     "coupon": 4.1,
     "linkage": "לא צמוד",
     "redemption": "2030-10-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1235118,
@@ -965,9 +965,9 @@
   "summary": {
    "count": 2,
    "total_par": 581951988,
-   "total_market_value_m": 430.0,
+   "total_market_value_m": 430.44,
    "avg_coupon": 4.1,
-   "avg_years_to_final": 3.9014373716632442,
+   "avg_years_to_final": 3.8822724161533197,
    "final_redemption_by_year": {
     "2030": 431951988
    }

@@ -39,6 +39,7 @@ CONFLICT  1610 אופקו | gross_profit 2025-01-01..2025-09-30 {'maya': 1419150
 CONFLICT  1610 אופקו | operating_profit 2025-01-01..2025-09-30 {'maya': -79092000.0, 'sec': -118916000.0}
 CONFLICT  1610 אופקו | pretax_profit 2026-01-01..2026-09-30 {'maya': -104861000.0, 'sec': -109863000.0}
 CONFLICT  1610 אופקו | pretax_profit 2025-01-01..2025-09-30 {'maya': -194463000.0, 'sec': -238074000.0}
+CONFLICT  1769 ג'נריישן קפיטל | revenue 2025-01-01..2025-12-31 {'maya': 229596000.0, 'ixbrl': 823900000.0}
 FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)
 FIXED     1801 דוראל אנרגיה | operating_profit 2026-01-01..2026-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (98,006,000); using MAYA (21,275,000)
 FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (25,427,000); using MAYA (-55,078,000)

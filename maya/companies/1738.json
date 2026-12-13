@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "מולטי ריטייל",
    "capital_pct": 50.0,
    "voting_pct": 50.0,
-   "market_cap_m": 105.0,
+   "market_cap_m": 103.1,
    "as_of": "2026-11-26"
   },
   {
@@ -534,7 +534,7 @@
    "security": "מולטי ריטייל",
    "capital_pct": 22.28,
    "voting_pct": 22.28,
-   "market_cap_m": 46.8,
+   "market_cap_m": 45.9,
    "as_of": "2026-11-26"
   },
   {
@@ -542,7 +542,7 @@
    "security": "מולטי ריטייל",
    "capital_pct": 11.82,
    "voting_pct": 11.82,
-   "market_cap_m": 24.8,
+   "market_cap_m": 24.3,
    "as_of": "2026-10-29"
   },
   {
@@ -563,6 +563,15 @@
   }
  ],
  "board": [
+  {
+   "name": "רונן מכלוף גנון",
+   "positions": [
+    "יו\"ר דירקטוריון"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": []
+  },
   {
    "name": "איציק אוזנה",
    "positions": [
@@ -614,30 +623,30 @@
    ]
   },
   {
-   "name": "גנון מכלוף רונן",
+   "name": "סהר כוכבי",
    "positions": [
     "דירקטור רגיל"
    ],
    "financial_expert": false,
-   "audit_committee": null,
+   "audit_committee": false,
    "holdings": []
   },
   {
-   "name": "כוכבי סהר",
+   "name": "אדיר ונונו",
    "positions": [
     "דירקטור רגיל"
    ],
    "financial_expert": false,
-   "audit_committee": null,
+   "audit_committee": false,
    "holdings": []
   },
   {
-   "name": "ונונו אדיר",
+   "name": "משה שמעוני",
    "positions": [
-    "דירקטור רגיל"
+    "דירקטור בלתי תלוי"
    ],
    "financial_expert": false,
-   "audit_committee": null,
+   "audit_committee": true,
    "holdings": []
   },
   {
@@ -667,7 +676,34 @@
    ]
   },
   {
+   "name": "דוד משה סבן",
+   "positions": [
+    "משנה למנהל כללי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
    "name": "עידן בן דויד",
+   "positions": [
+    "סמנכ\"ל כספים"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "עדי ירימי",
+   "positions": [
+    "מבקר פנימי"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
+  },
+  {
+   "name": "בראל סטולוביצקי",
    "positions": [
     "חשב"
    ],
@@ -797,6 +833,6 @@
   }
  ],
  "board_as_of": "2026-12-06",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": null
 }

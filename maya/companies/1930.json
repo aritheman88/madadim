@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -782,7 +782,7 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -792,12 +792,12 @@
     "name": "שוב אנרגיה אגחא",
     "type": "אג\"ח",
     "par": 600000000,
-    "market_value_m": 661.4,
-    "price": 0.0,
+    "market_value_m": 661.8,
+    "price": 110.3,
     "coupon": 6.77,
     "linkage": "לא צמוד",
     "redemption": "2034-06-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1229046,
@@ -806,20 +806,20 @@
     "name": "שוב אנרגיה אגחב",
     "type": "אג\"ח",
     "par": 575180270,
-    "market_value_m": 602.4,
-    "price": 0.0,
+    "market_value_m": 603.767,
+    "price": 104.97,
     "coupon": 5.66,
     "linkage": "לא צמוד",
     "redemption": "2037-09-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 1175180270,
-   "total_market_value_m": 1263.8,
+   "total_market_value_m": 1265.567,
    "avg_coupon": 6.226721563492553,
-   "avg_years_to_final": 9.156618094655265,
+   "avg_years_to_final": 9.13745313914534,
    "final_redemption_by_year": {
     "2034": 600000000,
     "2037": 575180270

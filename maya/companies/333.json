@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -667,7 +667,7 @@
   }
  ],
  "board_as_of": "2026-09-02",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -677,12 +677,12 @@
     "name": "פנינסולה אגח ד",
     "type": "אג\"ח",
     "par": 200000000,
-    "market_value_m": 204.2,
-    "price": 0.0,
+    "market_value_m": 204.68,
+    "price": 102.34,
     "coupon": 5.4,
     "linkage": "לא צמוד",
     "redemption": "2029-04-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 3330255,
@@ -716,9 +716,9 @@
   "summary": {
    "count": 3,
    "total_par": 500000000,
-   "total_market_value_m": 204.2,
+   "total_market_value_m": 204.68,
    "avg_coupon": 5.4,
-   "avg_years_to_final": 2.31895961670089,
+   "avg_years_to_final": 2.299794661190965,
    "final_redemption_by_year": {
     "2029": 200000000
    }

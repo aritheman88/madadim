@@ -1,7 +1,7 @@
 {
  "info": {
   "maya_id": "1041",
-  "name": "מגדל ביטוח",
+  "name": "מגדל אחזקות",
   "long_name": "מגדל אחזקות ביטוח ופיננסים בע\"מ",
   "long_name_en": null,
   "corporate_no": "520029984",
@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -344,79 +344,79 @@
  "interested_parties": [
   {
    "name": "אליהו שלמה",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 45.41,
    "voting_pct": 45.41,
-   "market_cap_m": 10240.6,
+   "market_cap_m": 10683.4,
    "as_of": "2025-08-24"
   },
   {
    "name": "הראל-ק.גמל",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 5.51,
    "voting_pct": 5.51,
-   "market_cap_m": 1242.8,
+   "market_cap_m": 1296.5,
    "as_of": "2026-09-30"
   },
   {
    "name": "הפניקס-ק.גמל",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 4.64,
    "voting_pct": 4.64,
-   "market_cap_m": 1045.5,
+   "market_cap_m": 1090.7,
    "as_of": "2026-09-30"
   },
   {
    "name": "הפניקס-ק.נאמ",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 2.14,
    "voting_pct": 2.14,
-   "market_cap_m": 483.0,
+   "market_cap_m": 503.9,
    "as_of": "2026-09-30"
   },
   {
    "name": "הראל-ק.נאמ",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 1.28,
    "voting_pct": 1.28,
-   "market_cap_m": 289.6,
+   "market_cap_m": 302.2,
    "as_of": "2026-09-30"
   },
   {
    "name": "מגדל-ק.נאמ",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.92,
    "voting_pct": 0.92,
-   "market_cap_m": 208.2,
+   "market_cap_m": 217.2,
    "as_of": "2026-09-30"
   },
   {
    "name": "הראל-נוסטרו",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.15,
    "voting_pct": 0.15,
-   "market_cap_m": 33.3,
+   "market_cap_m": 34.7,
    "as_of": "2026-09-30"
   },
   {
    "name": "הפניקס-משתתפות",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.09,
    "voting_pct": 0.09,
-   "market_cap_m": 21.3,
+   "market_cap_m": 22.2,
    "as_of": "2026-09-30"
   },
   {
    "name": "הפניקס-נוסטרו",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.07,
    "voting_pct": 0.07,
-   "market_cap_m": 16.4,
+   "market_cap_m": 17.1,
    "as_of": "2026-09-30"
   },
   {
    "name": "מגדל",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.1,
@@ -424,7 +424,7 @@
   },
   {
    "name": "הפניקס-ע.שוק",
-   "security": "מגדל ביטוח",
+   "security": "מגדל אחזקות",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
@@ -432,7 +432,7 @@
   },
   {
    "name": "גמזו רוני",
-   "security": "מגדל ביטוח 5/23",
+   "security": "מגדל אחזקות5/23",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
@@ -449,12 +449,22 @@
    "audit_committee": false,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 692225.0,
      "capital_pct": 0.0,
      "as_of": "2025-01-02"
     }
    ]
+  },
+  {
+   "name": "רביב צולר",
+   "positions": [
+    "מנהל כללי",
+    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": []
   },
   {
    "name": "אורנה הוזמן-בכור",
@@ -477,14 +487,13 @@
   {
    "name": "שלמה אליהו",
    "positions": [
-    "דירקטור רגיל",
-    "ממלא מקום מנכ\"ל עד למינוי מנכ\"ל קבוע"
+    "דירקטור רגיל"
    ],
    "financial_expert": true,
    "audit_committee": false,
    "holdings": [
     {
-     "security": "מגדל ביטוח",
+     "security": "מגדל אחזקות",
      "balance": 481234250.0,
      "capital_pct": 45.41,
      "as_of": "2025-08-24"
@@ -536,7 +545,7 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 267175.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
@@ -552,7 +561,7 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 240831.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
@@ -568,21 +577,12 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 749054.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
     }
    ]
-  },
-  {
-   "name": "רביב צולר",
-   "positions": [
-    "נושא משרה בכירה בתאגיד נשלט בעל השפעה מהותית על התאגיד"
-   ],
-   "financial_expert": null,
-   "audit_committee": null,
-   "holdings": []
   },
   {
    "name": "ישראל אליהו",
@@ -602,13 +602,13 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח",
+     "security": "מגדל אחזקות",
      "balance": 29834.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
     },
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 372017.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
@@ -624,7 +624,7 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 238090.0,
      "capital_pct": 0.0,
      "as_of": "2026-10-14"
@@ -640,7 +640,7 @@
    "audit_committee": null,
    "holdings": [
     {
-     "security": "מגדל ביטוח 5/23",
+     "security": "מגדל אחזקות5/23",
      "balance": 304203.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
@@ -648,7 +648,7 @@
    ]
   }
  ],
- "board_as_of": "2026-10-08",
- "parties_as_of": "2026-12-04",
+ "board_as_of": "2026-12-10",
+ "parties_as_of": "2026-12-11",
  "bonds": null
 }

@@ -15,7 +15,7 @@
    "sec",
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -2015,7 +2015,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 5.09,
    "voting_pct": 5.09,
-   "market_cap_m": 9.0,
+   "market_cap_m": 7.1,
    "as_of": "2026-03-01"
   },
   {
@@ -2023,7 +2023,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 4.72,
    "voting_pct": 4.72,
-   "market_cap_m": 8.3,
+   "market_cap_m": 6.6,
    "as_of": "2026-08-03"
   },
   {
@@ -2031,7 +2031,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 1.49,
    "voting_pct": 1.49,
-   "market_cap_m": 2.6,
+   "market_cap_m": 2.0,
    "as_of": "2026-03-01"
   },
   {
@@ -2039,7 +2039,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 1.28,
    "voting_pct": 1.28,
-   "market_cap_m": 2.2,
+   "market_cap_m": 1.7,
    "as_of": "2026-08-03"
   },
   {
@@ -2047,7 +2047,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 1.27,
    "voting_pct": 1.27,
-   "market_cap_m": 2.2,
+   "market_cap_m": 1.7,
    "as_of": "2026-03-01"
   },
   {
@@ -2055,7 +2055,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 0.76,
    "voting_pct": 0.76,
-   "market_cap_m": 1.3,
+   "market_cap_m": 1.0,
    "as_of": "2024-05-27"
   },
   {
@@ -2063,7 +2063,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 0.27,
    "voting_pct": 0.27,
-   "market_cap_m": 0.4,
+   "market_cap_m": 0.3,
    "as_of": "2024-05-27"
   },
   {
@@ -2071,7 +2071,7 @@
    "security": "ארבה רובוטיקס",
    "capital_pct": 0.23,
    "voting_pct": 0.23,
-   "market_cap_m": 0.4,
+   "market_cap_m": 0.3,
    "as_of": "2024-05-27"
   },
   {
@@ -2085,7 +2085,7 @@
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -2095,27 +2095,31 @@
     "name": "ארבה אג א",
     "type": "אג\"ח להמרה",
     "par": 88300973,
-    "market_value_m": 77.4,
-    "price": 0.0,
-    "coupon": 4.533,
+    "market_value_m": 79.383,
+    "price": 89.9,
+    "coupon": 4.35,
     "linkage": "דולר",
-    "redemption": "2028-05-30",
-    "price_date": "2026-12-04"
+    "redemption": "2026-12-24",
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 88300973,
-   "total_market_value_m": 77.4,
-   "avg_coupon": 4.533,
-   "avg_years_to_final": 1.4811772758384667,
+   "total_market_value_m": 79.383,
+   "avg_coupon": 4.35,
+   "avg_years_to_final": 0.030116358658453114,
    "final_redemption_by_year": {
-    "2028": 88300973
+    "2026": 88300973
    }
   },
   "history": [
    {
     "date": "2026-12-01",
+    "total_par": 88300973
+   },
+   {
+    "date": "2026-12-13",
     "total_par": 88300973
    }
   ]

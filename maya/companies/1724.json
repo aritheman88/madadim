@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -654,7 +654,7 @@
   }
  ],
  "board_as_of": "2026-03-20",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -664,12 +664,12 @@
     "name": "רמות בעיר אגח ג",
     "type": "אג\"ח",
     "par": 80000000,
-    "market_value_m": 76.5,
-    "price": 0.0,
+    "market_value_m": 76.408,
+    "price": 95.51,
     "coupon": 6.97,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1218221,
@@ -678,20 +678,20 @@
     "name": "רמות בעיר אגח ד",
     "type": "אג\"ח",
     "par": 61751000,
-    "market_value_m": 60.8,
-    "price": 0.0,
+    "market_value_m": 60.183,
+    "price": 97.46,
     "coupon": 7.5,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 141751000,
-   "total_market_value_m": 137.3,
+   "total_market_value_m": 136.591,
    "avg_coupon": 7.200883944381345,
-   "avg_years_to_final": 2.568104038329911,
+   "avg_years_to_final": 2.548939082819986,
    "final_redemption_by_year": {
     "2029": 141751000
    }

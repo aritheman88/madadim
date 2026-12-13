@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -804,9 +804,9 @@
   {
    "name": "כלל ביטוח-ק.גמל",
    "security": "אקסל",
-   "capital_pct": 12.7,
-   "voting_pct": 12.7,
-   "market_cap_m": 57.6,
+   "capital_pct": 12.69,
+   "voting_pct": 12.69,
+   "market_cap_m": 65.8,
    "as_of": "2026-06-30"
   },
   {
@@ -814,7 +814,7 @@
    "security": "אקסל",
    "capital_pct": 7.82,
    "voting_pct": 7.82,
-   "market_cap_m": 35.5,
+   "market_cap_m": 40.5,
    "as_of": "2026-04-14"
   },
   {
@@ -822,7 +822,7 @@
    "security": "אקסל",
    "capital_pct": 6.84,
    "voting_pct": 6.84,
-   "market_cap_m": 31.0,
+   "market_cap_m": 35.4,
    "as_of": "2025-01-22"
   },
   {
@@ -830,7 +830,7 @@
    "security": "אקסל",
    "capital_pct": 6.84,
    "voting_pct": 6.84,
-   "market_cap_m": 31.0,
+   "market_cap_m": 35.5,
    "as_of": "2025-01-22"
   },
   {
@@ -838,7 +838,7 @@
    "security": "אקסל",
    "capital_pct": 5.16,
    "voting_pct": 5.16,
-   "market_cap_m": 23.4,
+   "market_cap_m": 26.7,
    "as_of": "2025-12-31"
   },
   {
@@ -846,7 +846,7 @@
    "security": "אקסל",
    "capital_pct": 2.21,
    "voting_pct": 2.21,
-   "market_cap_m": 10.0,
+   "market_cap_m": 11.4,
    "as_of": "2022-04-07"
   },
   {
@@ -982,10 +982,16 @@
    "audit_committee": null,
    "holdings": [
     {
+     "security": "אקסל",
+     "balance": 51814.0,
+     "capital_pct": 0.03,
+     "as_of": "2026-12-08"
+    },
+    {
      "security": "אקסל  עובדים 19",
-     "balance": 500000.0,
+     "balance": 300000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-08"
     }
    ]
   },
@@ -1007,10 +1013,16 @@
    "audit_committee": null,
    "holdings": [
     {
+     "security": "אקסל",
+     "balance": 14121.0,
+     "capital_pct": 0.01,
+     "as_of": "2026-12-08"
+    },
+    {
      "security": "אקסל  עובדים 19",
-     "balance": 100000.0,
+     "balance": 50000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-08"
     }
    ]
   },
@@ -1033,15 +1045,15 @@
    "holdings": [
     {
      "security": "אקסל",
-     "balance": 229639.0,
-     "capital_pct": 0.12,
-     "as_of": "2026-09-30"
+     "balance": 100000.0,
+     "capital_pct": 0.04,
+     "as_of": "2026-12-07"
     }
    ]
   }
  ],
  "board_as_of": "2026-08-25",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -1051,20 +1063,20 @@
     "name": "אקסל אגח א",
     "type": "אג\"ח",
     "par": 55000000,
-    "market_value_m": 52.8,
-    "price": 0.0,
+    "market_value_m": 52.745,
+    "price": 95.9,
     "coupon": 5.0,
     "linkage": "לא צמוד",
     "redemption": "2032-03-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 55000000,
-   "total_market_value_m": 52.8,
+   "total_market_value_m": 52.745,
    "avg_coupon": 5.0,
-   "avg_years_to_final": 5.316906228610541,
+   "avg_years_to_final": 5.297741273100615,
    "final_redemption_by_year": {
     "2032": 55000000
    }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -877,7 +877,7 @@
   }
  ],
  "board_as_of": "2026-02-06",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -887,12 +887,12 @@
     "name": "אנקור פרופ אגחג",
     "type": "אג\"ח",
     "par": 64736765,
-    "market_value_m": 67.9,
-    "price": 0.0,
+    "market_value_m": 67.948,
+    "price": 104.96,
     "coupon": 8.5,
     "linkage": "לא צמוד",
     "redemption": "2027-07-15",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1240589,
@@ -901,12 +901,12 @@
     "name": "אנקור פרופ אגחו",
     "type": "אג\"ח",
     "par": 130000000,
-    "market_value_m": 131.7,
-    "price": 0.0,
+    "market_value_m": 129.935,
+    "price": 99.95,
     "coupon": 6.8,
     "linkage": "לא צמוד",
     "redemption": "2030-01-15",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1226844,
@@ -914,30 +914,34 @@
     "symbol": "אקרפ.ק5",
     "name": "אנקור פרופ אגחה",
     "type": "אג\"ח",
-    "par": 382336343,
-    "market_value_m": 318.8,
-    "price": 0.0,
+    "par": 381382244,
+    "market_value_m": 317.615,
+    "price": 83.28,
     "coupon": 8.3,
     "linkage": "לא צמוד",
     "redemption": "2030-07-15",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 577073108,
-   "total_market_value_m": 518.4,
-   "avg_coupon": 7.98452411925596,
-   "avg_years_to_final": 3.15749391844866,
+   "total_par": 576119009,
+   "total_market_value_m": 515.498,
+   "avg_coupon": 7.984001666051607,
+   "avg_years_to_final": 3.137586615988389,
    "final_redemption_by_year": {
     "2027": 64736765,
-    "2030": 512336343
+    "2030": 511382244
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 577073108
+   },
+   {
+    "date": "2026-12-13",
+    "total_par": 576119009
    }
   ]
  }

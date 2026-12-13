@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "יוניברסל מוטורס",
    "capital_pct": 39.68,
    "voting_pct": 39.68,
-   "market_cap_m": 1474.5,
+   "market_cap_m": 1499.0,
    "as_of": "2025-09-21"
   },
   {
@@ -534,7 +534,7 @@
    "security": "יוניברסל מוטורס",
    "capital_pct": 39.68,
    "voting_pct": 39.68,
-   "market_cap_m": 1474.5,
+   "market_cap_m": 1499.0,
    "as_of": "2025-09-21"
   },
   {
@@ -542,7 +542,7 @@
    "security": "יוניברסל מוטורס",
    "capital_pct": 4.96,
    "voting_pct": 4.96,
-   "market_cap_m": 184.2,
+   "market_cap_m": 187.3,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "יוניברסל מוטורס",
    "capital_pct": 0.53,
    "voting_pct": 0.53,
-   "market_cap_m": 19.7,
+   "market_cap_m": 20.0,
    "as_of": "2026-09-30"
   },
   {
@@ -1015,7 +1015,7 @@
   }
  ],
  "board_as_of": "2026-09-14",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -1025,12 +1025,12 @@
     "name": "יוניברסל מסחרי2",
     "type": "נייר ערך מסחרי",
     "par": 282153000,
-    "market_value_m": 291.3,
-    "price": 0.0,
+    "market_value_m": 291.54,
+    "price": 1033.27,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-02-05",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1160670,
@@ -1039,12 +1039,12 @@
     "name": "יוניברסל אגח ג",
     "type": "אג\"ח",
     "par": 137366264,
-    "market_value_m": 161.8,
-    "price": 0.0,
+    "market_value_m": 161.474,
+    "price": 117.55,
     "coupon": 1.05,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-08-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1250828,
@@ -1053,12 +1053,12 @@
     "name": "יוניברסל מסחרי3",
     "type": "נייר ערך מסחרי",
     "par": 300000000,
-    "market_value_m": 299.8,
-    "price": 0.0,
+    "market_value_m": 299.943,
+    "price": 999.81,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-12-02",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1172253,
@@ -1067,12 +1067,12 @@
     "name": "יוניברסל אגח ד",
     "type": "אג\"ח",
     "par": 171295770,
-    "market_value_m": 168.2,
-    "price": 0.0,
+    "market_value_m": 168.435,
+    "price": 98.33,
     "coupon": 2.18,
     "linkage": "לא צמוד",
     "redemption": "2029-02-11",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1192608,
@@ -1080,13 +1080,13 @@
     "symbol": "יומי.ק5",
     "name": "יוניברסל אגח ה",
     "type": "אג\"ח",
-    "par": 220851104,
-    "market_value_m": 244.7,
-    "price": 0.0,
+    "par": 423276105,
+    "market_value_m": 465.9,
+    "price": 110.07,
     "coupon": 2.2,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-02-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1192616,
@@ -1095,12 +1095,12 @@
     "name": "יוניברסל אגח ו",
     "type": "אג\"ח",
     "par": 690519094,
-    "market_value_m": 697.8,
-    "price": 0.0,
+    "market_value_m": 698.874,
+    "price": 101.21,
     "coupon": 4.68,
     "linkage": "לא צמוד",
     "redemption": "2031-02-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1189729,
@@ -1119,14 +1119,14 @@
   ],
   "summary": {
    "count": 7,
-   "total_par": 2202185232,
-   "total_market_value_m": 1863.6,
-   "avg_coupon": 3.4713518491042614,
-   "avg_years_to_final": 2.564074204629855,
+   "total_par": 2404610233,
+   "total_market_value_m": 2086.166,
+   "avg_coupon": 3.2904301360601957,
+   "avg_years_to_final": 2.7081554995709776,
    "final_redemption_by_year": {
     "2027": 719519264,
     "2029": 171295770,
-    "2031": 911370198
+    "2031": 1113795199
    }
   },
   "history": [
@@ -1137,6 +1137,10 @@
    {
     "date": "2026-12-06",
     "total_par": 2202185232
+   },
+   {
+    "date": "2026-12-13",
+    "total_par": 2404610233
    }
   ]
  }

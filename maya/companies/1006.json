@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "גילת טלקום",
    "capital_pct": 8.01,
    "voting_pct": 8.01,
-   "market_cap_m": 17.2,
+   "market_cap_m": 18.2,
    "as_of": "2026-10-01"
   },
   {
@@ -715,7 +715,7 @@
   }
  ],
  "board_as_of": "2025-03-31",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -724,29 +724,33 @@
     "symbol": "גלטל.ה4",
     "name": "גילת טלקום אג ד",
     "type": "אג\"ח להמרה",
-    "par": 26327942,
-    "market_value_m": 50.7,
-    "price": 0.0,
+    "par": 26297942,
+    "market_value_m": 51.044,
+    "price": 194.1,
     "coupon": 5.5,
     "linkage": "לא צמוד",
     "redemption": "2031-04-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 26327942,
-   "total_market_value_m": 50.7,
+   "total_par": 26297942,
+   "total_market_value_m": 51.044,
    "avg_coupon": 5.5,
-   "avg_years_to_final": 4.317590691307323,
+   "avg_years_to_final": 4.298425735797399,
    "final_redemption_by_year": {
-    "2031": 26327942
+    "2031": 26297942
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 26327942
+   },
+   {
+    "date": "2026-12-13",
+    "total_par": 26297942
    }
   ]
  }

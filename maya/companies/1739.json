@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -438,7 +438,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 239.74,
+     "value": 0.0,
      "source": "maya"
     }
    ]
@@ -714,7 +714,7 @@
   }
  ],
  "board_as_of": "2026-11-19",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -724,12 +724,12 @@
     "name": "נמלי ישראל אגחא",
     "type": "אג\"ח",
     "par": 218420448,
-    "market_value_m": 263.6,
-    "price": 0.0,
+    "market_value_m": 263.524,
+    "price": 120.65,
     "coupon": 0.83,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1145572,
@@ -738,12 +738,12 @@
     "name": "נמלי ישראל אגחב",
     "type": "אג\"ח",
     "par": 2115624000,
-    "market_value_m": 2529.2,
-    "price": 0.0,
+    "market_value_m": 2527.324,
+    "price": 119.46,
     "coupon": 1.65,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1175033,
@@ -752,20 +752,20 @@
     "name": "נמלי ישר אגחד",
     "type": "אג\"ח",
     "par": 1091784062,
-    "market_value_m": 1035.2,
-    "price": 0.0,
+    "market_value_m": 1035.339,
+    "price": 94.83,
     "coupon": 0.96,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2045-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 3425828510,
-   "total_market_value_m": 3828.0,
+   "total_market_value_m": 3826.187,
    "avg_coupon": 1.3778218196216716,
-   "avg_years_to_final": 9.211144541447593,
+   "avg_years_to_final": 9.191979585937668,
    "final_redemption_by_year": {
     "2026": 218420448,
     "2031": 2115624000,

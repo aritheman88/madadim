@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "ביג",
    "capital_pct": 21.63,
    "voting_pct": 21.63,
-   "market_cap_m": 4091.6,
+   "market_cap_m": 4046.8,
    "as_of": "2020-07-09"
   },
   {
@@ -534,7 +534,7 @@
    "security": "ביג",
    "capital_pct": 11.42,
    "voting_pct": 11.42,
-   "market_cap_m": 2160.7,
+   "market_cap_m": 2137.0,
    "as_of": "2007-01-11"
   },
   {
@@ -542,7 +542,7 @@
    "security": "ביג",
    "capital_pct": 8.47,
    "voting_pct": 8.47,
-   "market_cap_m": 1602.4,
+   "market_cap_m": 1584.9,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "ביג",
    "capital_pct": 7.64,
    "voting_pct": 7.64,
-   "market_cap_m": 1445.8,
+   "market_cap_m": 1429.9,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "ביג",
    "capital_pct": 3.41,
    "voting_pct": 3.41,
-   "market_cap_m": 645.1,
+   "market_cap_m": 638.0,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "ביג",
    "capital_pct": 1.67,
    "voting_pct": 1.67,
-   "market_cap_m": 316.1,
+   "market_cap_m": 312.6,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "ביג",
    "capital_pct": 1.38,
    "voting_pct": 1.38,
-   "market_cap_m": 260.1,
+   "market_cap_m": 257.3,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "ביג",
    "capital_pct": 1.08,
    "voting_pct": 1.08,
-   "market_cap_m": 204.8,
+   "market_cap_m": 202.5,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "ביג",
    "capital_pct": 0.47,
    "voting_pct": 0.47,
-   "market_cap_m": 88.3,
+   "market_cap_m": 87.3,
    "as_of": "2026-01-05"
   },
   {
@@ -598,7 +598,7 @@
    "security": "ביג",
    "capital_pct": 0.31,
    "voting_pct": 0.31,
-   "market_cap_m": 58.8,
+   "market_cap_m": 58.1,
    "as_of": "2026-08-06"
   },
   {
@@ -606,7 +606,7 @@
    "security": "ביג",
    "capital_pct": 0.2,
    "voting_pct": 0.2,
-   "market_cap_m": 37.2,
+   "market_cap_m": 36.8,
    "as_of": "2026-08-06"
   },
   {
@@ -614,7 +614,7 @@
    "security": "ביג",
    "capital_pct": 0.16,
    "voting_pct": 0.16,
-   "market_cap_m": 29.9,
+   "market_cap_m": 29.5,
    "as_of": "2026-09-30"
   },
   {
@@ -622,7 +622,7 @@
    "security": "ביג",
    "capital_pct": 0.06,
    "voting_pct": 0.06,
-   "market_cap_m": 10.4,
+   "market_cap_m": 10.3,
    "as_of": "2026-09-30"
   },
   {
@@ -630,7 +630,7 @@
    "security": "ביג",
    "capital_pct": 0.03,
    "voting_pct": 0.03,
-   "market_cap_m": 5.6,
+   "market_cap_m": 5.5,
    "as_of": "2026-09-30"
   },
   {
@@ -1108,7 +1108,7 @@
   }
  ],
  "board_as_of": "2026-11-24",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -1118,12 +1118,12 @@
     "name": "ביג אגח ט",
     "type": "אג\"ח",
     "par": 168375835,
-    "market_value_m": 204.5,
-    "price": 0.0,
+    "market_value_m": 204.509,
+    "price": 121.46,
     "coupon": 1.95,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2026-12-20",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1151117,
@@ -1132,12 +1132,26 @@
     "name": "ביג אגח יא",
     "type": "אג\"ח",
     "par": 467097750,
-    "market_value_m": 557.3,
-    "price": 0.0,
+    "market_value_m": 557.294,
+    "price": 119.31,
     "coupon": 1.82,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-10-20",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
+   },
+   {
+    "id": 1251107,
+    "isin": "IL0012511072",
+    "symbol": "ביג.נ6",
+    "name": "ביג מסחרי 6",
+    "type": "נייר ערך מסחרי",
+    "par": 300000000,
+    "market_value_m": 300.0,
+    "price": 1000.0,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2027-12-09",
+    "price_date": "2026-12-11"
    },
    {
     "id": 1156231,
@@ -1146,12 +1160,12 @@
     "name": "ביג אגח יב",
     "type": "אג\"ח",
     "par": 571225407,
-    "market_value_m": 692.4,
-    "price": 0.0,
+    "market_value_m": 691.411,
+    "price": 121.04,
     "coupon": 3.35,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-02-25",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1168442,
@@ -1160,12 +1174,12 @@
     "name": "ביג אגח טז",
     "type": "אג\"ח",
     "par": 148960000,
-    "market_value_m": 174.6,
-    "price": 0.0,
+    "market_value_m": 174.134,
+    "price": 116.9,
     "coupon": 0.69,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-08-28",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1168459,
@@ -1174,12 +1188,12 @@
     "name": "ביג אגח יז",
     "type": "אג\"ח",
     "par": 167200000,
-    "market_value_m": 195.8,
-    "price": 0.0,
+    "market_value_m": 196.042,
+    "price": 117.25,
     "coupon": 0.69,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-08-28",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1159516,
@@ -1188,12 +1202,12 @@
     "name": "ביג אגח יג",
     "type": "אג\"ח",
     "par": 523376732,
-    "market_value_m": 606.2,
-    "price": 0.0,
+    "market_value_m": 604.971,
+    "price": 115.59,
     "coupon": 0.78,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-03-25",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1181007,
@@ -1202,12 +1216,12 @@
     "name": "ביג אגח יט",
     "type": "אג\"ח",
     "par": 303927272,
-    "market_value_m": 289.2,
-    "price": 0.0,
+    "market_value_m": 289.217,
+    "price": 95.16,
     "coupon": 2.09,
     "linkage": "לא צמוד",
     "redemption": "2029-10-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1224948,
@@ -1216,12 +1230,12 @@
     "name": "ביג אגח כב",
     "type": "אג\"ח",
     "par": 235000000,
-    "market_value_m": 242.9,
-    "price": 0.0,
+    "market_value_m": 242.332,
+    "price": 103.12,
     "coupon": 2.74,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-12-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1162221,
@@ -1230,12 +1244,12 @@
     "name": "ביג אגח טו",
     "type": "אג\"ח",
     "par": 688571520,
-    "market_value_m": 797.9,
-    "price": 0.0,
+    "market_value_m": 798.261,
+    "price": 115.93,
     "coupon": 1.17,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-01-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1202217,
@@ -1244,12 +1258,12 @@
     "name": "ביג אגח כא",
     "type": "אג\"ח",
     "par": 536000000,
-    "market_value_m": 584.3,
-    "price": 0.0,
+    "market_value_m": 583.007,
+    "price": 108.77,
     "coupon": 2.6,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-07-03",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1224955,
@@ -1258,12 +1272,12 @@
     "name": "ביג אגח כג",
     "type": "אג\"ח",
     "par": 343000000,
-    "market_value_m": 357.0,
-    "price": 0.0,
+    "market_value_m": 356.754,
+    "price": 104.01,
     "coupon": 2.78,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-01-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1174226,
@@ -1272,12 +1286,12 @@
     "name": "ביג אגח יח",
     "type": "אג\"ח",
     "par": 968750001,
-    "market_value_m": 1120.6,
-    "price": 0.0,
+    "market_value_m": 1118.809,
+    "price": 115.49,
     "coupon": 1.33,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-03-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1236181,
@@ -1286,12 +1300,12 @@
     "name": "ביג אגח כה",
     "type": "אג\"ח",
     "par": 1000000000,
-    "market_value_m": 1000.3,
-    "price": 0.0,
+    "market_value_m": 995.1,
+    "price": 99.51,
     "coupon": 2.37,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-11-21",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1186188,
@@ -1300,12 +1314,12 @@
     "name": "ביג אגח כ",
     "type": "אג\"ח",
     "par": 895522950,
-    "market_value_m": 994.1,
-    "price": 0.0,
+    "market_value_m": 993.314,
+    "price": 110.92,
     "coupon": 1.87,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2033-05-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1227032,
@@ -1314,12 +1328,12 @@
     "name": "ביג אגח כד",
     "type": "אג\"ח",
     "par": 1081374000,
-    "market_value_m": 1127.7,
-    "price": 0.0,
+    "market_value_m": 1124.845,
+    "price": 104.02,
     "coupon": 3.06,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2034-08-10",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1201490,
@@ -1337,14 +1351,14 @@
    }
   ],
   "summary": {
-   "count": 16,
-   "total_par": 8248381467,
-   "total_market_value_m": 8944.8,
+   "count": 17,
+   "total_par": 8548381467,
+   "total_market_value_m": 9230.0,
    "avg_coupon": 2.0735484924731074,
-   "avg_years_to_final": 4.212292425045069,
+   "avg_years_to_final": 4.078649578242411,
    "final_redemption_by_year": {
     "2026": 168375835,
-    "2027": 467097750,
+    "2027": 767097750,
     "2028": 887385407,
     "2029": 1062304004,
     "2030": 1224571520,
@@ -1358,6 +1372,10 @@
    {
     "date": "2026-12-01",
     "total_par": 8248381467
+   },
+   {
+    "date": "2026-12-13",
+    "total_par": 8548381467
    }
   ]
  }

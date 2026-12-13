@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "ניו-מד אנרג יהש",
    "capital_pct": 54.09,
    "voting_pct": 54.09,
-   "market_cap_m": 11110.8,
+   "market_cap_m": 11079.0,
    "as_of": "2020-03-27"
   },
   {
@@ -534,7 +534,7 @@
    "security": "ניו-מד אנרג יהש",
    "capital_pct": 5.47,
    "voting_pct": 5.47,
-   "market_cap_m": 1123.3,
+   "market_cap_m": 1120.1,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "ניו-מד אנרג יהש",
    "capital_pct": 1.39,
    "voting_pct": 1.39,
-   "market_cap_m": 285.5,
+   "market_cap_m": 284.7,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "ניו-מד אנרג יהש",
    "capital_pct": 0.96,
    "voting_pct": 0.96,
-   "market_cap_m": 197.7,
+   "market_cap_m": 197.1,
    "as_of": "2017-05-19"
   },
   {
@@ -560,6 +560,14 @@
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
    "as_of": "2026-06-28"
+  },
+  {
+   "name": "קוינט יעקב",
+   "security": "ניו-מד אפ עובד",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-12-08"
   },
   {
    "name": "הראל-נוסטרו",
@@ -602,7 +610,14 @@
    ],
    "financial_expert": false,
    "audit_committee": false,
-   "holdings": []
+   "holdings": [
+    {
+     "security": "ניו-מד אפ עובד",
+     "balance": 561657.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-12-08"
+    }
+   ]
   },
   {
    "name": "ניב סרנה",
@@ -809,7 +824,7 @@
   }
  ],
  "board_as_of": "2026-11-01",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -819,20 +834,20 @@
     "name": "ניו-מד אנ אגח ב",
     "type": "אג\"ח",
     "par": 2201596000,
-    "market_value_m": 2198.3,
-    "price": 0.0,
+    "market_value_m": 2200.055,
+    "price": 99.93,
     "coupon": 4.54,
     "linkage": "לא צמוד",
     "redemption": "2034-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 2201596000,
-   "total_market_value_m": 2198.3,
+   "total_market_value_m": 2200.055,
    "avg_coupon": 4.54,
-   "avg_years_to_final": 8.068446269678303,
+   "avg_years_to_final": 8.049281314168377,
    "final_redemption_by_year": {
     "2034": 2201596000
    }

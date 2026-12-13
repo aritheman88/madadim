@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -623,7 +623,7 @@
   }
  ],
  "board_as_of": "2026-02-11",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -633,12 +633,12 @@
     "name": "סילברסטין אגח ב",
     "type": "אג\"ח",
     "par": 630650050,
-    "market_value_m": 637.6,
-    "price": 0.0,
+    "market_value_m": 636.326,
+    "price": 100.9,
     "coupon": 3.49,
     "linkage": "לא צמוד",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1211648,
@@ -647,20 +647,20 @@
     "name": "סילברסטין אגח ג",
     "type": "אג\"ח",
     "par": 565000000,
-    "market_value_m": 591.2,
-    "price": 0.0,
+    "market_value_m": 598.166,
+    "price": 105.87,
     "coupon": 6.74,
     "linkage": "לא צמוד",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 1195650050,
-   "total_market_value_m": 1228.8000000000002,
+   "total_market_value_m": 1234.4920000000002,
    "avg_coupon": 5.0257754553684,
-   "avg_years_to_final": 2.4857241291707606,
+   "avg_years_to_final": 2.466559173660836,
    "final_redemption_by_year": {
     "2027": 630650050,
     "2030": 565000000

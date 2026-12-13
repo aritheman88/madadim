@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "עמיעד",
    "capital_pct": 42.7,
    "voting_pct": 42.7,
-   "market_cap_m": 104.0,
+   "market_cap_m": 103.1,
    "as_of": "2021-08-23"
   },
   {
@@ -534,7 +534,7 @@
    "security": "עמיעד",
    "capital_pct": 30.38,
    "voting_pct": 30.38,
-   "market_cap_m": 74.0,
+   "market_cap_m": 73.4,
    "as_of": "2021-08-23"
   },
   {
@@ -542,7 +542,7 @@
    "security": "עמיעד",
    "capital_pct": 13.54,
    "voting_pct": 13.54,
-   "market_cap_m": 33.0,
+   "market_cap_m": 32.7,
    "as_of": "2026-09-30"
   },
   {
@@ -704,7 +704,14 @@
    ],
    "financial_expert": null,
    "audit_committee": null,
-   "holdings": []
+   "holdings": [
+    {
+     "security": "עמיעד 08/21",
+     "balance": 40000.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-12-06"
+    }
+   ]
   },
   {
    "name": "טל ברוד",
@@ -749,6 +756,6 @@
   }
  ],
  "board_as_of": "2026-11-25",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": null
 }

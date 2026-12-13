@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -664,7 +664,7 @@
   }
  ],
  "board_as_of": "2023-12-31",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -674,12 +674,12 @@
     "name": "קרדן אןוי אגח א",
     "type": "אג\"ח",
     "par": 86538656,
-    "market_value_m": 3.4,
-    "price": 0.0,
+    "market_value_m": 2.795,
+    "price": 3.23,
     "coupon": 6.8,
     "linkage": "מדד המחירים לצרכן",
-    "redemption": "2026-12-31",
-    "price_date": "2026-12-04"
+    "redemption": "2028-12-31",
+    "price_date": "2026-12-11"
    },
    {
     "id": 1113034,
@@ -688,27 +688,31 @@
     "name": "קרדן אןוי אגח ב",
     "type": "אג\"ח",
     "par": 454145280,
-    "market_value_m": 77.2,
-    "price": 0.0,
+    "market_value_m": 74.934,
+    "price": 16.5,
     "coupon": 6.8,
     "linkage": "מדד המחירים לצרכן",
-    "redemption": "2026-12-31",
-    "price_date": "2026-12-04"
+    "redemption": "2028-12-31",
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 540683936,
-   "total_market_value_m": 80.60000000000001,
+   "total_market_value_m": 77.729,
    "avg_coupon": 6.800000000000001,
-   "avg_years_to_final": 0.06844626967830253,
+   "avg_years_to_final": 2.0506502395619437,
    "final_redemption_by_year": {
-    "2026": 540683936
+    "2028": 540683936
    }
   },
   "history": [
    {
     "date": "2026-12-01",
+    "total_par": 540683936
+   },
+   {
+    "date": "2026-12-13",
     "total_par": 540683936
    }
   ]

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -524,25 +524,25 @@
   {
    "name": "שטראוס אחזקות",
    "security": "שטראוס",
-   "capital_pct": 47.71,
-   "voting_pct": 47.71,
-   "market_cap_m": 6361.0,
+   "capital_pct": 47.74,
+   "voting_pct": 47.74,
+   "market_cap_m": 6668.7,
    "as_of": "2026-01-27"
   },
   {
    "name": "מגדל-משתתפות",
    "security": "שטראוס",
-   "capital_pct": 6.7,
-   "voting_pct": 6.7,
-   "market_cap_m": 893.6,
+   "capital_pct": 6.71,
+   "voting_pct": 6.71,
+   "market_cap_m": 936.8,
    "as_of": "2026-09-30"
   },
   {
    "name": "כלל ביטוח-ק.גמל",
    "security": "שטראוס",
-   "capital_pct": 5.81,
-   "voting_pct": 5.81,
-   "market_cap_m": 775.0,
+   "capital_pct": 5.82,
+   "voting_pct": 5.82,
+   "market_cap_m": 812.5,
    "as_of": "2026-03-31"
   },
   {
@@ -550,7 +550,7 @@
    "security": "שטראוס",
    "capital_pct": 4.97,
    "voting_pct": 4.97,
-   "market_cap_m": 661.9,
+   "market_cap_m": 693.9,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "שטראוס",
    "capital_pct": 3.94,
    "voting_pct": 3.94,
-   "market_cap_m": 524.6,
+   "market_cap_m": 550.0,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "שטראוס",
    "capital_pct": 1.69,
    "voting_pct": 1.69,
-   "market_cap_m": 225.3,
+   "market_cap_m": 236.2,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "שטראוס",
    "capital_pct": 0.85,
    "voting_pct": 0.85,
-   "market_cap_m": 113.0,
+   "market_cap_m": 118.5,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "שטראוס",
    "capital_pct": 0.83,
    "voting_pct": 0.83,
-   "market_cap_m": 111.0,
+   "market_cap_m": 116.3,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "שטראוס",
    "capital_pct": 0.05,
    "voting_pct": 0.05,
-   "market_cap_m": 7.2,
+   "market_cap_m": 7.6,
    "as_of": "2026-09-30"
   },
   {
@@ -598,7 +598,7 @@
    "security": "שטראוס",
    "capital_pct": 0.04,
    "voting_pct": 0.04,
-   "market_cap_m": 4.7,
+   "market_cap_m": 5.0,
    "as_of": "2026-09-30"
   },
   {
@@ -623,7 +623,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-10"
   },
   {
    "name": "באב\"ד שי",
@@ -903,7 +903,7 @@
   }
  ],
  "board_as_of": "2026-04-30",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -913,12 +913,12 @@
     "name": "שטראוס אגח ה",
     "type": "אג\"ח",
     "par": 120622400,
-    "market_value_m": 121.5,
-    "price": 0.0,
+    "market_value_m": 121.624,
+    "price": 100.83,
     "coupon": 2.61,
     "linkage": "לא צמוד",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 7460421,
@@ -927,20 +927,20 @@
     "name": "שטראוס אגח ו",
     "type": "אג\"ח",
     "par": 2037518599,
-    "market_value_m": 1814.8,
-    "price": 0.0,
+    "market_value_m": 1816.448,
+    "price": 89.15,
     "coupon": 1.9,
     "linkage": "לא צמוד",
     "redemption": "2037-06-30",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 2158140999,
-   "total_market_value_m": 1936.3,
+   "total_market_value_m": 1938.0720000000001,
    "avg_coupon": 1.939683182905882,
-   "avg_years_to_final": 10.006371606732076,
+   "avg_years_to_final": 9.987206651222152,
    "final_redemption_by_year": {
     "2027": 120622400,
     "2037": 2037518599

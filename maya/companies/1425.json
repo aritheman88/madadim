@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "אוריין",
    "capital_pct": 56.09,
    "voting_pct": 56.09,
-   "market_cap_m": 254.9,
+   "market_cap_m": 256.5,
    "as_of": "2026-08-25"
   },
   {
@@ -534,7 +534,7 @@
    "security": "אוריין",
    "capital_pct": 10.66,
    "voting_pct": 10.66,
-   "market_cap_m": 48.4,
+   "market_cap_m": 48.7,
    "as_of": "2020-12-31"
   },
   {
@@ -542,7 +542,7 @@
    "security": "אוריין",
    "capital_pct": 7.36,
    "voting_pct": 7.36,
-   "market_cap_m": 33.4,
+   "market_cap_m": 33.6,
    "as_of": "2023-12-31"
   },
   {
@@ -775,7 +775,7 @@
   }
  ],
  "board_as_of": "2026-05-19",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -785,12 +785,12 @@
     "name": "אוריין אגח ב",
     "type": "אג\"ח",
     "par": 21813750,
-    "market_value_m": 22.2,
-    "price": 0.0,
+    "market_value_m": 22.25,
+    "price": 102.0,
     "coupon": 3.25,
     "linkage": "לא צמוד",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    },
    {
     "id": 1234889,
@@ -799,20 +799,20 @@
     "name": "אוריין אגח ג",
     "type": "אג\"ח",
     "par": 90000000,
-    "market_value_m": 86.6,
-    "price": 0.0,
+    "market_value_m": 86.31,
+    "price": 95.9,
     "coupon": 3.8,
     "linkage": "לא צמוד",
     "redemption": "2032-03-31",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 111813750,
-   "total_market_value_m": 108.8,
+   "total_market_value_m": 108.56,
    "avg_coupon": 3.6927004728845962,
-   "avg_years_to_final": 4.292983916469519,
+   "avg_years_to_final": 4.273818960959595,
    "final_redemption_by_year": {
     "2026": 21813750,
     "2032": 90000000

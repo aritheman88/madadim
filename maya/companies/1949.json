@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -524,9 +524,9 @@
   {
    "name": "דלתות(08)",
    "security": "רב בריח",
-   "capital_pct": 48.32,
-   "voting_pct": 48.32,
-   "market_cap_m": 302.6,
+   "capital_pct": 48.28,
+   "voting_pct": 48.28,
+   "market_cap_m": 302.0,
    "as_of": "2026-12-01"
   },
   {
@@ -534,15 +534,15 @@
    "security": "רב בריח",
    "capital_pct": 9.13,
    "voting_pct": 9.13,
-   "market_cap_m": 57.2,
+   "market_cap_m": 57.1,
    "as_of": "2025-09-30"
   },
   {
    "name": "מור ק.גמל",
    "security": "רב בריח",
-   "capital_pct": 8.83,
-   "voting_pct": 8.83,
-   "market_cap_m": 55.3,
+   "capital_pct": 8.82,
+   "voting_pct": 8.82,
+   "market_cap_m": 55.2,
    "as_of": "2025-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "רב בריח",
    "capital_pct": 5.19,
    "voting_pct": 5.19,
-   "market_cap_m": 32.5,
+   "market_cap_m": 32.4,
    "as_of": "2026-12-01"
   },
   {
@@ -558,7 +558,7 @@
    "security": "רב בריח",
    "capital_pct": 2.48,
    "voting_pct": 2.48,
-   "market_cap_m": 15.5,
+   "market_cap_m": 15.4,
    "as_of": "2026-09-30"
   },
   {
@@ -1092,7 +1092,7 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -1101,23 +1101,23 @@
     "symbol": "בריח.ה1",
     "name": "רב בריח אג א",
     "type": "אג\"ח להמרה",
-    "par": 41060856,
-    "market_value_m": 65.5,
-    "price": 0.0,
+    "par": 40730968,
+    "market_value_m": 65.17,
+    "price": 160.0,
     "coupon": 5.5,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 41060856,
-   "total_market_value_m": 65.5,
+   "total_par": 40730968,
+   "total_market_value_m": 65.17,
    "avg_coupon": 5.5,
-   "avg_years_to_final": 2.568104038329911,
+   "avg_years_to_final": 2.5489390828199863,
    "final_redemption_by_year": {
-    "2029": 41060856
+    "2029": 40730968
    }
   },
   "history": [
@@ -1128,6 +1128,10 @@
    {
     "date": "2026-12-06",
     "total_par": 41060856
+   },
+   {
+    "date": "2026-12-13",
+    "total_par": 40730968
    }
   ]
  }

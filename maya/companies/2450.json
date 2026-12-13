@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-06"
+  "built": "2026-12-13"
  },
  "metrics": {
   "total_assets": {
@@ -524,17 +524,17 @@
   {
    "name": "דהבני ארז",
    "security": "בלדי",
-   "capital_pct": 76.8,
-   "voting_pct": 76.8,
-   "market_cap_m": 1791.3,
+   "capital_pct": 76.74,
+   "voting_pct": 76.74,
+   "market_cap_m": 1786.2,
    "as_of": "2025-01-28"
   },
   {
    "name": "מור ק.גמל",
    "security": "בלדי",
-   "capital_pct": 7.04,
-   "voting_pct": 7.04,
-   "market_cap_m": 164.1,
+   "capital_pct": 7.03,
+   "voting_pct": 7.03,
+   "market_cap_m": 163.6,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "בלדי",
    "capital_pct": 1.95,
    "voting_pct": 1.95,
-   "market_cap_m": 45.5,
+   "market_cap_m": 45.4,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "בלדי       אפ 1",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
-   "market_cap_m": 12.3,
+   "market_cap_m": 12.8,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "בלדי       אפ 1",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
-   "market_cap_m": 19.8,
+   "market_cap_m": 20.7,
    "as_of": "2025-01-29"
   }
  ],
@@ -590,7 +590,7 @@
     {
      "security": "בלדי",
      "balance": 30000000.0,
-     "capital_pct": 76.8,
+     "capital_pct": 76.74,
      "as_of": "2025-01-28"
     }
    ]
@@ -706,7 +706,7 @@
   }
  ],
  "board_as_of": "2025-01-01",
- "parties_as_of": "2026-12-04",
+ "parties_as_of": "2026-12-11",
  "bonds": {
   "series": [
    {
@@ -716,20 +716,20 @@
     "name": "בלדי אגח 1",
     "type": "אג\"ח",
     "par": 300000000,
-    "market_value_m": 331.3,
-    "price": 0.0,
+    "market_value_m": 329.97,
+    "price": 109.99,
     "coupon": 4.25,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-01-01",
-    "price_date": "2026-12-04"
+    "price_date": "2026-12-11"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 300000000,
-   "total_market_value_m": 331.3,
+   "total_market_value_m": 329.97,
    "avg_coupon": 4.25,
-   "avg_years_to_final": 3.0718685831622174,
+   "avg_years_to_final": 3.052703627652293,
    "final_redemption_by_year": {
     "2030": 300000000
    }
