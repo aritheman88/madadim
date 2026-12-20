@@ -79,6 +79,8 @@ table.grid td.mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:
 table.grid tr.click{cursor:pointer;}
 table.grid tr.click:hover td{background:#1a1e28;}
 td .sub{display:block;font-size:.68rem;color:var(--muted);margin-top:2px;}
+td .src a{color:var(--accent);text-decoration:none;margin-left:12px;white-space:nowrap;}
+td .src a:hover{text-decoration:underline;}
 .more{display:block;margin:14px auto;}
 
 .cov{border-collapse:collapse;font-size:.7rem;}
@@ -241,7 +243,8 @@ function checkPassword(){
     <div class="side-footer" id="sideFooter">
       המקור: דוחות התקשרויות רבעוניים שפרסמו הגופים במאגר התשובות של היחידה לחופש המידע (gov.il), 2015 ואילך.<br>
       הסכומים: ערך ההזמנה כולל מע"מ כפי שדווח. כל הזמנה נספרת פעם אחת, לפי הדוח האחרון שבו הופיעה. הזמנות במטבע זר לא נכללות בסכומים.<br>
-      ח"פ מוצג לתאגידים בלבד.
+      ח"פ מוצג לתאגידים בלבד.<br>
+      "דוח המקור" מוריד מ-gov.il את הדוח האחרון שבו הופיעה ההזמנה. "חיפוש במינהל הרכש" פותח את הפנייה לפי המספר שדיווח המשרד; המספר לא תמיד מדויק, ואם אין פנייה כזו ייפתח דף החיפוש של האתר.
     </div>
   </div>
 
@@ -314,6 +317,18 @@ let filtered = [], shown = 0, sortKey = 't';
 let cur = null, curOrders = [], curShown = 0, curFiltered = [];
 const PAGE = 200;
 const shardCache = new Map();
+let FILES = null;      // report files on gov.il, loaded with the first supplier opened
+async function loadFiles(){
+  if(FILES) return;
+  try{
+    const r = await fetch('data/files.json');
+    if(r.ok) FILES = await r.json();
+  } catch(e){}         // without it the orders still show, only without source links
+}
+const reportUrl = o => FILES && o[14] != null && FILES.files[o[14]] ? FILES.base + FILES.files[o[14]] : '';
+// Publication numbers of the government procurement site: 4000xxxxxx, and 6 digits before
+// about 2020. Other references (internal tender numbers, 8000xxxxxx) have no page there.
+const tenderUrl = o => /^(4000\d{6}|\d{6})$/.test(String(o[11]).trim()) ? 'https://mr.gov.il/ilgstorefront/he/p/' + String(o[11]).trim() : '';
 
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const norm = s => String(s).replace(/בע"מ|בע״מ|בעמ/g,' ').replace(/["'״׳.,()\-–_/\\]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
@@ -500,7 +515,7 @@ async function openSupplier(i){
   document.getElementById('dMore').style.display = 'none';
   document.getElementById('drawer').classList.add('show');
   try{
-    const orders = await loadOrders(i);
+    const [orders] = await Promise.all([loadOrders(i), loadFiles()]);
     if(cur !== i) return;
     curOrders = orders || [];
     renderOrders();
@@ -511,7 +526,7 @@ async function openSupplier(i){
 function closeDrawer(){ document.getElementById('drawer').classList.remove('show'); cur = null; }
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closeDrawer(); });
 
-// order columns: body, year, report, created, valid_until, purpose, value, currency, invoiced, method, exemption, tender_ref, order_number, unit
+// order columns: body, year, report, created, valid_until, purpose, value, currency, invoiced, method, exemption, tender_ref, order_number, unit, file
 function renderOrders(more){
   if(!more){
     const f = getFilter();
@@ -525,9 +540,13 @@ function renderOrders(more){
     const m = o[9] == null ? '' : META.methods[o[9]];
     const isEx = /פטור/.test(m);
     const detail = [o[10] && `סיבת פטור: ${o[10]}`, o[11] && `מכרז/פנייה: ${o[11]}`, o[12] && `הזמנה ${o[12]}`].filter(Boolean).join(' · ');
+    const ru = reportUrl(o), tu = tenderUrl(o);
+    const links = ru || tu ? '<span class="sub src">' +
+      (ru ? `<a href="${esc(ru)}" target="_blank" rel="noopener noreferrer" title="הורדת קובץ הדוח המקורי מ-gov.il (דוח ${esc(o[2])})">⬇ דוח המקור</a>` : '') +
+      (tu ? `<a href="${esc(tu)}" target="_blank" rel="noopener noreferrer" title="פנייה ${esc(String(o[11]).trim())} באתר מינהל הרכש, לפי המספר שדווח">↗ חיפוש במינהל הרכש</a>` : '') + '</span>' : '';
     return `<tr><td class="mono">${fmtD(o[3])}</td>` +
       `<td style="font-size:.74rem">${esc(META.bodies[o[0]].name)}${o[13] ? `<span class="sub">${esc(o[13])}</span>` : ''}</td>` +
-      `<td class="purpose">${esc(o[5])}${detail ? `<span class="sub">${esc(detail)}</span>` : ''}</td>` +
+      `<td class="purpose">${esc(o[5])}${detail ? `<span class="sub">${esc(detail)}</span>` : ''}${links}</td>` +
       `<td class="num">${fmtN(o[6])}${o[7] ? ' ' + esc(o[7]) : ''}</td><td class="num hide-m">${fmtN(o[8])}</td>` +
       `<td>${m ? `<span class="tag ${isEx ? 'ex' : /מכרז/.test(m) ? 'td' : ''}">${esc(m)}</span>` : ''}</td>` +
       `<td class="mono hide-m">${fmtD(o[4])}</td><td class="mono hide-m">${esc(o[2])}</td></tr>`;
@@ -586,6 +605,7 @@ function downloadOrders(){
     'תאריך יצירה': o[3], 'בתוקף עד': o[4], 'מטרת ההתקשרות': o[5], 'ערך ההזמנה': o[6], 'מטבע': o[7] || 'ILS',
     'חשבוניות מצטבר': o[8], 'אופן רכישה': o[9] == null ? '' : META.methods[o[9]], 'סיבת פטור': o[10],
     'מכרז/פנייה': o[11], 'מספר הזמנה': o[12], 'דוח אחרון': o[2],
+    'קובץ הדוח': reportUrl(o), 'פנייה במינהל הרכש': tenderUrl(o),
   }));
   const wb = XLSX.utils.book_new();
   const ws = XLSX.utils.json_to_sheet(rows);

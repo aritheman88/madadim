@@ -438,7 +438,7 @@ pipeline has an MCP server (`pipelines/laws/server.py`) that lets Claude researc
 Searchable list of the external suppliers of 84 ministries, authorities and government hospitals,
 from the quarterly FOI contracts reports (דו"ח התקשרויות), 2015 on. Behind the `Lamas` gate.
 
-- Data is built in the lobbybot repo (`hitkashruyot/`, branch `hitkashruyot`): `build_db.py` makes a
+- Data is built in the lobbybot repo (`hitkashruyot/`): `build_db.py` makes a
   local SQLite DB from the reports, `export_site.py` writes `hitkashruyot/data/` here. It is not
   part of `refresh_all.py`; refresh by hand after new quarterly reports, then commit and push.
 - `data/meta.json`: bodies, procurement methods, coverage matrix (body x quarter).
@@ -448,4 +448,6 @@ from the quarterly FOI contracts reports (דו"ח התקשרויות), 2015 on. 
   than 1,500 orders have `data/orders/s<i>.json` (flag `1` in the 6th column of their row).
   Loaded only when a supplier is opened. The whole `orders/` folder is ~240 MB raw.
 - Totals count each order once (its latest report), ILS only; the year is the order's creation year.
-
+- Each order links to its source report on gov.il (`data/files.json`) and, when the reported tender
+  reference is a publication number (4000xxxxxx or 6 digits), to that page on mr.gov.il. The number is
+  as the ministry reported it; one that doesn't exist opens the site's search page.
