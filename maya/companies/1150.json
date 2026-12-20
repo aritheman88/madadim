@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -1020,7 +1020,7 @@
   }
  ],
  "board_as_of": "2026-09-29",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -1030,12 +1030,12 @@
     "name": "מקורות אגח 10",
     "type": "אג\"ח",
     "par": 428201200,
-    "market_value_m": 499.754,
-    "price": 116.71,
+    "market_value_m": 500.31,
+    "price": 116.84,
     "coupon": 0.1,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1100908,
@@ -1043,13 +1043,13 @@
     "symbol": "מקר.ק6רמ",
     "name": "מקורות אגח 6-רמ",
     "type": "אג\"ח",
-    "par": 1270239830,
-    "market_value_m": 2097.801,
+    "par": 1154763660,
+    "market_value_m": 1907.092,
     "price": 165.15,
     "coupon": 4.9,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2036-12-25",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1124346,
@@ -1063,7 +1063,7 @@
     "coupon": 4.1,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2048-07-14",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1158476,
@@ -1071,32 +1071,36 @@
     "symbol": "מקר.ק11",
     "name": "מקורות אגח 11",
     "type": "אג\"ח",
-    "par": 8177585835,
-    "market_value_m": 8724.666,
-    "price": 106.69,
+    "par": 8774975835,
+    "market_value_m": 9325.167,
+    "price": 106.27,
     "coupon": 2.07,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2053-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 4,
-   "total_par": 13071556510,
-   "total_market_value_m": 15706.488,
-   "avg_coupon": 2.776736609919609,
-   "avg_years_to_final": 23.208750497542155,
+   "total_par": 13553470340,
+   "total_market_value_m": 16116.836,
+   "avg_coupon": 2.7274958110064373,
+   "avg_years_to_final": 23.47114055793526,
    "final_redemption_by_year": {
     "2027": 428201200,
-    "2036": 1270239830,
+    "2036": 1154763660,
     "2048": 3195529645,
-    "2053": 8177585835
+    "2053": 8774975835
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 13071556510
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 13553470340
    }
   ]
  }

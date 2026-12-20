@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -606,7 +606,7 @@
   }
  ],
  "board_as_of": "2025-11-25",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -616,12 +616,12 @@
     "name": "פאי פלוס אגח א",
     "type": "אג\"ח מובנית",
     "par": 2085520000,
-    "market_value_m": 2284.479,
-    "price": 109.54,
+    "market_value_m": 2284.27,
+    "price": 109.53,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2034-11-14",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1214451,
@@ -630,12 +630,12 @@
     "name": "פאי פלוס אגח ב",
     "type": "אג\"ח מובנית",
     "par": 908000000,
-    "market_value_m": 999.617,
-    "price": 110.09,
+    "market_value_m": 999.708,
+    "price": 110.1,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2034-12-04",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1216183,
@@ -644,12 +644,12 @@
     "name": "פאי פלוס אגח ג",
     "type": "אג\"ח מובנית",
     "par": 944200000,
-    "market_value_m": 1033.71,
-    "price": 109.48,
+    "market_value_m": 1034.654,
+    "price": 109.58,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-01-19",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1218718,
@@ -658,12 +658,12 @@
     "name": "פאי פלוס אגח ד",
     "type": "אג\"ח מובנית",
     "par": 961738000,
-    "market_value_m": 1047.237,
-    "price": 108.89,
+    "market_value_m": 1046.948,
+    "price": 108.86,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-03-05",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1249812,
@@ -672,30 +672,49 @@
     "name": "פאי פלוס אגח ה",
     "type": "אג\"ח מובנית",
     "par": 900000000,
-    "market_value_m": 906.93,
-    "price": 100.77,
+    "market_value_m": 907.47,
+    "price": 100.83,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2036-11-12",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
+   },
+   {
+    "id": 1251263,
+    "isin": "IL0012512633",
+    "symbol": "פלוס.ק6",
+    "name": "פאי פלוס אגח ו",
+    "type": "אג\"ח מובנית",
+    "par": 1023000000,
+    "market_value_m": 1024.023,
+    "price": 100.1,
+    "coupon": null,
+    "linkage": "לא צמוד",
+    "redemption": "2041-12-15",
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
-   "count": 5,
-   "total_par": 5799458000,
-   "total_market_value_m": 6271.973,
+   "count": 6,
+   "total_par": 6822458000,
+   "total_market_value_m": 7297.073,
    "avg_coupon": null,
-   "avg_years_to_final": 8.318727811895794,
+   "avg_years_to_final": 9.302316306312552,
    "final_redemption_by_year": {
     "2034": 2993520000,
     "2035": 1905938000,
-    "2036": 900000000
+    "2036": 900000000,
+    "2041": 1023000000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 5799458000
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 6822458000
    }
   ]
  }

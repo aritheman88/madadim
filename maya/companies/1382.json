@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -702,7 +702,7 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -712,12 +712,12 @@
     "name": "אלבר אגח יח",
     "type": "אג\"ח",
     "par": 41736524,
-    "market_value_m": 41.933,
-    "price": 100.47,
+    "market_value_m": 41.949,
+    "price": 100.51,
     "coupon": 3.25,
     "linkage": "לא צמוד",
     "redemption": "2027-01-13",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1158732,
@@ -726,12 +726,12 @@
     "name": "אלבר אגח יז",
     "type": "אג\"ח",
     "par": 56724722,
-    "market_value_m": 66.861,
-    "price": 117.87,
+    "market_value_m": 66.799,
+    "price": 117.76,
     "coupon": 1.85,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-01-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1191824,
@@ -740,12 +740,12 @@
     "name": "אלבר אגח יט",
     "type": "אג\"ח",
     "par": 329118765,
-    "market_value_m": 366.902,
-    "price": 111.48,
+    "market_value_m": 366.342,
+    "price": 111.31,
     "coupon": 3.2,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-05-15",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1191832,
@@ -753,13 +753,13 @@
     "symbol": "אלבר.ק20",
     "name": "אלבר אגח כ",
     "type": "אג\"ח",
-    "par": 659548174,
-    "market_value_m": 676.762,
-    "price": 102.61,
+    "par": 565327006,
+    "market_value_m": 573.637,
+    "price": 101.47,
     "coupon": 5.7,
     "linkage": "לא צמוד",
     "redemption": "2028-06-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1216027,
@@ -768,12 +768,12 @@
     "name": "אלבר אגח כא",
     "type": "אג\"ח",
     "par": 814995601,
-    "market_value_m": 850.611,
-    "price": 104.37,
+    "market_value_m": 850.448,
+    "price": 104.35,
     "coupon": 3.15,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-10-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1216035,
@@ -782,12 +782,12 @@
     "name": "אלבר אגח כב",
     "type": "אג\"ח",
     "par": 1222493943,
-    "market_value_m": 1251.467,
-    "price": 102.37,
+    "market_value_m": 1253.301,
+    "price": 102.52,
     "coupon": 5.45,
     "linkage": "לא צמוד",
     "redemption": "2032-10-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1207943,
@@ -806,13 +806,13 @@
   ],
   "summary": {
    "count": 7,
-   "total_par": 3394617729,
-   "total_market_value_m": 3254.536,
-   "avg_coupon": 4.571124678208596,
-   "avg_years_to_final": 4.290376834718883,
+   "total_par": 3300396561,
+   "total_market_value_m": 3152.4759999999997,
+   "avg_coupon": 4.536025657600395,
+   "avg_years_to_final": 4.357363829734872,
    "final_redemption_by_year": {
     "2027": 98461246,
-    "2028": 988666939,
+    "2028": 894445771,
     "2032": 2037489544
    }
   },
@@ -824,6 +824,10 @@
    {
     "date": "2026-12-13",
     "total_par": 3394617729
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 3300396561
    }
   ]
  }

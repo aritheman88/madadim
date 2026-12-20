@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "נאוי",
    "capital_pct": 70.9,
    "voting_pct": 70.9,
-   "market_cap_m": 1152.9,
+   "market_cap_m": 1106.0,
    "as_of": "2025-04-09"
   },
   {
@@ -672,7 +672,7 @@
   }
  ],
  "board_as_of": "2026-12-01",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -687,7 +687,7 @@
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-04-16",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1225648,
@@ -695,13 +695,13 @@
     "symbol": "נאוי.ק7",
     "name": "נאוי אגח ז",
     "type": "אג\"ח",
-    "par": 358778576,
-    "market_value_m": 360.788,
-    "price": 100.56,
+    "par": 357353555,
+    "market_value_m": 358.64,
+    "price": 100.36,
     "coupon": 5.2154,
     "linkage": "לא צמוד",
     "redemption": "2030-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1246354,
@@ -709,13 +709,13 @@
     "symbol": "נאוי.ק8",
     "name": "נאוי אגח ח",
     "type": "אג\"ח",
-    "par": 209761240,
-    "market_value_m": 212.194,
-    "price": 101.16,
+    "par": 209229272,
+    "market_value_m": 212.263,
+    "price": 101.45,
     "coupon": 5.04,
     "linkage": "לא צמוד",
     "redemption": "2031-10-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1225655,
@@ -762,14 +762,14 @@
   ],
   "summary": {
    "count": 6,
-   "total_par": 2022398816,
-   "total_market_value_m": 688.605,
-   "avg_coupon": 5.150686640512086,
-   "avg_years_to_final": 3.400968038652337,
+   "total_par": 2020441827,
+   "total_market_value_m": 686.526,
+   "avg_coupon": 5.150627803314977,
+   "avg_years_to_final": 3.3804047680621307,
    "final_redemption_by_year": {
     "2027": 112759000,
-    "2030": 358778576,
-    "2031": 209761240
+    "2030": 357353555,
+    "2031": 209229272
    }
   },
   "history": [
@@ -780,6 +780,10 @@
    {
     "date": "2026-12-13",
     "total_par": 2022398816
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 2020441827
    }
   ]
  }

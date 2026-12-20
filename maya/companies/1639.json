@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -886,7 +886,7 @@
   }
  ],
  "board_as_of": "2024-07-22",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -896,12 +896,12 @@
     "name": "ג'י.אף.אי אגח ה",
     "type": "אג\"ח",
     "par": 170000000,
-    "market_value_m": 46.478,
-    "price": 27.34,
+    "market_value_m": 42.891,
+    "price": 25.23,
     "coupon": 9.95582,
     "linkage": "לא צמוד",
-    "redemption": "2027-01-01",
-    "price_date": "2026-12-11"
+    "redemption": "2027-02-01",
+    "price_date": "2026-12-18"
    },
    {
     "id": 1218767,
@@ -910,20 +910,20 @@
     "name": "ג'י.אף.אי אגח ו",
     "type": "אג\"ח",
     "par": 91834000,
-    "market_value_m": 20.203,
-    "price": 22.0,
+    "market_value_m": 19.744,
+    "price": 21.5,
     "coupon": 10.0,
     "linkage": "לא צמוד",
     "redemption": "2031-02-28",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 261834000,
-   "total_market_value_m": 66.681,
+   "total_market_value_m": 62.635,
    "avg_coupon": 9.971315413582651,
-   "avg_years_to_final": 1.5106487232739803,
+   "avg_years_to_final": 1.546589191995386,
    "final_redemption_by_year": {
     "2027": 170000000,
     "2031": 91834000
@@ -932,6 +932,10 @@
   "history": [
    {
     "date": "2026-12-01",
+    "total_par": 261834000
+   },
+   {
+    "date": "2026-12-20",
     "total_par": 261834000
    }
   ]

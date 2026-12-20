@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -747,7 +747,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 3580433000.0,
+     "value": 3536190000.0,
      "source": "maya"
     }
    ]
@@ -2605,8 +2605,8 @@
  "data_fixes": [
   "suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit",
   "gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)",
-  "gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (433,386,000, closest to MAYA)",
-  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (217,642,000, closest to MAYA)",
+  "gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-023931 (433,386,000, closest to MAYA)",
+  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-023931 (217,642,000, closest to MAYA)",
   "gross_profit 2025-07-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (118,286,000), skipped suspect filing(s)",
   "gross_profit 2026-01-01..2026-09-30: only suspect filing 2026-01-101239 reports it (3,163,562,000); using MAYA (416,871,000)",
   "operating_profit 2026-01-01..2026-09-30: filing 2026-01-101239 was wrong elsewhere on this metric/filing (174,204,000); using MAYA (242,667,000)",
@@ -2628,7 +2628,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 44.3,
    "voting_pct": 44.3,
-   "market_cap_m": 1174.1,
+   "market_cap_m": 1080.2,
    "as_of": "2026-07-09"
   },
   {
@@ -2636,7 +2636,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 8.62,
    "voting_pct": 8.62,
-   "market_cap_m": 228.3,
+   "market_cap_m": 210.0,
    "as_of": "2026-03-31"
   },
   {
@@ -2644,7 +2644,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 7.3,
    "voting_pct": 7.3,
-   "market_cap_m": 193.4,
+   "market_cap_m": 177.9,
    "as_of": "2026-11-06"
   },
   {
@@ -2652,7 +2652,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 6.38,
    "voting_pct": 6.38,
-   "market_cap_m": 169.1,
+   "market_cap_m": 155.6,
    "as_of": "2023-09-11"
   },
   {
@@ -2660,7 +2660,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 4.08,
    "voting_pct": 4.08,
-   "market_cap_m": 108.0,
+   "market_cap_m": 99.4,
    "as_of": "2026-11-24"
   },
   {
@@ -2668,7 +2668,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 3.73,
    "voting_pct": 3.73,
-   "market_cap_m": 98.7,
+   "market_cap_m": 90.8,
    "as_of": "2026-12-01"
   },
   {
@@ -2676,7 +2676,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 1.69,
    "voting_pct": 1.69,
-   "market_cap_m": 44.6,
+   "market_cap_m": 41.0,
    "as_of": "2026-11-09"
   },
   {
@@ -2684,7 +2684,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 1.51,
    "voting_pct": 1.51,
-   "market_cap_m": 39.9,
+   "market_cap_m": 36.7,
    "as_of": "2026-12-03"
   },
   {
@@ -2692,7 +2692,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 1.4,
    "voting_pct": 1.4,
-   "market_cap_m": 37.1,
+   "market_cap_m": 34.1,
    "as_of": "2026-11-24"
   },
   {
@@ -2700,7 +2700,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 1.03,
    "voting_pct": 1.03,
-   "market_cap_m": 27.3,
+   "market_cap_m": 25.2,
    "as_of": "2026-11-04"
   },
   {
@@ -2708,7 +2708,7 @@
    "security": "מלם-תים טכנו'",
    "capital_pct": 0.25,
    "voting_pct": 0.25,
-   "market_cap_m": 6.6,
+   "market_cap_m": 6.1,
    "as_of": "2026-09-30"
   },
   {
@@ -2837,6 +2837,6 @@
   }
  ],
  "board_as_of": "2026-07-14",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": null
 }

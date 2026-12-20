@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "מהדרין",
    "capital_pct": 61.36,
    "voting_pct": 61.36,
-   "market_cap_m": 453.3,
+   "market_cap_m": 451.1,
    "as_of": "2025-04-23"
   },
   {
@@ -534,7 +534,7 @@
    "security": "מהדרין",
    "capital_pct": 24.42,
    "voting_pct": 24.42,
-   "market_cap_m": 180.3,
+   "market_cap_m": 179.5,
    "as_of": "2024-03-31"
   },
   {
@@ -725,7 +725,7 @@
   }
  ],
  "board_as_of": "2026-11-16",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -735,12 +735,12 @@
     "name": "מהדרין אגח א",
     "type": "אג\"ח",
     "par": 338000000,
-    "market_value_m": 364.837,
-    "price": 107.94,
+    "market_value_m": 364.06,
+    "price": 107.71,
     "coupon": 4.09,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1236413,
@@ -749,20 +749,20 @@
     "name": "מהדרין אגח ב",
     "type": "אג\"ח",
     "par": 253441000,
-    "market_value_m": 253.39,
-    "price": 99.98,
+    "market_value_m": 252.529,
+    "price": 99.64,
     "coupon": 5.25,
     "linkage": "לא צמוד",
     "redemption": "2031-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 591441000,
-   "total_market_value_m": 618.227,
+   "total_market_value_m": 616.5889999999999,
    "avg_coupon": 4.587076732928559,
-   "avg_years_to_final": 3.97373789213558,
+   "avg_years_to_final": 3.954572936625656,
    "final_redemption_by_year": {
     "2030": 338000000,
     "2031": 253441000

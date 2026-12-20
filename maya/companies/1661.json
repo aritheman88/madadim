@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -636,7 +636,7 @@
   }
  ],
  "board_as_of": "2025-11-12",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -646,12 +646,12 @@
     "name": "פתאל אירו אגח ג",
     "type": "אג\"ח",
     "par": 204850366,
-    "market_value_m": 203.519,
-    "price": 99.35,
+    "market_value_m": 203.765,
+    "price": 99.47,
     "coupon": 2.65,
     "linkage": "לא צמוד",
     "redemption": "2027-08-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1198886,
@@ -660,12 +660,12 @@
     "name": "פתאל אירו אגח ה",
     "type": "אג\"ח",
     "par": 416852000,
-    "market_value_m": 441.446,
-    "price": 105.9,
+    "market_value_m": 440.613,
+    "price": 105.7,
     "coupon": 6.37,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1219286,
@@ -674,20 +674,20 @@
     "name": "פתאל אירו אגח ו",
     "type": "אג\"ח",
     "par": 699093000,
-    "market_value_m": 729.224,
-    "price": 104.31,
+    "market_value_m": 728.245,
+    "price": 104.17,
     "coupon": 5.59,
     "linkage": "לא צמוד",
     "redemption": "2034-10-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 1320795366,
-   "total_market_value_m": 1374.189,
+   "total_market_value_m": 1372.623,
    "avg_coupon": 5.380190423760163,
-   "avg_years_to_final": 5.043455298188119,
+   "avg_years_to_final": 5.024290342678196,
    "final_redemption_by_year": {
     "2027": 204850366,
     "2029": 416852000,

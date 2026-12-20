@@ -15,7 +15,7 @@
    "sec",
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -1900,86 +1900,32 @@
    "label_he": "חוב פיננסי (ללא חכירות)",
    "label_en": "Financial debt (excl. leases)",
    "kind": "stock",
-   "unit": "USD",
+   "unit": "ILS",
    "annual": [
-    {
-     "period": "2021",
-     "end": "2021-12-31",
-     "value": 173958000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2022",
-     "end": "2022-12-31",
-     "value": 128436000.0,
-     "source": "sec"
-    },
     {
      "period": "2023",
      "end": "2023-12-31",
-     "value": 434288000.0,
+     "value": 353000000.0,
      "source": "sec"
     },
     {
      "period": "2024",
      "end": "2024-12-31",
-     "value": 483609000.0,
+     "value": 353000000.0,
      "source": "sec"
     }
    ],
    "quarterly": [
     {
-     "period": "2021-Q2",
-     "end": "2021-06-30",
-     "value": 176976000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2021-Q4",
-     "end": "2021-12-31",
-     "value": 173958000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2022-Q2",
-     "end": "2022-06-30",
-     "value": 128581000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2022-Q4",
-     "end": "2022-12-31",
-     "value": 128436000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2023-Q2",
-     "end": "2023-06-30",
-     "value": 157023000.0,
-     "source": "sec"
-    },
-    {
      "period": "2023-Q4",
      "end": "2023-12-31",
-     "value": 434288000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2024-Q2",
-     "end": "2024-06-30",
-     "value": 440502000.0,
+     "value": 353000000.0,
      "source": "sec"
     },
     {
      "period": "2024-Q4",
      "end": "2024-12-31",
-     "value": 483609000.0,
-     "source": "sec"
-    },
-    {
-     "period": "2025-Q2",
-     "end": "2025-06-30",
-     "value": 567857000.0,
+     "value": 353000000.0,
      "source": "sec"
     }
    ],
@@ -2273,7 +2219,7 @@
    "security": "אלומיי",
    "capital_pct": 75.03,
    "voting_pct": 75.03,
-   "market_cap_m": 632.8,
+   "market_cap_m": 636.5,
    "as_of": "2026-07-29"
   },
   {
@@ -2281,7 +2227,7 @@
    "security": "אלומיי",
    "capital_pct": 10.76,
    "voting_pct": 10.76,
-   "market_cap_m": 90.7,
+   "market_cap_m": 91.2,
    "as_of": "2023-12-31"
   },
   {
@@ -2303,7 +2249,7 @@
  ],
  "board": [],
  "board_as_of": null,
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -2312,13 +2258,13 @@
     "symbol": "אלומ.ה4",
     "name": "אלומיי אג ד",
     "type": "אג\"ח להמרה",
-    "par": 62000000,
-    "market_value_m": 61.938,
-    "price": 99.9,
+    "par": 61998950,
+    "market_value_m": 62.185,
+    "price": 100.3,
     "coupon": 1.2,
     "linkage": "לא צמוד",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1203074,
@@ -2327,12 +2273,12 @@
     "name": "אלומיי אגח ו",
     "type": "אג\"ח",
     "par": 328090736,
-    "market_value_m": 334.849,
-    "price": 102.06,
+    "market_value_m": 332.52,
+    "price": 101.35,
     "coupon": 5.66257,
     "linkage": "לא צמוד",
     "redemption": "2030-03-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1217538,
@@ -2341,22 +2287,22 @@
     "name": "אלומיי אגח ז",
     "type": "אג\"ח",
     "par": 344479000,
-    "market_value_m": 346.098,
-    "price": 100.47,
+    "market_value_m": 343.583,
+    "price": 99.74,
     "coupon": 6.37729,
     "linkage": "לא צמוד",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 734569736,
-   "total_market_value_m": 742.885,
-   "avg_coupon": 5.621085430698332,
-   "avg_years_to_final": 4.313935709218699,
+   "total_par": 734568686,
+   "total_market_value_m": 738.288,
+   "avg_coupon": 5.621091750243108,
+   "avg_years_to_final": 4.294776849649426,
    "final_redemption_by_year": {
-    "2026": 62000000,
+    "2026": 61998950,
     "2030": 328090736,
     "2032": 344479000
    }
@@ -2365,6 +2311,10 @@
    {
     "date": "2026-12-01",
     "total_par": 734569736
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 734568686
    }
   ]
  }

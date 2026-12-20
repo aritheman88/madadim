@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -81,7 +81,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 430557000.0,
+     "value": 316304000.0,
      "source": "maya"
     }
    ],
@@ -151,7 +151,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 191562000.0,
+     "value": 191561000.0,
      "source": "maya"
     }
    ],
@@ -186,7 +186,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 326822000.0,
+     "value": 326823000.0,
      "source": "maya"
     }
    ],
@@ -475,7 +475,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 0.0,
+     "value": -54818000.0,
      "source": "maya"
     }
    ]
@@ -524,25 +524,25 @@
   {
    "name": "מור השקעות",
    "security": "מור גמל פנסיה",
-   "capital_pct": 66.22,
-   "voting_pct": 66.22,
-   "market_cap_m": 1768.0,
+   "capital_pct": 66.18,
+   "voting_pct": 66.18,
+   "market_cap_m": 1807.1,
    "as_of": "2022-02-10"
   },
   {
    "name": "קרן אור שמואל",
    "security": "מור גמל פנסיה",
-   "capital_pct": 10.7,
-   "voting_pct": 10.7,
-   "market_cap_m": 285.6,
+   "capital_pct": 10.69,
+   "voting_pct": 10.69,
+   "market_cap_m": 291.9,
    "as_of": "2024-10-13"
   },
   {
    "name": "גרידיש מאיר",
    "security": "מור גמל פנסיה",
-   "capital_pct": 0.74,
-   "voting_pct": 0.74,
-   "market_cap_m": 19.6,
+   "capital_pct": 0.73,
+   "voting_pct": 0.73,
+   "market_cap_m": 20.0,
    "as_of": "2025-04-07"
   },
   {
@@ -550,7 +550,7 @@
    "security": "מור גמל פנסיה",
    "capital_pct": 0.25,
    "voting_pct": 0.25,
-   "market_cap_m": 6.6,
+   "market_cap_m": 6.8,
    "as_of": "2026-05-27"
   },
   {
@@ -558,7 +558,7 @@
    "security": "מור גמל פנסיה",
    "capital_pct": 0.2,
    "voting_pct": 0.2,
-   "market_cap_m": 5.2,
+   "market_cap_m": 5.4,
    "as_of": "2025-04-07"
   },
   {
@@ -566,7 +566,7 @@
    "security": "מור גמל פנסיה",
    "capital_pct": 0.18,
    "voting_pct": 0.18,
-   "market_cap_m": 4.7,
+   "market_cap_m": 4.9,
    "as_of": "2022-03-31"
   },
   {
@@ -574,7 +574,7 @@
    "security": "מור גמל פנסיה",
    "capital_pct": 0.11,
    "voting_pct": 0.11,
-   "market_cap_m": 3.0,
+   "market_cap_m": 3.1,
    "as_of": "2025-04-07"
   },
   {
@@ -622,7 +622,7 @@
     {
      "security": "מור גמל פנסיה",
      "balance": 943719.0,
-     "capital_pct": 0.74,
+     "capital_pct": 0.73,
      "as_of": "2025-04-07"
     }
    ]
@@ -799,7 +799,7 @@
     {
      "security": "מור גמל פנסיה",
      "balance": 13733214.0,
-     "capital_pct": 10.7,
+     "capital_pct": 10.69,
      "as_of": "2024-10-13"
     }
    ]
@@ -823,9 +823,9 @@
    "holdings": [
     {
      "security": "מור פנסיה עובדי",
-     "balance": 937784.0,
+     "balance": 837784.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-17"
     }
    ]
   },
@@ -869,7 +869,7 @@
   }
  ],
  "board_as_of": "2026-11-18",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -879,20 +879,20 @@
     "name": "מור גמל פנ אגחא",
     "type": "אג\"ח",
     "par": 225000000,
-    "market_value_m": 212.738,
-    "price": 94.55,
+    "market_value_m": 212.693,
+    "price": 94.53,
     "coupon": 3.0,
     "linkage": "לא צמוד",
     "redemption": "2035-09-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 225000000,
-   "total_market_value_m": 212.738,
+   "total_market_value_m": 212.693,
    "avg_coupon": 3.0,
-   "avg_years_to_final": 8.796714579055442,
+   "avg_years_to_final": 8.777549623545516,
    "final_redemption_by_year": {
     "2035": 225000000
    }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -768,7 +768,7 @@
   }
  ],
  "board_as_of": "2026-11-04",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -783,7 +783,7 @@
     "coupon": 0.83,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2040-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1211515,
@@ -792,20 +792,20 @@
     "name": "תשת אנרג אגח ב",
     "type": "אג\"ח",
     "par": 492000000,
-    "market_value_m": 535.837,
-    "price": 108.91,
+    "market_value_m": 534.706,
+    "price": 108.68,
     "coupon": 3.29,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2051-01-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 773890000,
-   "total_market_value_m": 835.204,
+   "total_market_value_m": 834.0730000000001,
    "avg_coupon": 2.3939431960614557,
-   "avg_years_to_final": 20.40901319979355,
+   "avg_years_to_final": 20.389848244283623,
    "final_redemption_by_year": {
     "2040": 281890000,
     "2051": 492000000

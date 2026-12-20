@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "מנרב",
    "capital_pct": 75.86,
    "voting_pct": 75.86,
-   "market_cap_m": 1071.3,
+   "market_cap_m": 1120.4,
    "as_of": "2026-03-24"
   },
   {
@@ -534,7 +534,7 @@
    "security": "מנרב",
    "capital_pct": 6.72,
    "voting_pct": 6.72,
-   "market_cap_m": 94.8,
+   "market_cap_m": 99.1,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "מנרב",
    "capital_pct": 6.24,
    "voting_pct": 6.24,
-   "market_cap_m": 88.1,
+   "market_cap_m": 92.1,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "מנרב",
    "capital_pct": 5.34,
    "voting_pct": 5.34,
-   "market_cap_m": 75.3,
+   "market_cap_m": 78.8,
    "as_of": "2026-06-30"
   },
   {
@@ -558,8 +558,16 @@
    "security": "מנרב",
    "capital_pct": 0.21,
    "voting_pct": 0.21,
-   "market_cap_m": 3.0,
+   "market_cap_m": 3.1,
    "as_of": "2026-09-30"
+  },
+  {
+   "name": "אסנס פרטנרס",
+   "security": "מנרב",
+   "capital_pct": 0.03,
+   "voting_pct": 0.03,
+   "market_cap_m": 0.4,
+   "as_of": "2026-12-14"
   },
   {
    "name": "מיטב ק.נאמ",
@@ -568,14 +576,6 @@
    "voting_pct": 0.02,
    "market_cap_m": 0.2,
    "as_of": "2026-09-30"
-  },
-  {
-   "name": "אסנס פרטנרס",
-   "security": "מנרב",
-   "capital_pct": 0.02,
-   "voting_pct": 0.02,
-   "market_cap_m": 0.3,
-   "as_of": "2026-12-07"
   },
   {
    "name": "כהן אליהו",
@@ -964,7 +964,7 @@
   }
  ],
  "board_as_of": "2026-11-18",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -974,12 +974,12 @@
     "name": "מנרב אגח ה",
     "type": "אג\"ח",
     "par": 22499990,
-    "market_value_m": 23.017,
-    "price": 102.3,
+    "market_value_m": 23.04,
+    "price": 102.4,
     "coupon": 5.75,
     "linkage": "לא צמוד",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1550169,
@@ -988,12 +988,12 @@
     "name": "מנרב אגח ד",
     "type": "אג\"ח",
     "par": 357725314,
-    "market_value_m": 401.94,
-    "price": 112.36,
+    "market_value_m": 397.218,
+    "price": 111.04,
     "coupon": 1.82,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-04-15",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1217355,
@@ -1002,20 +1002,20 @@
     "name": "מנרב אגח ו",
     "type": "אג\"ח",
     "par": 301508000,
-    "market_value_m": 316.041,
-    "price": 104.82,
+    "market_value_m": 313.81,
+    "price": 104.08,
     "coupon": 5.99,
     "linkage": "לא צמוד",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 681733304,
-   "total_market_value_m": 740.998,
+   "total_market_value_m": 734.068,
    "avg_coupon": 3.7939586034658506,
-   "avg_years_to_final": 5.922231625111452,
+   "avg_years_to_final": 5.903066669601529,
    "final_redemption_by_year": {
     "2026": 22499990,
     "2032": 357725314,

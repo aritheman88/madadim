@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "אורון קבוצה",
    "capital_pct": 32.5,
    "voting_pct": 32.5,
-   "market_cap_m": 754.7,
+   "market_cap_m": 770.0,
    "as_of": "2026-01-15"
   },
   {
@@ -534,7 +534,7 @@
    "security": "אורון קבוצה",
    "capital_pct": 32.5,
    "voting_pct": 32.5,
-   "market_cap_m": 754.7,
+   "market_cap_m": 770.0,
    "as_of": "2026-01-15"
   },
   {
@@ -542,7 +542,7 @@
    "security": "אורון קבוצה",
    "capital_pct": 12.17,
    "voting_pct": 12.17,
-   "market_cap_m": 282.7,
+   "market_cap_m": 288.4,
    "as_of": "2026-09-30"
   },
   {
@@ -550,15 +550,7 @@
    "security": "אורון קבוצה",
    "capital_pct": 5.7,
    "voting_pct": 5.7,
-   "market_cap_m": 132.3,
-   "as_of": "2026-09-30"
-  },
-  {
-   "name": "מור ק.גמל",
-   "security": "אורון קבוצה",
-   "capital_pct": 4.45,
-   "voting_pct": 4.45,
-   "market_cap_m": 103.3,
+   "market_cap_m": 135.0,
    "as_of": "2026-09-30"
   },
   {
@@ -566,16 +558,8 @@
    "security": "אורון קבוצה",
    "capital_pct": 1.24,
    "voting_pct": 1.24,
-   "market_cap_m": 28.7,
+   "market_cap_m": 29.3,
    "as_of": "2026-06-30"
-  },
-  {
-   "name": "מור ק.נאמנות",
-   "security": "אורון קבוצה",
-   "capital_pct": 0.69,
-   "voting_pct": 0.69,
-   "market_cap_m": 15.9,
-   "as_of": "2026-09-30"
   }
  ],
  "board": [
@@ -613,6 +597,15 @@
   },
   {
    "name": "דניאל ברנשטיין",
+   "positions": [
+    "דירקטור חיצוני"
+   ],
+   "financial_expert": true,
+   "audit_committee": true,
+   "holdings": []
+  },
+  {
+   "name": "ענת הולנדר",
    "positions": [
     "דירקטור חיצוני"
    ],
@@ -710,9 +703,9 @@
    "holdings": [
     {
      "security": "אורון קבאפ05/23",
-     "balance": 96000.0,
+     "balance": 88000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-14"
     }
    ]
   },
@@ -780,8 +773,8 @@
    ]
   }
  ],
- "board_as_of": "2026-09-15",
- "parties_as_of": "2026-12-11",
+ "board_as_of": "2026-12-14",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -791,20 +784,20 @@
     "name": "אורון קב אגח ג",
     "type": "אג\"ח",
     "par": 276350998,
-    "market_value_m": 297.409,
-    "price": 107.62,
+    "market_value_m": 297.547,
+    "price": 107.67,
     "coupon": 8.0,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 276350998,
-   "total_market_value_m": 297.409,
+   "total_market_value_m": 297.547,
    "avg_coupon": 8.0,
-   "avg_years_to_final": 2.5489390828199863,
+   "avg_years_to_final": 2.529774127310062,
    "final_redemption_by_year": {
     "2029": 276350998
    }

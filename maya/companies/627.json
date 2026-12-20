@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "דלתא גליל",
    "capital_pct": 44.23,
    "voting_pct": 44.23,
-   "market_cap_m": 2821.1,
+   "market_cap_m": 2792.1,
    "as_of": "2026-04-06"
   },
   {
@@ -534,7 +534,7 @@
    "security": "דלתא גליל",
    "capital_pct": 9.69,
    "voting_pct": 9.69,
-   "market_cap_m": 617.9,
+   "market_cap_m": 611.6,
    "as_of": "2014-07-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "דלתא גליל",
    "capital_pct": 7.19,
    "voting_pct": 7.19,
-   "market_cap_m": 458.5,
+   "market_cap_m": 453.8,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "דלתא גליל",
    "capital_pct": 5.83,
    "voting_pct": 5.83,
-   "market_cap_m": 371.5,
+   "market_cap_m": 367.7,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "דלתא גליל",
    "capital_pct": 5.36,
    "voting_pct": 5.36,
-   "market_cap_m": 341.6,
+   "market_cap_m": 338.1,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "דלתא גליל",
    "capital_pct": 5.21,
    "voting_pct": 5.21,
-   "market_cap_m": 332.2,
+   "market_cap_m": 328.8,
    "as_of": "2025-12-01"
   },
   {
@@ -574,7 +574,7 @@
    "security": "דלתא גליל",
    "capital_pct": 0.93,
    "voting_pct": 0.93,
-   "market_cap_m": 59.4,
+   "market_cap_m": 58.8,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "דלתא גליל",
    "capital_pct": 0.62,
    "voting_pct": 0.62,
-   "market_cap_m": 39.7,
+   "market_cap_m": 39.3,
    "as_of": "2026-09-30"
   },
   {
@@ -631,7 +631,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-09"
+   "as_of": "2026-12-15"
   },
   {
    "name": "הפניקס-ע.שוק",
@@ -847,9 +847,9 @@
    "holdings": [
     {
      "security": "דלתא גליל",
-     "balance": 1378.0,
-     "capital_pct": 0.01,
-     "as_of": "2026-09-30"
+     "balance": 753.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-12-14"
     },
     {
      "security": "דלתא+רכישה 9/09",
@@ -960,7 +960,7 @@
   }
  ],
  "board_as_of": "2026-11-11",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -970,12 +970,12 @@
     "name": "דלתא גליל אגח ו",
     "type": "אג\"ח",
     "par": 54935823,
-    "market_value_m": 51.36,
-    "price": 93.49,
+    "market_value_m": 51.381,
+    "price": 93.53,
     "coupon": 3.85,
     "linkage": "דולר",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 6270144,
@@ -984,20 +984,20 @@
     "name": "דלתא גליל אגח א",
     "type": "אג\"ח",
     "par": 111587941,
-    "market_value_m": 114.869,
-    "price": 102.94,
+    "market_value_m": 114.779,
+    "price": 102.86,
     "coupon": 5.0,
     "linkage": "לא צמוד",
     "redemption": "2028-08-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 166523764,
-   "total_market_value_m": 166.22899999999998,
+   "total_market_value_m": 166.16,
    "avg_coupon": 4.620617532702419,
-   "avg_years_to_final": 1.1665769780454687,
+   "avg_years_to_final": 1.1474120225355438,
    "final_redemption_by_year": {
     "2026": 54935823,
     "2028": 111587941

@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -1606,7 +1606,7 @@
   }
  ],
  "data_fixes": [
-  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)",
+  "operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-064664 (-95,662,000, closest to MAYA)",
   "operating_profit 2026-01-01..2026-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (98,006,000); using MAYA (21,275,000)",
   "operating_profit 2025-01-01..2025-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (25,427,000); using MAYA (-55,078,000)"
  ],
@@ -1616,7 +1616,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 14.9,
    "voting_pct": 14.9,
-   "market_cap_m": 2197.0,
+   "market_cap_m": 2313.3,
    "as_of": "2026-12-07"
   },
   {
@@ -1624,7 +1624,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 14.89,
    "voting_pct": 14.89,
-   "market_cap_m": 2196.1,
+   "market_cap_m": 2312.4,
    "as_of": "2026-12-07"
   },
   {
@@ -1632,7 +1632,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 12.89,
    "voting_pct": 12.89,
-   "market_cap_m": 1900.8,
+   "market_cap_m": 2001.4,
    "as_of": "2026-09-30"
   },
   {
@@ -1640,7 +1640,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 6.92,
    "voting_pct": 6.92,
-   "market_cap_m": 1019.8,
+   "market_cap_m": 1073.8,
    "as_of": "2024-09-19"
   },
   {
@@ -1648,7 +1648,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 4.98,
    "voting_pct": 4.98,
-   "market_cap_m": 734.8,
+   "market_cap_m": 773.7,
    "as_of": "2026-09-30"
   },
   {
@@ -1656,7 +1656,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 3.4,
    "voting_pct": 3.4,
-   "market_cap_m": 501.7,
+   "market_cap_m": 528.3,
    "as_of": "2026-11-05"
   },
   {
@@ -1664,7 +1664,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 2.82,
    "voting_pct": 2.82,
-   "market_cap_m": 416.1,
+   "market_cap_m": 438.1,
    "as_of": "2026-01-06"
   },
   {
@@ -1672,7 +1672,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 2.22,
    "voting_pct": 2.22,
-   "market_cap_m": 327.0,
+   "market_cap_m": 344.3,
    "as_of": "2026-09-30"
   },
   {
@@ -1680,7 +1680,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 1.56,
    "voting_pct": 1.56,
-   "market_cap_m": 230.7,
+   "market_cap_m": 242.9,
    "as_of": "2026-11-05"
   },
   {
@@ -1688,7 +1688,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 0.08,
    "voting_pct": 0.08,
-   "market_cap_m": 11.7,
+   "market_cap_m": 12.3,
    "as_of": "2026-11-05"
   },
   {
@@ -1696,7 +1696,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 0.07,
    "voting_pct": 0.07,
-   "market_cap_m": 9.6,
+   "market_cap_m": 10.1,
    "as_of": "2026-09-30"
   },
   {
@@ -1704,7 +1704,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 0.05,
    "voting_pct": 0.05,
-   "market_cap_m": 6.8,
+   "market_cap_m": 7.2,
    "as_of": "2026-11-05"
   },
   {
@@ -1712,7 +1712,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 0.03,
    "voting_pct": 0.03,
-   "market_cap_m": 4.1,
+   "market_cap_m": 4.3,
    "as_of": "2026-06-30"
   },
   {
@@ -1720,7 +1720,7 @@
    "security": "דוראל אנרגיה",
    "capital_pct": 0.02,
    "voting_pct": 0.02,
-   "market_cap_m": 3.3,
+   "market_cap_m": 3.4,
    "as_of": "2026-12-07"
   },
   {
@@ -2142,7 +2142,7 @@
   }
  ],
  "board_as_of": "2026-08-20",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -2152,12 +2152,12 @@
     "name": "דוראל אגח א",
     "type": "אג\"ח",
     "par": 258290813,
-    "market_value_m": 302.975,
-    "price": 117.3,
+    "market_value_m": 301.606,
+    "price": 116.77,
     "coupon": 1.58,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1205475,
@@ -2166,12 +2166,12 @@
     "name": "דוראל אגח ב",
     "type": "אג\"ח",
     "par": 548600858,
-    "market_value_m": 614.543,
-    "price": 112.02,
+    "market_value_m": 612.677,
+    "price": 111.68,
     "coupon": 4.7,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-07-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1220193,
@@ -2180,20 +2180,20 @@
     "name": "דוראל אגח ג",
     "type": "אג\"ח",
     "par": 950647888,
-    "market_value_m": 1026.7,
-    "price": 108.0,
+    "market_value_m": 1023.943,
+    "price": 107.71,
     "coupon": 4.44,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 1757539559,
-   "total_market_value_m": 1944.218,
+   "total_market_value_m": 1938.226,
    "avg_coupon": 4.10084660851722,
-   "avg_years_to_final": 4.672749470265641,
+   "avg_years_to_final": 4.653584514755717,
    "final_redemption_by_year": {
     "2028": 258290813,
     "2031": 548600858,

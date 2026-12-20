@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -261,7 +261,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 442802000.0,
+     "value": 282730000.0,
      "source": "maya"
     }
    ]
@@ -594,6 +594,15 @@
    "holdings": []
   },
   {
+   "name": "שי צדוק",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
    "name": "בנימין חגאי גבאי",
    "positions": [
     "דירקטור רגיל"
@@ -882,8 +891,8 @@
    "holdings": []
   }
  ],
- "board_as_of": "2026-11-17",
- "parties_as_of": "2026-12-11",
+ "board_as_of": "2026-12-17",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -893,12 +902,12 @@
     "name": "גמא מסחרי 7",
     "type": "נייר ערך מסחרי",
     "par": 500000000,
-    "market_value_m": 502.6,
-    "price": 1005.2,
+    "market_value_m": 502.955,
+    "price": 1005.91,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-09-28",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1223841,
@@ -907,12 +916,12 @@
     "name": "גמא אגח ד",
     "type": "אג\"ח",
     "par": 382722000,
-    "market_value_m": 389.496,
-    "price": 101.77,
+    "market_value_m": 391.142,
+    "price": 102.2,
     "coupon": 4.8989,
     "linkage": "לא צמוד",
     "redemption": "2030-01-10",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1242825,
@@ -921,12 +930,12 @@
     "name": "גמא אגח ה",
     "type": "אג\"ח",
     "par": 978807000,
-    "market_value_m": 998.383,
-    "price": 102.0,
+    "market_value_m": 975.479,
+    "price": 99.66,
     "coupon": 4.24,
     "linkage": "לא צמוד",
     "redemption": "2030-12-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1184209,
@@ -974,9 +983,9 @@
   "summary": {
    "count": 6,
    "total_par": 2861529000,
-   "total_market_value_m": 1890.479,
+   "total_market_value_m": 1869.576,
    "avg_coupon": 4.425214950103891,
-   "avg_years_to_final": 2.9585215114517727,
+   "avg_years_to_final": 2.939356555941848,
    "final_redemption_by_year": {
     "2027": 500000000,
     "2030": 1361529000

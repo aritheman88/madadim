@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "מימון ישיר",
    "capital_pct": 44.59,
    "voting_pct": 44.59,
-   "market_cap_m": 705.5,
+   "market_cap_m": 722.4,
    "as_of": "2026-08-31"
   },
   {
@@ -534,7 +534,7 @@
    "security": "מימון ישיר",
    "capital_pct": 9.81,
    "voting_pct": 9.81,
-   "market_cap_m": 155.2,
+   "market_cap_m": 158.9,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "מימון ישיר",
    "capital_pct": 8.01,
    "voting_pct": 8.01,
-   "market_cap_m": 126.7,
+   "market_cap_m": 129.8,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "מימון ישיר",
    "capital_pct": 6.09,
    "voting_pct": 6.09,
-   "market_cap_m": 96.3,
+   "market_cap_m": 98.6,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "מימון ישיר",
    "capital_pct": 6.06,
    "voting_pct": 6.06,
-   "market_cap_m": 95.8,
+   "market_cap_m": 98.1,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "מימון ישיר",
    "capital_pct": 1.48,
    "voting_pct": 1.48,
-   "market_cap_m": 23.4,
+   "market_cap_m": 23.9,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "מימון ישיר",
    "capital_pct": 1.18,
    "voting_pct": 1.18,
-   "market_cap_m": 18.6,
+   "market_cap_m": 19.0,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "מימון ישיר",
    "capital_pct": 0.33,
    "voting_pct": 0.33,
-   "market_cap_m": 5.2,
+   "market_cap_m": 5.3,
    "as_of": "2026-09-30"
   },
   {
@@ -863,23 +863,9 @@
   }
  ],
  "board_as_of": "2026-07-01",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
-   {
-    "id": 1233410,
-    "isin": "IL0012334103",
-    "symbol": "מישק.נ5",
-    "name": "מימון יש מסחרי5",
-    "type": "נייר ערך מסחרי",
-    "par": 236022000,
-    "market_value_m": 244.361,
-    "price": 1035.33,
-    "coupon": null,
-    "linkage": "לא צמוד",
-    "redemption": "2026-12-18",
-    "price_date": "2026-12-11"
-   },
    {
     "id": 1191659,
     "isin": "IL0011916595",
@@ -887,12 +873,12 @@
     "name": "מימון ישיר אגחו",
     "type": "אג\"ח",
     "par": 279252500,
-    "market_value_m": 311.59,
-    "price": 111.58,
+    "market_value_m": 311.869,
+    "price": 111.68,
     "coupon": 3.54,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-03-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1239680,
@@ -901,12 +887,12 @@
     "name": "מימון יש מסחרי6",
     "type": "נייר ערך מסחרי",
     "par": 294510000,
-    "market_value_m": 301.558,
-    "price": 1023.93,
+    "market_value_m": 301.767,
+    "price": 1024.64,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-04-20",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1247212,
@@ -915,12 +901,12 @@
     "name": "מימון יש מסחרי7",
     "type": "נייר ערך מסחרי",
     "par": 294631000,
-    "market_value_m": 297.135,
-    "price": 1008.5,
+    "market_value_m": 297.342,
+    "price": 1009.2,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-09-07",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1182831,
@@ -929,12 +915,12 @@
     "name": "מימון ישיר אגחה",
     "type": "אג\"ח",
     "par": 1524907757,
-    "market_value_m": 1724.976,
-    "price": 113.12,
+    "market_value_m": 1721.926,
+    "price": 112.92,
     "coupon": 1.0,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-07-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1220128,
@@ -943,12 +929,12 @@
     "name": "מימון ישיר אגחז",
     "type": "אג\"ח",
     "par": 1185823000,
-    "market_value_m": 1259.344,
-    "price": 106.2,
+    "market_value_m": 1256.379,
+    "price": 105.95,
     "coupon": 3.52,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2035-04-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1242601,
@@ -957,12 +943,12 @@
     "name": "מימון ישיר אגחח",
     "type": "אג\"ח",
     "par": 422797000,
-    "market_value_m": 424.15,
-    "price": 100.32,
+    "market_value_m": 423.051,
+    "price": 100.06,
     "coupon": 2.85,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2036-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1141431,
@@ -1008,13 +994,12 @@
    }
   ],
   "summary": {
-   "count": 10,
-   "total_par": 4753091257,
-   "total_market_value_m": 4563.1140000000005,
+   "count": 9,
+   "total_par": 4517069257,
+   "total_market_value_m": 4312.334,
    "avg_coupon": 2.3126393798169467,
-   "avg_years_to_final": 5.035916563625932,
+   "avg_years_to_final": 5.312948374110425,
    "final_redemption_by_year": {
-    "2026": 236022000,
     "2027": 868393500,
     "2031": 1524907757,
     "2035": 1185823000,
@@ -1025,6 +1010,10 @@
    {
     "date": "2026-12-01",
     "total_par": 4753091257
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 4517069257
    }
   ]
  }

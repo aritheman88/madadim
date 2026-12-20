@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "הייפר גלובל",
    "capital_pct": 38.79,
    "voting_pct": 38.79,
-   "market_cap_m": 696.4,
+   "market_cap_m": 740.2,
    "as_of": "2026-11-20"
   },
   {
@@ -534,7 +534,7 @@
    "security": "הייפר גלובל",
    "capital_pct": 8.03,
    "voting_pct": 8.03,
-   "market_cap_m": 144.1,
+   "market_cap_m": 153.1,
    "as_of": "2026-10-15"
   },
   {
@@ -542,7 +542,7 @@
    "security": "הייפר גלובל",
    "capital_pct": 4.16,
    "voting_pct": 4.16,
-   "market_cap_m": 74.5,
+   "market_cap_m": 79.2,
    "as_of": "2026-10-30"
   },
   {
@@ -550,8 +550,24 @@
    "security": "הייפר גלובל",
    "capital_pct": 3.28,
    "voting_pct": 3.28,
-   "market_cap_m": 58.8,
+   "market_cap_m": 62.5,
    "as_of": "2026-10-30"
+  },
+  {
+   "name": "וינברג יואב",
+   "security": "הייפר גלובל",
+   "capital_pct": 0.43,
+   "voting_pct": 0.43,
+   "market_cap_m": 8.2,
+   "as_of": "2026-12-17"
+  },
+  {
+   "name": "שרגר שחף",
+   "security": "הייפר גלובל",
+   "capital_pct": 0.14,
+   "voting_pct": 0.14,
+   "market_cap_m": 2.7,
+   "as_of": "2026-12-17"
   },
   {
    "name": "הפניקס-ע.שוק",
@@ -567,7 +583,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-17"
   },
   {
    "name": "שרגר שחף",
@@ -575,7 +591,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-17"
   },
   {
    "name": "וינברג יואב",
@@ -596,10 +612,16 @@
    "audit_committee": false,
    "holdings": [
     {
+     "security": "הייפר גלובל",
+     "balance": 223716.0,
+     "capital_pct": 0.43,
+     "as_of": "2026-12-17"
+    },
+    {
      "security": "הייפר 03/22",
-     "balance": 815000.0,
+     "balance": 530000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-03"
+     "as_of": "2026-12-17"
     },
     {
      "security": "הייפר  אפ אחרים",
@@ -618,10 +640,16 @@
    "audit_committee": null,
    "holdings": [
     {
+     "security": "הייפר גלובל",
+     "balance": 74545.0,
+     "capital_pct": 0.14,
+     "as_of": "2026-12-17"
+    },
+    {
      "security": "הייפר 03/22",
-     "balance": 1010269.0,
+     "balance": 915269.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-03"
+     "as_of": "2026-12-17"
     }
    ]
   },
@@ -808,10 +836,16 @@
    "audit_committee": null,
    "holdings": [
     {
+     "security": "הייפר גלובל",
+     "balance": 38581.0,
+     "capital_pct": 0.07,
+     "as_of": "2026-12-15"
+    },
+    {
      "security": "הייפר 03/22",
-     "balance": 149500.0,
+     "balance": 100000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-01"
+     "as_of": "2026-12-15"
     },
     {
      "security": "אמת אפ 7/21",
@@ -839,6 +873,6 @@
   }
  ],
  "board_as_of": "2025-01-13",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": null
 }

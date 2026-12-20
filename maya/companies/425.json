@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "צרפתי",
    "capital_pct": 18.16,
    "voting_pct": 18.16,
-   "market_cap_m": 85.8,
+   "market_cap_m": 94.4,
    "as_of": "2026-04-19"
   },
   {
@@ -534,7 +534,7 @@
    "security": "צרפתי",
    "capital_pct": 18.16,
    "voting_pct": 18.16,
-   "market_cap_m": 85.8,
+   "market_cap_m": 94.4,
    "as_of": "2026-06-01"
   },
   {
@@ -542,7 +542,7 @@
    "security": "צרפתי",
    "capital_pct": 6.96,
    "voting_pct": 6.96,
-   "market_cap_m": 32.8,
+   "market_cap_m": 36.1,
    "as_of": "2026-09-30"
   },
   {
@@ -550,15 +550,15 @@
    "security": "צרפתי",
    "capital_pct": 6.34,
    "voting_pct": 6.34,
-   "market_cap_m": 29.9,
+   "market_cap_m": 32.9,
    "as_of": "2026-04-19"
   },
   {
    "name": "צור אירית",
    "security": "צרפתי",
-   "capital_pct": 6.24,
-   "voting_pct": 6.24,
-   "market_cap_m": 29.5,
+   "capital_pct": 6.25,
+   "voting_pct": 6.25,
+   "market_cap_m": 32.4,
    "as_of": "2026-04-19"
   },
   {
@@ -566,7 +566,7 @@
    "security": "צרפתי",
    "capital_pct": 6.12,
    "voting_pct": 6.12,
-   "market_cap_m": 28.9,
+   "market_cap_m": 31.7,
    "as_of": "2026-04-19"
   },
   {
@@ -574,7 +574,7 @@
    "security": "צרפתי",
    "capital_pct": 5.93,
    "voting_pct": 5.93,
-   "market_cap_m": 28.0,
+   "market_cap_m": 30.8,
    "as_of": "1994-12-29"
   },
   {
@@ -582,7 +582,7 @@
    "security": "צרפתי",
    "capital_pct": 1.27,
    "voting_pct": 1.27,
-   "market_cap_m": 5.9,
+   "market_cap_m": 6.5,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "צרפתי",
    "capital_pct": 0.02,
    "voting_pct": 0.02,
-   "market_cap_m": 0.0,
+   "market_cap_m": 0.1,
    "as_of": "2024-09-01"
   },
   {
@@ -607,7 +607,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-09"
+   "as_of": "2026-12-17"
   }
  ],
  "board": [
@@ -786,7 +786,7 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -796,12 +796,12 @@
     "name": "צרפתי אגח יב",
     "type": "אג\"ח",
     "par": 87500000,
-    "market_value_m": 89.408,
-    "price": 102.18,
+    "market_value_m": 89.451,
+    "price": 102.23,
     "coupon": 5.1,
     "linkage": "לא צמוד",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1204734,
@@ -810,12 +810,12 @@
     "name": "צרפתי אגח יג",
     "type": "אג\"ח",
     "par": 215000000,
-    "market_value_m": 223.299,
-    "price": 103.86,
+    "market_value_m": 223.493,
+    "price": 103.95,
     "coupon": 5.79,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1234798,
@@ -824,20 +824,20 @@
     "name": "צרפתי אגח יד",
     "type": "אג\"ח",
     "par": 200000000,
-    "market_value_m": 197.34,
-    "price": 98.67,
+    "market_value_m": 197.58,
+    "price": 98.79,
     "coupon": 4.99,
     "linkage": "לא צמוד",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 502500000,
-   "total_market_value_m": 510.047,
+   "total_market_value_m": 510.524,
    "avg_coupon": 5.351442786069652,
-   "avg_years_to_final": 3.5936811493524847,
+   "avg_years_to_final": 3.57451619384256,
    "final_redemption_by_year": {
     "2027": 87500000,
     "2029": 215000000,

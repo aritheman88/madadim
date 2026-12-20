@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -512,7 +512,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": 31576000.0,
+     "value": 35795000.0,
      "source": "maya"
     }
    ]
@@ -597,7 +597,7 @@
   }
  ],
  "board_as_of": "2024-05-09",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -607,12 +607,12 @@
     "name": "אנקור הזד אגח ב",
     "type": "אג\"ח",
     "par": 274500000,
-    "market_value_m": 287.621,
-    "price": 104.78,
+    "market_value_m": 283.229,
+    "price": 103.18,
     "coupon": 9.4,
     "linkage": "לא צמוד",
     "redemption": "2029-01-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1220482,
@@ -621,20 +621,20 @@
     "name": "אנקור הזד אגח ג",
     "type": "אג\"ח",
     "par": 514277784,
-    "market_value_m": 504.095,
-    "price": 98.02,
+    "market_value_m": 504.455,
+    "price": 98.09,
     "coupon": 7.7,
     "linkage": "לא צמוד",
     "redemption": "2031-01-15",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 788777784,
-   "total_market_value_m": 791.716,
+   "total_market_value_m": 787.684,
    "avg_coupon": 8.291611489909812,
-   "avg_years_to_final": 3.3814728856256386,
+   "avg_years_to_final": 3.362307930115714,
    "final_redemption_by_year": {
     "2029": 274500000,
     "2031": 514277784

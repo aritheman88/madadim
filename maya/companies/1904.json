@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 14.8,
    "voting_pct": 14.97,
-   "market_cap_m": 725.0,
+   "market_cap_m": 754.0,
    "as_of": "2026-09-30"
   },
   {
@@ -534,7 +534,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 11.19,
    "voting_pct": 11.32,
-   "market_cap_m": 548.1,
+   "market_cap_m": 570.1,
    "as_of": "2026-12-11"
   },
   {
@@ -542,7 +542,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 10.33,
    "voting_pct": 10.45,
-   "market_cap_m": 506.0,
+   "market_cap_m": 526.2,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 10.23,
    "voting_pct": 10.35,
-   "market_cap_m": 501.1,
+   "market_cap_m": 521.1,
    "as_of": "2026-01-21"
   },
   {
@@ -558,7 +558,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 7.02,
    "voting_pct": 7.1,
-   "market_cap_m": 343.7,
+   "market_cap_m": 357.4,
    "as_of": "2026-06-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 3.83,
    "voting_pct": 3.88,
-   "market_cap_m": 187.6,
+   "market_cap_m": 195.1,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 2.42,
    "voting_pct": 2.45,
-   "market_cap_m": 118.4,
+   "market_cap_m": 123.1,
    "as_of": "2025-04-23"
   },
   {
@@ -582,7 +582,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 2.42,
    "voting_pct": 2.45,
-   "market_cap_m": 118.5,
+   "market_cap_m": 123.3,
    "as_of": "2025-04-23"
   },
   {
@@ -590,7 +590,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 2.11,
    "voting_pct": 2.14,
-   "market_cap_m": 103.5,
+   "market_cap_m": 107.7,
    "as_of": "2026-09-30"
   },
   {
@@ -606,7 +606,7 @@
    "security": "קיסטון אינפרא",
    "capital_pct": 0.83,
    "voting_pct": 0.84,
-   "market_cap_m": 40.8,
+   "market_cap_m": 42.5,
    "as_of": "2026-09-30"
   },
   {
@@ -698,9 +698,9 @@
    "holdings": [
     {
      "security": "קיסטון אפ 5/21",
-     "balance": 78743.0,
+     "balance": 48743.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-11"
+     "as_of": "2026-12-16"
     }
    ]
   },
@@ -749,7 +749,7 @@
   }
  ],
  "board_as_of": "2026-11-24",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -759,12 +759,12 @@
     "name": "קיסטון אינ אגחא",
     "type": "אג\"ח",
     "par": 536000000,
-    "market_value_m": 597.479,
-    "price": 111.47,
+    "market_value_m": 596.407,
+    "price": 111.27,
     "coupon": 0.75,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1215078,
@@ -773,12 +773,12 @@
     "name": "קיסטון אינ אגחב",
     "type": "אג\"ח",
     "par": 930422000,
-    "market_value_m": 1000.204,
-    "price": 107.5,
+    "market_value_m": 997.04,
+    "price": 107.16,
     "coupon": 5.88,
     "linkage": "לא צמוד",
     "redemption": "2032-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1247725,
@@ -787,20 +787,20 @@
     "name": "קיסטון אינ אגחג",
     "type": "אג\"ח",
     "par": 313072000,
-    "market_value_m": 311.914,
-    "price": 99.63,
+    "market_value_m": 311.037,
+    "price": 99.35,
     "coupon": 4.82,
     "linkage": "לא צמוד",
     "redemption": "2034-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 1779494000,
-   "total_market_value_m": 1909.597,
+   "total_market_value_m": 1904.484,
    "avg_coupon": 4.148307552596412,
-   "avg_years_to_final": 5.837050866055089,
+   "avg_years_to_final": 5.817885910545165,
    "final_redemption_by_year": {
     "2031": 536000000,
     "2032": 930422000,

@@ -7,6 +7,8 @@ CONFLICT  328 פריורטק | revenue 2025-01-01..2025-09-30 {'maya': 2401000.0
 CONFLICT  328 פריורטק | revenue 2025-01-01..2025-12-31 {'maya': 883000.0, 'ixbrl': 56300000.0}
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-06-30: iXBRL filings disagree; kept 2025-01-067166 (1,049,000,000, closest to MAYA)
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-037866 (2,201,000,000, closest to MAYA)
+FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-096797 (1,638,000,000, closest to MAYA)
+CONFLICT  501 אלקטרה צריכה | operating_cash_flow 2026-01-01..2026-09-30 {'maya': 36000000.0, 'ixbrl': -3000000.0}
 CONFLICT  660 ניסן | total_assets None..2026-09-30 {'maya': 616867000.0, 'ixbrl': 600844000.0}
 CONFLICT  660 ניסן | current_assets None..2026-09-30 {'maya': 228596000.0, 'ixbrl': 217137000.0}
 CONFLICT  660 ניסן | equity None..2026-09-30 {'maya': 309263000.0, 'ixbrl': 295441000.0}
@@ -16,8 +18,8 @@ CONFLICT  660 ניסן | noncurrent_liabilities None..2026-09-30 {'maya': 893360
 CONFLICT  660 ניסן | noncurrent_liabilities None..2025-09-30 {'maya': 64819000.0, 'ixbrl': 74477000.0}
 FIXED     731 מלם-תים טכנו' | suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)
-FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (433,386,000, closest to MAYA)
-FIXED     731 מלם-תים טכנו' | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-046197 (217,642,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-023931 (433,386,000, closest to MAYA)
+FIXED     731 מלם-תים טכנו' | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-023931 (217,642,000, closest to MAYA)
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-07-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (118,286,000), skipped suspect filing(s)
 FIXED     731 מלם-תים טכנו' | gross_profit 2026-01-01..2026-09-30: only suspect filing 2026-01-101239 reports it (3,163,562,000); using MAYA (416,871,000)
 FIXED     731 מלם-תים טכנו' | operating_profit 2026-01-01..2026-09-30: filing 2026-01-101239 was wrong elsewhere on this metric/filing (174,204,000); using MAYA (242,667,000)
@@ -40,7 +42,7 @@ CONFLICT  1610 אופקו | operating_profit 2025-01-01..2025-09-30 {'maya': -79
 CONFLICT  1610 אופקו | pretax_profit 2026-01-01..2026-09-30 {'maya': -104861000.0, 'sec': -109863000.0}
 CONFLICT  1610 אופקו | pretax_profit 2025-01-01..2025-09-30 {'maya': -194463000.0, 'sec': -238074000.0}
 CONFLICT  1769 ג'נריישן קפיטל | revenue 2025-01-01..2025-12-31 {'maya': 229596000.0, 'ixbrl': 823900000.0}
-FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-079809 (-95,662,000, closest to MAYA)
+FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-064664 (-95,662,000, closest to MAYA)
 FIXED     1801 דוראל אנרגיה | operating_profit 2026-01-01..2026-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (98,006,000); using MAYA (21,275,000)
 FIXED     1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-09-30: filing 2026-01-106508 was wrong elsewhere on this metric/filing (25,427,000); using MAYA (-55,078,000)
 CONFLICT  1801 דוראל אנרגיה | operating_profit 2025-01-01..2025-12-31 {'maya': -105513000.0, 'ixbrl': -95662000.0}

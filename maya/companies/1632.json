@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -616,7 +616,7 @@
   }
  ],
  "board_as_of": "2025-01-06",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -626,12 +626,12 @@
     "name": "אמ.די.ג'י אגח ד",
     "type": "אג\"ח",
     "par": 87268048,
-    "market_value_m": 89.197,
-    "price": 102.21,
+    "market_value_m": 90.863,
+    "price": 104.12,
     "coupon": 8.0,
     "linkage": "לא צמוד",
     "redemption": "2027-02-15",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1211655,
@@ -640,12 +640,12 @@
     "name": "אמ.די.ג'י אגח ח",
     "type": "אג\"ח",
     "par": 135000000,
-    "market_value_m": 139.118,
-    "price": 103.05,
+    "market_value_m": 139.131,
+    "price": 103.06,
     "coupon": 9.3,
     "linkage": "לא צמוד",
     "redemption": "2027-09-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1209170,
@@ -653,13 +653,13 @@
     "symbol": "אמדג.ק7",
     "name": "אמ.די.ג'י אגח ז",
     "type": "אג\"ח",
-    "par": 172660000,
-    "market_value_m": 180.948,
-    "price": 104.8,
+    "par": 167320000,
+    "market_value_m": 168.826,
+    "price": 100.9,
     "coupon": 7.95,
     "linkage": "לא צמוד",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1218023,
@@ -668,12 +668,12 @@
     "name": "אמ.די.ג'י אגח י",
     "type": "אג\"ח",
     "par": 274000000,
-    "market_value_m": 276.685,
-    "price": 100.98,
+    "market_value_m": 277.206,
+    "price": 101.17,
     "coupon": 6.0,
     "linkage": "לא צמוד",
     "redemption": "2028-02-28",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1234327,
@@ -682,12 +682,12 @@
     "name": "אמ.די.ג'י אגחיא",
     "type": "אג\"ח",
     "par": 330000000,
-    "market_value_m": 335.082,
-    "price": 101.54,
+    "market_value_m": 323.994,
+    "price": 98.18,
     "coupon": 7.4,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1215243,
@@ -696,22 +696,22 @@
     "name": "אמ.די.ג'י אגח ט",
     "type": "אג\"ח",
     "par": 299006100,
-    "market_value_m": 265.607,
-    "price": 88.83,
+    "market_value_m": 266.385,
+    "price": 89.09,
     "coupon": 8.6,
     "linkage": "לא צמוד",
     "redemption": "2032-12-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 6,
-   "total_par": 1297934148,
-   "total_market_value_m": 1286.637,
-   "avg_coupon": 7.692026486385347,
-   "avg_years_to_final": 2.512643931319468,
+   "total_par": 1292594148,
+   "total_market_value_m": 1266.405,
+   "avg_coupon": 7.690960739209536,
+   "avg_years_to_final": 2.49952728681148,
    "final_redemption_by_year": {
-    "2027": 394928048,
+    "2027": 389588048,
     "2028": 274000000,
     "2029": 330000000,
     "2032": 299006100
@@ -721,6 +721,10 @@
    {
     "date": "2026-12-01",
     "total_par": 1297934148
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 1292594148
    }
   ]
  }

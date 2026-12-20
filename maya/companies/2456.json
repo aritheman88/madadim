@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -679,7 +679,7 @@
   }
  ],
  "board_as_of": "2026-05-10",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -689,12 +689,12 @@
     "name": "שמואל בר אגח א",
     "type": "אג\"ח",
     "par": 60000000,
-    "market_value_m": 64.326,
-    "price": 107.21,
+    "market_value_m": 63.84,
+    "price": 106.4,
     "coupon": 7.4,
     "linkage": "לא צמוד",
     "redemption": "2028-06-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1245414,
@@ -703,20 +703,20 @@
     "name": "שמואל בר אגח ב",
     "type": "אג\"ח",
     "par": 59306000,
-    "market_value_m": 59.069,
-    "price": 99.6,
+    "market_value_m": 59.081,
+    "price": 99.62,
     "coupon": 6.8,
     "linkage": "לא צמוד",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 119306000,
-   "total_market_value_m": 123.395,
+   "total_market_value_m": 122.921,
    "avg_coupon": 7.101745092451344,
-   "avg_years_to_final": 2.7908053182727444,
+   "avg_years_to_final": 2.7716403627628194,
    "final_redemption_by_year": {
     "2028": 60000000,
     "2030": 59306000

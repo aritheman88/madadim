@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -1294,53 +1294,6 @@
    ],
    "ytd": []
   },
-  "lease_liabilities": {
-   "label_he": "התחייבויות חכירה",
-   "label_en": "Lease liabilities",
-   "kind": "stock",
-   "unit": "ILS",
-   "annual": [
-    {
-     "period": "2021",
-     "end": "2021-12-31",
-     "value": 2618000.0,
-     "source": "ixbrl"
-    }
-   ],
-   "quarterly": [
-    {
-     "period": "2021-Q3",
-     "end": "2021-09-30",
-     "value": 2644000.0,
-     "source": "ixbrl"
-    },
-    {
-     "period": "2021-Q4",
-     "end": "2021-12-31",
-     "value": 2618000.0,
-     "source": "ixbrl"
-    },
-    {
-     "period": "2022-Q1",
-     "end": "2022-03-31",
-     "value": 2590000.0,
-     "source": "ixbrl"
-    },
-    {
-     "period": "2022-Q2",
-     "end": "2022-06-30",
-     "value": 2563000.0,
-     "source": "ixbrl"
-    },
-    {
-     "period": "2022-Q3",
-     "end": "2022-09-30",
-     "value": 2535000.0,
-     "source": "ixbrl"
-    }
-   ],
-   "ytd": []
-  },
   "cash": {
    "label_he": "מזומנים ושווי מזומנים",
    "label_en": "Cash and equivalents",
@@ -1507,6 +1460,53 @@
    ],
    "ytd": []
   },
+  "lease_liabilities": {
+   "label_he": "התחייבויות חכירה",
+   "label_en": "Lease liabilities",
+   "kind": "stock",
+   "unit": "ILS",
+   "annual": [
+    {
+     "period": "2021",
+     "end": "2021-12-31",
+     "value": 2618000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2021-Q3",
+     "end": "2021-09-30",
+     "value": 2644000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2021-Q4",
+     "end": "2021-12-31",
+     "value": 2618000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q1",
+     "end": "2022-03-31",
+     "value": 2590000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q2",
+     "end": "2022-06-30",
+     "value": 2563000.0,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2022-Q3",
+     "end": "2022-09-30",
+     "value": 2535000.0,
+     "source": "ixbrl"
+    }
+   ],
+   "ytd": []
+  },
   "bonds": {
    "label_he": "אגרות חוב",
    "label_en": "Bonds",
@@ -1536,9 +1536,9 @@
   {
    "name": "מבטח שמיר",
    "security": "מניף",
-   "capital_pct": 48.55,
-   "voting_pct": 48.55,
-   "market_cap_m": 620.9,
+   "capital_pct": 48.57,
+   "voting_pct": 48.57,
+   "market_cap_m": 644.0,
    "as_of": "2020-12-16"
   },
   {
@@ -1546,15 +1546,15 @@
    "security": "מניף",
    "capital_pct": 9.66,
    "voting_pct": 9.66,
-   "market_cap_m": 123.5,
+   "market_cap_m": 128.1,
    "as_of": "2025-09-30"
   },
   {
    "name": "נוקד אקוויטי גי",
    "security": "מניף",
-   "capital_pct": 6.69,
-   "voting_pct": 6.69,
-   "market_cap_m": 85.6,
+   "capital_pct": 6.7,
+   "voting_pct": 6.7,
+   "market_cap_m": 88.7,
    "as_of": "2026-09-30"
   },
   {
@@ -1562,7 +1562,7 @@
    "security": "מניף",
    "capital_pct": 4.27,
    "voting_pct": 4.27,
-   "market_cap_m": 54.6,
+   "market_cap_m": 56.6,
    "as_of": "2026-09-30"
   },
   {
@@ -1570,7 +1570,7 @@
    "security": "מניף",
    "capital_pct": 3.46,
    "voting_pct": 3.46,
-   "market_cap_m": 44.2,
+   "market_cap_m": 45.9,
    "as_of": "2026-03-04"
   },
   {
@@ -1578,7 +1578,7 @@
    "security": "מניף",
    "capital_pct": 2.29,
    "voting_pct": 2.29,
-   "market_cap_m": 29.2,
+   "market_cap_m": 30.3,
    "as_of": "2026-03-31"
   },
   {
@@ -1586,7 +1586,7 @@
    "security": "מניף",
    "capital_pct": 0.95,
    "voting_pct": 0.95,
-   "market_cap_m": 12.1,
+   "market_cap_m": 12.5,
    "as_of": "2026-09-30"
   },
   {
@@ -1594,7 +1594,7 @@
    "security": "מניף",
    "capital_pct": 0.69,
    "voting_pct": 0.69,
-   "market_cap_m": 8.8,
+   "market_cap_m": 9.1,
    "as_of": "2026-09-30"
   },
   {
@@ -1602,7 +1602,7 @@
    "security": "מניף",
    "capital_pct": 0.46,
    "voting_pct": 0.46,
-   "market_cap_m": 5.8,
+   "market_cap_m": 6.0,
    "as_of": "2026-09-30"
   },
   {
@@ -1619,7 +1619,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-17"
   },
   {
    "name": "דואק מאור מאיר",
@@ -1755,7 +1755,7 @@
   }
  ],
  "board_as_of": "2025-07-01",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -1765,12 +1765,12 @@
     "name": "מניף אגח ב",
     "type": "אג\"ח",
     "par": 233220300,
-    "market_value_m": 245.021,
-    "price": 105.06,
+    "market_value_m": 245.091,
+    "price": 105.09,
     "coupon": 7.22,
     "linkage": "לא צמוד",
     "redemption": "2028-07-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1216720,
@@ -1779,12 +1779,12 @@
     "name": "מניף אגח ג",
     "type": "אג\"ח",
     "par": 346300000,
-    "market_value_m": 354.196,
-    "price": 102.28,
+    "market_value_m": 353.538,
+    "price": 102.09,
     "coupon": 6.4,
     "linkage": "לא צמוד",
     "redemption": "2029-11-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1234947,
@@ -1793,20 +1793,20 @@
     "name": "מניף אגח ד",
     "type": "אג\"ח",
     "par": 189304000,
-    "market_value_m": 185.234,
-    "price": 97.85,
+    "market_value_m": 186.597,
+    "price": 98.57,
     "coupon": 5.37,
     "linkage": "לא צמוד",
     "redemption": "2032-03-31",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 768824300,
-   "total_market_value_m": 784.451,
+   "total_market_value_m": 785.226,
    "avg_coupon": 6.395132211611938,
-   "avg_years_to_final": 3.1349873470007847,
+   "avg_years_to_final": 3.1158223914908594,
    "final_redemption_by_year": {
     "2028": 233220300,
     "2029": 346300000,

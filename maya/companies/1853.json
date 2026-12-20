@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 66.15,
    "voting_pct": 66.15,
-   "market_cap_m": 345.5,
+   "market_cap_m": 349.4,
    "as_of": "2026-10-09"
   },
   {
@@ -814,7 +814,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.75,
    "voting_pct": 4.75,
-   "market_cap_m": 24.8,
+   "market_cap_m": 25.0,
    "as_of": "2026-01-20"
   },
   {
@@ -822,7 +822,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.08,
    "voting_pct": 4.08,
-   "market_cap_m": 21.3,
+   "market_cap_m": 21.5,
    "as_of": "2026-09-30"
   },
   {
@@ -830,7 +830,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.05,
    "voting_pct": 4.05,
-   "market_cap_m": 21.1,
+   "market_cap_m": 21.4,
    "as_of": "2025-09-30"
   },
   {
@@ -1029,7 +1029,7 @@
   }
  ],
  "board_as_of": "2026-11-29",
- "parties_as_of": "2026-12-11",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -1039,12 +1039,12 @@
     "name": "בלאקאדג' אגח ד",
     "type": "אג\"ח",
     "par": 171442990,
-    "market_value_m": 170.551,
-    "price": 99.48,
+    "market_value_m": 171.82,
+    "price": 100.22,
     "coupon": 7.15,
     "linkage": "לא צמוד",
     "redemption": "2029-04-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1206663,
@@ -1053,12 +1053,12 @@
     "name": "בלאקאדג' אגח ג",
     "type": "אג\"ח",
     "par": 92692159,
-    "market_value_m": 93.61,
-    "price": 100.99,
+    "market_value_m": 94.064,
+    "price": 101.48,
     "coupon": 7.0,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1228782,
@@ -1066,24 +1066,24 @@
     "symbol": "בלקג.ק5",
     "name": "בלאקאדג' אגח ה",
     "type": "אג\"ח",
-    "par": 82572355,
-    "market_value_m": 78.031,
-    "price": 94.5,
+    "par": 80828012,
+    "market_value_m": 77.805,
+    "price": 96.26,
     "coupon": 7.4,
     "linkage": "לא צמוד",
     "redemption": "2030-09-30",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 346707504,
-   "total_market_value_m": 342.192,
-   "avg_coupon": 7.169437897427222,
-   "avg_years_to_final": 2.723074957151504,
+   "total_par": 344963161,
+   "total_market_value_m": 343.68899999999996,
+   "avg_coupon": 7.168272035575416,
+   "avg_years_to_final": 2.698477567374476,
    "final_redemption_by_year": {
     "2029": 264135149,
-    "2030": 82572355
+    "2030": 80828012
    }
   },
   "history": [
@@ -1094,6 +1094,10 @@
    {
     "date": "2026-12-13",
     "total_par": 346707504
+   },
+   {
+    "date": "2026-12-20",
+    "total_par": 344963161
    }
   ]
  }

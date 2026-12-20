@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-13"
+  "built": "2026-12-20"
  },
  "metrics": {
   "total_assets": {
@@ -2679,7 +2679,7 @@
    "security": "מטריקס",
    "capital_pct": 47.67,
    "voting_pct": 47.67,
-   "market_cap_m": 5577.1,
+   "market_cap_m": 5325.6,
    "as_of": "2026-06-24"
   },
   {
@@ -2687,7 +2687,7 @@
    "security": "מטריקס",
    "capital_pct": 6.54,
    "voting_pct": 6.54,
-   "market_cap_m": 764.7,
+   "market_cap_m": 730.2,
    "as_of": "2026-09-30"
   },
   {
@@ -2695,7 +2695,7 @@
    "security": "מטריקס",
    "capital_pct": 3.51,
    "voting_pct": 3.51,
-   "market_cap_m": 410.8,
+   "market_cap_m": 392.2,
    "as_of": "2026-09-30"
   },
   {
@@ -2703,7 +2703,7 @@
    "security": "מטריקס",
    "capital_pct": 3.49,
    "voting_pct": 3.49,
-   "market_cap_m": 408.2,
+   "market_cap_m": 389.8,
    "as_of": "2026-09-30"
   },
   {
@@ -2711,7 +2711,7 @@
    "security": "מטריקס",
    "capital_pct": 1.72,
    "voting_pct": 1.72,
-   "market_cap_m": 201.7,
+   "market_cap_m": 192.6,
    "as_of": "2026-09-30"
   },
   {
@@ -2719,7 +2719,7 @@
    "security": "מטריקס",
    "capital_pct": 0.28,
    "voting_pct": 0.28,
-   "market_cap_m": 33.1,
+   "market_cap_m": 31.6,
    "as_of": "2026-09-30"
   },
   {
@@ -2727,7 +2727,7 @@
    "security": "מטריקס",
    "capital_pct": 0.24,
    "voting_pct": 0.24,
-   "market_cap_m": 28.4,
+   "market_cap_m": 27.1,
    "as_of": "2025-03-13"
   },
   {
@@ -2735,7 +2735,7 @@
    "security": "מטריקס",
    "capital_pct": 0.1,
    "voting_pct": 0.1,
-   "market_cap_m": 11.1,
+   "market_cap_m": 10.6,
    "as_of": "2026-02-25"
   },
   {
@@ -2825,20 +2825,13 @@
    "holdings": []
   },
   {
-   "name": "נבו ברנר",
+   "name": "אסף ברנשטיין",
    "positions": [
     "סמנכ\"ל כספים"
    ],
    "financial_expert": null,
    "audit_committee": null,
-   "holdings": [
-    {
-     "security": "מטריקס אפ 03/23",
-     "balance": 27500.0,
-     "capital_pct": 0.0,
-     "as_of": "2026-10-22"
-    }
-   ]
+   "holdings": []
   },
   {
    "name": "ישראל גבירץ",
@@ -2962,22 +2955,6 @@
    ]
   },
   {
-   "name": "ניצן אלון",
-   "positions": [
-    "סמנכ\"ל אסטרטגיה ויו\"ר מטריקס דיפנס"
-   ],
-   "financial_expert": null,
-   "audit_committee": null,
-   "holdings": [
-    {
-     "security": "מטריקס אפ 03/23",
-     "balance": 22500.0,
-     "capital_pct": 0.0,
-     "as_of": "2026-09-30"
-    }
-   ]
-  },
-  {
    "name": "זיו מנדל",
    "positions": [
     "סמנכ\"ל בכיר ומנהל אשכול הכולל את חטיבות מערכות עסקיות,  R&D  services, חטיבת שירותי מומחים ויועצים"
@@ -2994,8 +2971,8 @@
    ]
   }
  ],
- "board_as_of": "2026-05-20",
- "parties_as_of": "2026-12-11",
+ "board_as_of": "2026-12-15",
+ "parties_as_of": "2026-12-18",
  "bonds": {
   "series": [
    {
@@ -3005,12 +2982,12 @@
     "name": "מטריקס אגח ב",
     "type": "אג\"ח",
     "par": 237902623,
-    "market_value_m": 242.28,
-    "price": 101.84,
+    "market_value_m": 242.256,
+    "price": 101.83,
     "coupon": 4.1,
     "linkage": "לא צמוד",
     "redemption": "2030-02-01",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 1235969,
@@ -3019,12 +2996,12 @@
     "name": "מטריקס אג 2",
     "type": "אג\"ח להמרה",
     "par": 297028000,
-    "market_value_m": 288.711,
-    "price": 97.2,
+    "market_value_m": 287.82,
+    "price": 96.9,
     "coupon": 0.5,
     "linkage": "לא צמוד",
     "redemption": "2031-02-02",
-    "price_date": "2026-12-11"
+    "price_date": "2026-12-18"
    },
    {
     "id": 4450219,
@@ -3044,9 +3021,9 @@
   "summary": {
    "count": 3,
    "total_par": 834930623,
-   "total_market_value_m": 530.991,
+   "total_market_value_m": 530.076,
    "avg_coupon": 2.101047698478836,
-   "avg_years_to_final": 3.6939817038229115,
+   "avg_years_to_final": 3.674816748312987,
    "final_redemption_by_year": {
     "2030": 237902623,
     "2031": 297028000
