@@ -41,3 +41,28 @@ Not in git; made locally:
   `cache/problems.txt` as `SCAN NOT TRANSCRIBED`.
 - After each refresh look at the `REVIEW` lines in the log (all notes: `cache/problems.txt`), above all `MEMO LINK TO CHECK`, `PRIVATE BILL NOT IN KNESSET DATA` and
   `SCAN SPONSOR DIFFERS`.
+
+## Files
+- `build_db.py`: reads agendas and decisions, matches them to Knesset bills, builds the database, exports and site file.
+- `tazkirim.py`: reads tazkirim.gov.il and matches memoranda to committee drafts.
+- `scanned_agendas.json`: bill numbers, titles and lead sponsors of the 13 scanned agendas, read by eye.
+- `memo_links.json`: memorandum matches decided by reading.
+- `cache/` (not in git): downloads, OCR and `problems.txt`. Safe to delete; the next run downloads it all again.
+
+## What was done (2026-12-24)
+1. Pilot on the 3 latest agendas, then all 66 agenda files since February 2025 (1,259 items, 440 published decisions).
+2. Scans: OCR misread too many bill numbers, so the 13 scanned agendas were transcribed from the page images.
+3. Check of the 53 text agendas: every bill number in the PDF text was compared with the database. It found one missing
+   bill (פ/6761, two bills under one item), now included.
+4. Sponsors: the Knesset data omits some lead sponsors (e.g. פ/5451, פ/4953). They are now added from the agenda or decision.
+5. tazkirim.gov.il added: 188 memoranda and 939 draft regulations. 98 memoranda were linked to a committee bill, 65
+   automatically (all read through) and 33 by reading. Two are judgement calls, noted in `memo_links.json`: the July 2025
+   economic aid plan and the June 2025 land tax amendment.
+6. The site's paging repeats some items and drops others, so `tazkirim.fetch` re-reads months that come out short.
+7. Page built at `/legislation/`, weekly job added to `refresh_all.py`, pipeline moved here from
+   `MyPythonScripts/legislation_committee`.
+
+## Open points
+- חק/2102 (13.7.2025, the government reversing its withdrawal of a bill) is marked "אחר - לבדיקה" and needs a person's reading.
+- Memoranda from before February 2025 could be added to fill in early-2025 government drafts.
+- The tazkirim email alert in the lobbybot repo is separate from this and is still paused.
