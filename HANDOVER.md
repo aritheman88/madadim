@@ -36,6 +36,7 @@ Then the new owner re-checks Settings → Pages → custom domain.
 | `/lobbyists/` | `lobbyists/lobbyists_data.json` | `refresh_all.py` runs the lobbybot repo's `lobbyists/export_lobbyist_data.py` (reads RDS) | active |
 | `/trade/` | `trade/data/*.json` | `trade_refresh.py`, weekly (needs the Lobby99-trade checkout + RDS) | active |
 | `/maya/` | `maya/` | `pipelines/maya/` (MAYA, ISA iXBRL, SEC), weekly; see its README | active. **Never delete `pipelines/maya/data/snapshots/`**: it is the only history for MAYA-only companies. Optional `pipelines/maya/.env` with `SEC_USER_AGENT` |
+| `/legislation/` | `legislation/legislation_data.json` | `refresh_all.py` runs `pipelines/legislation/build_db.py --refresh`; see its README. Needs the lobbybot checkout, PyMuPDF and, for scanned agendas, Tesseract with Hebrew | active. Look for `REVIEW` lines in the refresh log |
 | `/gas/` | `gas/gas_data.json`, `gas/benchmarks.json` | `gas/gas_export.py` and `benchmark exports.py`, by hand | **frozen** (2026-12-01): source DB is not part of the handover; data stays as is |
 | `/isi/` | `isi/*.json` | built from a local SQLite of Standards Institute protocols | **frozen** (2026-12-01) |
 
@@ -45,7 +46,7 @@ Then the new owner re-checks Settings → Pages → custom domain.
    or set the Windows environment variable `TRADE_APP_DIR` to its `israel-import-map` folder.
    For `/lobbyists`, also clone `lobbybot` next to it (or set `LOBBYBOT_DIR`): the export
    script lives there and uses lobbybot's `.env` for the RDS login.
-2. Install Python 3.11+ and: `pip install requests openpyxl beautifulsoup4 psycopg2-binary python-dotenv`.
+2. Install Python 3.11+ and: `pip install requests openpyxl beautifulsoup4 psycopg2-binary python-dotenv pymupdf playwright`.
    (The trade app has its own `requirements.txt`.)
 3. Copy `.env.example` to `.env` and fill in the API keys. (RDS credentials go in the
    lobbybot checkout's `.env`. For the export alone, a read-only login is enough.)

@@ -88,6 +88,9 @@ JOBS = [
     ("OWID world energy",        REPO,      ["worldenergy/owid_energy_export.py"], "worldenergy/energy_data.json"),
     ("Lobbyist site JSON",       LOBBY_DIR, ["export_lobbyist_data.py", "--out", str(REPO / "lobbyists" / "lobbyists_data.json")],
                                                                                "lobbyists/lobbyists_data.json"),
+    # Needs the lobbybot checkout too (gov.il / tazkirim fetchers). Lines starting REVIEW in the log are for a person.
+    ("Legislation",              REPO,      ["pipelines/legislation/build_db.py", "--refresh", "--site", str(REPO / "legislation" / "legislation_data.json")],
+                                                                               "legislation/legislation_data.json"),
 ]
 
 # Top-level JSON keys whose value is a bare ISO date / datetime are treated as
