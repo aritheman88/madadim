@@ -8,7 +8,7 @@
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0d0f14;--surface:#161922;--border:#252a35;--text:#e2e8f0;--muted:#6b7585;--accent:#4ade80;--warn:#f59e0b;--danger:#f87171;}
+:root{--bg:#0d0f14;--surface:#161922;--border:#252a35;--text:#e2e8f0;--muted:#6b7585;--accent:#4ade80;--warn:#f59e0b;--danger:#f87171;--link:#7dd3fc;}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(4px);}
 .overlay.hidden{display:none;}
 .modal{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:32px 36px;max-width:480px;width:90%;text-align:center;direction:rtl;}
@@ -122,6 +122,49 @@ td .src a:hover{text-decoration:underline;}
 .sec details{margin-top:6px;font-size:.78rem;}
 .sec details summary{cursor:pointer;color:var(--muted);}
 .docs a{display:inline-block;margin:2px 0 2px 14px;}
+/* chat */
+.chat-fab{position:fixed;left:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:60;background:var(--accent);color:var(--bg);border:none;border-radius:24px;padding:11px 18px;font-family:'IBM Plex Sans Hebrew',sans-serif;font-weight:600;font-size:.88rem;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.45);}
+.chat-fab:hover{filter:brightness(1.08);}
+.chat{position:fixed;top:0;bottom:0;left:0;width:min(460px,100vw);z-index:70;background:var(--surface);border-right:1px solid var(--border);display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .22s ease;box-shadow:8px 0 30px rgba(0,0,0,.5);}
+.chat.open{transform:translateX(0);}
+.chat{left:auto;right:0;border-right:none;border-left:1px solid var(--border);transform:translateX(102%);box-shadow:-8px 0 30px rgba(0,0,0,.5);}  /* the bill drawer opens on the left */
+.chat-head{display:flex;align-items:center;gap:8px;padding:14px 16px;padding-top:calc(14px + env(safe-area-inset-top));border-bottom:1px solid var(--border);}
+.chat-head b{font-size:.92rem;}
+.chat-head .btn{margin-right:auto;}
+.chat-head .btn + .btn{margin-right:0;}
+.chat-note{font-size:.68rem;color:var(--muted);padding:8px 16px;border-bottom:1px solid var(--border);line-height:1.6;}
+.chat-log{flex:1;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:12px;}
+.msg{max-width:100%;font-size:.86rem;line-height:1.75;border-radius:8px;padding:10px 13px;}
+.msg.user{align-self:flex-start;background:#4ade801f;border:1px solid #4ade8044;white-space:pre-wrap;max-width:88%;}
+.msg.bot{background:var(--bg);border:1px solid var(--border);}
+.msg.bot p{margin:0 0 8px;} .msg.bot p:last-child{margin-bottom:0;}
+.msg.bot ul,.msg.bot ol{margin:4px 18px 8px 0;} .msg.bot li{margin:2px 0;}
+.msg.bot a{color:var(--link);border-bottom:1px dotted var(--link);}
+.msg.bot a:hover{text-decoration:none;}
+.msg.bot a.ext{color:#fbbf24;border-bottom-color:#fbbf24;}
+.msg details li a{font-family:'IBM Plex Sans Hebrew',sans-serif;}
+.msg.err{background:#f8717114;border:1px solid #f8717155;color:#fecaca;}
+.msg details{margin-top:8px;font-size:.72rem;color:var(--muted);}
+.msg details summary{cursor:pointer;}
+.msg details li{list-style:none;margin:2px 0;font-family:'IBM Plex Mono',monospace;font-size:.68rem;}
+.thinking{color:var(--muted);font-size:.8rem;font-family:'IBM Plex Mono',monospace;}
+.thinking::after{content:"";animation:dots 1.2s steps(4) infinite;}
+@keyframes dots{0%{content:"";}25%{content:".";}50%{content:"..";}75%{content:"...";}}
+.chat-examples{display:flex;flex-direction:column;gap:6px;}
+.chat-examples button{text-align:right;background:var(--bg);border:1px solid var(--border);color:var(--text);border-radius:6px;padding:8px 10px;font-family:inherit;font-size:.8rem;cursor:pointer;line-height:1.5;}
+.chat-examples button:hover{border-color:var(--accent);}
+.chat-form{display:flex;gap:8px;padding:12px 16px;padding-bottom:calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--border);}
+.chat-form textarea{flex:1;resize:none;height:62px;background:var(--bg);border:1px solid var(--border);color:var(--text);border-radius:6px;padding:8px 10px;font-family:inherit;font-size:.86rem;outline:none;}
+.chat-form textarea:focus{border-color:var(--accent);}
+.chat-form button{background:var(--accent);color:var(--bg);border:none;border-radius:6px;padding:0 16px;font-weight:600;font-family:inherit;cursor:pointer;}
+.chat-form button:disabled{opacity:.4;cursor:not-allowed;}
+@media (max-width:760px){ .chat-form textarea{font-size:16px;} .chat-fab{left:14px;bottom:calc(14px + env(safe-area-inset-bottom));} }
+.chat-head .btn{padding:6px 12px;border-radius:4px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.72rem;}
+.msg.bot table.mdt{border-collapse:collapse;margin:4px 0 10px;font-size:.78rem;width:100%;}
+.msg.bot table.mdt th,.msg.bot table.mdt td{border:1px solid var(--border);padding:4px 7px;text-align:right;vertical-align:top;}
+.msg.bot table.mdt th{color:var(--muted);font-weight:400;}
+.chat-head .btn:hover{border-color:var(--accent);color:var(--accent);}
+
 .field input[type=date]{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);color-scheme:dark;padding:7px 6px;font-size:.74rem;border-radius:4px;}
 .ttl{min-width:240px;}
 .only-m{display:none;}
@@ -298,6 +341,22 @@ function checkPassword(){
     </div>
   </div>
 </div>
+
+<button class="chat-fab" id="chatFab" onclick="toggleChat(true)">✦ שאלו את מאגר החקיקה</button>
+<aside class="chat" id="chat" aria-label="צ׳אט">
+  <div class="chat-head">
+    <b>✦ שאלו את מאגר החקיקה</b>
+    <button class="btn" onclick="newChat()">שיחה חדשה</button>
+    <button class="btn" onclick="toggleChat(false)" aria-label="סגירה">✕</button>
+  </div>
+  <div class="chat-note">עוזר מחקר (Claude) שמחפש במאגר שבדף: תזכירים, סדרי היום והחלטות ועדת השרים, ומצב ההצעות והצבעות במליאה. הוא עלול לטעות. "לא נמצאה החלטה" אינו התנגדות.</div>
+  <div class="chat-log" id="chatLog"></div>
+  <form class="chat-form" onsubmit="sendChat(event)">
+    <textarea id="chatIn" maxlength="2000" placeholder="למשל: אילו הצעות חוק פרטיות על דיור נדונו בוועדת השרים השנה?"
+      onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendChat(event)}"></textarea>
+    <button id="chatSend">שליחה</button>
+  </form>
+</aside>
 
 <div class="drawer" id="drawer">
   <div class="drawer-head">
@@ -531,6 +590,110 @@ function download(){
   XLSX.utils.book_append_sheet(wb, ws, tab === 'regs' ? 'חקיקת משנה' : 'הצעות חוק ותזכירים');
   XLSX.writeFile(wb, `legislation_${tab}_${DB.generated}.xlsx`);
 }
+
+// ---------------------------------------------------------------- chat
+// Lambda madadim-legislation-chat (pipelines/legislation/chat/app.py); tools in pipelines/legislation/legtools.py.
+const CHAT_URL = 'https://btweygxtd6y7fwdiqcimwekkg40frsvw.lambda-url.eu-central-1.on.aws/';
+const TOOL_HE = {search_bills:'חיפוש הצעות', get_bill:'פרטי הצעה', committee_meeting:'סדר יום', vote_details:'הצבעה',
+                 mk_votes:'הצבעות ח"כ', search_regulations:'חיפוש תקנות', run_sql:'שאילתה במאגר', web_search:'חיפוש ברשת'};
+const EXAMPLES = ['מה עומד על סדר היום של ועדת השרים בישיבה האחרונה?',
+                  'לכמה הצעות חוק פרטיות התנגדה ועדת השרים מאז 2025, ומי הגישו הכי הרבה מהן?',
+                  'אילו טיוטות תקנות בנושא חשמל ואנרגיה פורסמו להערות הציבור?'];
+let CHAT = [];
+try { CHAT = JSON.parse(sessionStorage.getItem('legislation_chat') || '[]'); } catch(e) {}
+
+function toggleChat(open){
+  $('chat').classList.toggle('open', open);
+  $('chatFab').style.display = open ? 'none' : '';
+  if(open){ renderChat(); setTimeout(() => $('chatIn').focus(), 150); }
+}
+function newChat(){ CHAT = []; saveChat(); renderChat(); }
+function saveChat(){ try { sessionStorage.setItem('legislation_chat', JSON.stringify(CHAT)); } catch(e) {} }
+
+// A small, safe markdown subset: text is escaped first; site links only to #id=... / #tab=regs&id=...
+function md(s){
+  const inline = t => esc(t)
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/\[([^\]]+)\]\((#(?:tab=regs&amp;)?id=[A-Za-z0-9_-]+)\)/g, (m, label, href) => `<a href="${href.replace(/&amp;/g, '&')}" class="int">${label}</a>`)
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, (m, label, href) =>
+      `<a href="${href.replace(/"/g,'%22')}" target="_blank" rel="noopener nofollow" class="ext">${label} ↗</a>`);
+  const out = []; let list = null, table = null;
+  const cells = l => l.replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+  for(const raw of s.split('\n')){
+    const line = raw.trim();
+    if(/^\|.*\|$/.test(line)){                           // markdown table row
+      if(list){ out.push(`</${list.tag}>`); list = null; }
+      if(/^\|[\s:|-]+\|$/.test(line)) continue;           // the |---| separator
+      const row = cells(line);
+      if(!table){ table = true; out.push('<table class="mdt"><tr>' + row.map(c => `<th>${inline(c)}</th>`).join('') + '</tr>'); }
+      else out.push('<tr>' + row.map(c => `<td>${inline(c)}</td>`).join('') + '</tr>');
+      continue;
+    }
+    if(table){ out.push('</table>'); table = null; }
+    const li = line.match(/^(?:[-*•]|\d+[.)])\s+(.*)$/);
+    if(li){
+      const tag = /^\d/.test(line) ? 'ol' : 'ul';
+      if(!list || list.tag !== tag){ if(list) out.push(`</${list.tag}>`); list = {tag}; out.push(`<${tag}>`); }
+      out.push(`<li>${inline(li[1])}</li>`); continue;
+    }
+    if(list){ out.push(`</${list.tag}>`); list = null; }
+    if(!line) continue;
+    const h = line.match(/^#{1,4}\s+(.*)$/);
+    out.push(h ? `<p><b>${inline(h[1])}</b></p>` : `<p>${inline(line)}</p>`);
+  }
+  if(list) out.push(`</${list.tag}>`);
+  if(table) out.push('</table>');
+  return out.join('');
+}
+function stepLabel(s){
+  const i = s.input || {};
+  const what = [i.query && s.tool === 'run_sql' ? 'SQL' : i.query, i.bill, i.date, i.date_from && `מ-${i.date_from}`, i.name, i.vote_id,
+                i.decision, i.knesset_status, i.submitted_by, i.ministry].filter(Boolean).join(' · ');
+  return `${TOOL_HE[s.tool] || s.tool}${what ? ': ' + what : ''}`;
+}
+function renderChat(pending){
+  const log = $('chatLog');
+  if(!CHAT.length && !pending){
+    log.innerHTML = `<div class="thinking" style="animation:none">אפשר לשאול על הצעות חוק, החלטות ועדת השרים, תזכירים, תקנות והצבעות. דוגמאות:</div>
+      <div class="chat-examples">${EXAMPLES.map(q => `<button type="button" onclick="askExample(this)">${esc(q)}</button>`).join('')}</div>`;
+    return;
+  }
+  log.innerHTML = CHAT.map(m => m.role === 'user' ? `<div class="msg user">${esc(m.content)}</div>`
+    : m.error ? `<div class="msg err">${esc(m.content)}</div>`
+    : `<div class="msg bot">${md(m.content)}${m.sources && m.sources.length ? `<details><summary>מקורות מהרשת (${m.sources.length})</summary><ul>${m.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title)} ↗</a></li>`).join('')}</ul></details>` : ''}${m.steps && m.steps.length ? `<details><summary>מה נבדק (${m.steps.length})</summary><ul>${m.steps.map(s => `<li>${esc(stepLabel(s))}</li>`).join('')}</ul></details>` : ''}</div>`
+  ).join('') + (pending ? '<div class="thinking">מחפש ובודק במאגר (עד כדקה–שתיים)</div>' : '');
+  log.scrollTop = log.scrollHeight;
+}
+function askExample(btn){ $('chatIn').value = btn.textContent; sendChat(); }
+async function sendChat(e){
+  if(e) e.preventDefault();
+  const input = $('chatIn'), btn = $('chatSend');
+  const q = input.value.trim();
+  if(!q || btn.disabled) return;
+  CHAT.push({role:'user', content:q}); input.value = ''; btn.disabled = true;
+  saveChat(); renderChat(true);
+  const history = [];   // text only: questions and earlier answers, no errors
+  for(const m of CHAT){ if(m.error){ history.pop(); continue; } history.push({role:m.role, content:m.content}); }
+  try{
+    const r = await fetch(CHAT_URL, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({messages: history.slice(-12)})});
+    const d = await r.json().catch(() => ({}));
+    if(r.ok && d.answer) CHAT.push({role:'assistant', content:d.answer, steps:d.steps || [], sources:d.sources || []});
+    else CHAT.push({role:'assistant', error:true, content:d.error || `שגיאה (${r.status}). נסו שוב.`});
+  } catch(err){
+    CHAT.push({role:'assistant', error:true, content:'אין חיבור לשרת הצ׳אט. נסו שוב.'});
+  }
+  btn.disabled = false; saveChat(); renderChat();
+}
+// a bill or regulation cited in an answer opens in the drawer; on phones the chat steps aside
+$('chatLog').addEventListener('click', e => {
+  const a = e.target.closest('a.int');
+  if(!a) return;
+  e.preventDefault();
+  const h = new URLSearchParams(a.getAttribute('href').slice(1)), t = h.get('tab') === 'regs' ? 'regs' : 'bills';
+  if(t !== tab) setTab(t);
+  if(window.innerWidth <= 760) toggleChat(false);
+  openItem(h.get('id'));
+});
 
 init();
 </script>

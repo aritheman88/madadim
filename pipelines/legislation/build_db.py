@@ -5,7 +5,7 @@ decision pages (gov.il)    -> support / oppose / approve + conditions
 Knesset OData              -> official title and full sponsor list of private bills
 Knesset OData V4 (knesset.py) -> Knesset status, documents and plenum votes
 
-    python build_db.py [--since 2025-02-01] [--refresh] [--site FILE]
+    python build_db.py [--since 2025-02-01] [--refresh] [--site FILE] [--upload]
 
 Reads public sites only and sends nothing. Rebuilds legislation.sqlite, .xlsx
 and .csv from scratch. Downloads are kept in cache/; the two gov.il feeds are
@@ -669,6 +669,7 @@ def main(since, refresh, site_file=None):
                     d['gov'], f"https://www.gov.il/he/pages/{d['page']}"))
     add_tazkirim(db, [tazkirim.row(x) for f in laws for x in f.result()], since)
     vote_results = knesset.add(db, cached_json, refresh, problem)
+    add_site_ids(db)
     db.commit()
     check_not_smaller(db)
     export(db)
@@ -682,6 +683,15 @@ def main(since, refresh, site_file=None):
         if p.startswith(('SCAN NOT TRANSCRIBED', 'MEMO LINK TO CHECK', 'PRIVATE BILL NOT', 'NO ITEMS', 'NO AGENDA FILE', 'DECISION NOT PARSED', 'MEMO CLAIMED')):
             print('REVIEW', p[:300])
     print(len(agendas), 'agendas,', len(decs), 'decisions,', len(problems), 'notes in cache/problems.txt')
+
+
+def upload():
+    """The chat's copy of the database: the /laws chat's bucket, object legislation.sqlite (see chat/deploy.sh)."""
+    acct = subprocess.run(['aws', 'sts', 'get-caller-identity', '--query', 'Account', '--output', 'text'],
+                          capture_output=True, text=True, check=True).stdout.strip()
+    subprocess.run(['aws', 's3', 'cp', str(HERE / 'legislation.sqlite'), f's3://madadim-laws-data-{acct}-eu-central-1/legislation.sqlite',
+                    '--only-show-errors', '--region', 'eu-central-1'], check=True)
+    print('uploaded legislation.sqlite for the chat')
 
 
 def check_not_smaller(db):
@@ -700,6 +710,19 @@ def check_not_smaller(db):
     prev.close()
 
 
+def site_id(p_number, knesset_num, memo_url, title):
+    """A stable id for links to a bill on the site: bill_id is renumbered by every build."""
+    if p_number:
+        return f"p{knesset_num}-{p_number}"
+    return (memo_url and memo_url.rsplit('/', 1)[-1]) or 't' + hashlib.sha1(title.encode()).hexdigest()[:10]
+
+
+def add_site_ids(db):
+    db.execute('CREATE TABLE site_ids(bill_id INT PRIMARY KEY REFERENCES bills, site_id TEXT UNIQUE)')
+    db.executemany('INSERT INTO site_ids VALUES(?,?)', [(r[0], site_id(*r[1:])) for r in db.execute(
+        'SELECT bill_id, p_number, knesset_num, memo_url, title FROM combined')])
+
+
 def write_site(db, path, since):
     """The data file of madadim.net/legislation. Empty fields are left out."""
     db.row_factory = sqlite3.Row
@@ -712,9 +735,7 @@ def write_site(db, path, since):
     kx = knesset_site(db, slim)
     bills = []
     for r in db.execute('SELECT * FROM combined'):
-        memo = r['memo_url'] and r['memo_url'].rsplit('/', 1)[-1]
-        # a stable id for links: bill_id is renumbered by every build
-        uid = f"p{r['knesset_num']}-{r['p_number']}" if r['p_number'] else memo or 't' + hashlib.sha1(r['title'].encode()).hexdigest()[:10]
+        uid = site_id(r['p_number'], r['knesset_num'], r['memo_url'], r['title'])
         bills.append(slim({'id': uid, 'k': r['kind'], 't': r['title'], 'p': r['p_number'], 'kn': r['knesset_num'], 'by': r['submitted_by'],
                            'mp': r['memo_published'], 'cu': r['comments_until'], 'cm': r['comments'], 'sn': r['short_notice'], 'tp': r['topics'],
                            'm': meetings[r['bill_id']], 'dec': decisions[r['bill_id']], 'g': r['gazette'], 'gu': r['gazette_url'], 's': r['summary'],
@@ -864,5 +885,8 @@ if __name__ == '__main__':
     ap.add_argument('--since', default='2025-02-01')
     ap.add_argument('--refresh', action='store_true')
     ap.add_argument('--site', metavar='FILE')
+    ap.add_argument('--upload', action='store_true', help='copy legislation.sqlite to S3 for the site chat (chat/app.py)')
     a = ap.parse_args()
     main(a.since, a.refresh, a.site)
+    if a.upload:
+        upload()

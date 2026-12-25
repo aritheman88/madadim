@@ -9,7 +9,7 @@ Shown at madadim.net/legislation (page: `legislation/index.html`, behind the sha
 
     python build_db.py                                   # rebuild from cache/
     python build_db.py --refresh                         # also fetch new agendas, decisions and memoranda
-    python build_db.py --refresh --site ../../legislation/legislation_data.json   # what refresh_all.py runs weekly
+    python build_db.py --refresh --upload --site ../../legislation/legislation_data.json   # what refresh_all.py runs weekly
 
 Needs `pymupdf openpyxl requests playwright python-dotenv`, a lobbybot checkout in some folder above this one or in
 `LOBBYBOT_DIR` (gov.il and tazkirim fetchers) and, for scanned agendas, Tesseract plus `conflicts_of_interest/tessdata`.
@@ -26,6 +26,26 @@ Not in git; made locally:
   `plenum_votes` (with for/against/abstain counts) and `plenum_vote_mks`.
 - Site files (in git): `legislation/legislation_data.json` and `legislation/legislation_data_votes.json` (how each MK
   voted; the page loads it only when someone opens a vote).
+
+## The chat box (live since 2026-12-25)
+
+"✦ שאלו את מאגר החקיקה" on the page posts to the Lambda Function URL `madadim-legislation-chat`
+(eu-central-1), code `chat/app.py` + `legtools.py`. Built like the /laws chat (`pipelines/laws/chat/`) and
+**sharing its budget**: the same API key (`pipelines/laws/.env`, Console workspace madadim-laws, $50/month for
+both chats), the same S3 bucket (object `legislation.sqlite`) and the same DynamoDB table (keys `leg#...`).
+claude-sonnet-5-5, effort high, up to 16 model calls and 3 web searches per question, server-side refusal fallback.
+Tools (`legtools.py`): search_bills, get_bill, committee_meeting, vote_details, mk_votes, search_regulations, and
+run_sql (one read-only SELECT: read-only connection, an authorizer that allows only reads, 8 s limit, 500 rows).
+Answers link bills as `#id=<site id>` (table `site_ids`), which the page opens in the bill drawer.
+
+Guards: 30 questions per IP per day, **$2/day for this chat** (env `MAX_PER_IP`, `MAX_DAY_USD`), reserved
+concurrency 3, 12 messages per conversation, 2,000 characters per question. The database in S3 is replaced by
+the weekly refresh (`--upload`); a warm Lambda checks for a new copy hourly.
+
+Measured 2026-12-25 (5 test questions: the 27.12 agenda, drafts per ministry, a bill's history, a plenum vote,
+transport regulations): $0.039-0.052 each, $0.24 in all, 12-20 s, 2-4 tool steps; answers correct and linked.
+Deploy or update: `bash chat/deploy.sh` (`--db` also uploads the database). Spend today:
+`aws dynamodb get-item --region eu-central-1 --table-name madadim-laws-chat-usage --key '{"pk":{"S":"leg#day#YYYY-MM-DD"}}'`.
 
 ## Sources and matching
 - Agendas: gov.il PMO publications feed. Decisions: gov.il policies feed, matched by bill number (פ/) or, for
@@ -63,6 +83,7 @@ Not in git; made locally:
 - `build_db.py`: reads agendas and decisions, matches them to Knesset bills, builds the database, exports and site file.
 - `tazkirim.py`: reads tazkirim.gov.il and matches memoranda to committee drafts.
 - `knesset.py`: links bills to the Knesset and reads their status, documents and plenum votes.
+- `legtools.py`, `chat/app.py`, `chat/deploy.sh`: the site chat (see above).
 - `scanned_agendas.json`: bill numbers, titles and lead sponsors of the 13 scanned agendas, read by eye.
 - `memo_links.json`: memorandum matches decided by reading.
 - `cache/` (not in git): downloads, OCR and `problems.txt`. Safe to delete; the next run downloads it all again.
@@ -85,6 +106,8 @@ Not in git; made locally:
    taken the June 2025 draft's decision and memorandum). Transport ordinance draft linked to memorandum no. 141.
 2. Knesset status, documents, plenum votes and per-MK votes added (`knesset.py`), shown on the page as a column, a
    filter and a section in each bill's panel, and in the xlsx.
+
+3. Chat box added (see "The chat box").
 
 ## Open points
 - חק/2102 (13.7.2025, the government reversing its withdrawal of a bill) is marked "אחר - לבדיקה" and needs a person's reading.

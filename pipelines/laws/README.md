@@ -97,6 +97,9 @@ in the corpus, mark what it couldn't confirm "(לא אומת בנוסח החוק
 separate "עדכונים מהרשת" section with links. `laws.db` sits in the private bucket `madadim-laws-data-<acct>-eu-central-1` and is
 copied to `/tmp` on a cold start (~20 s first answer, then ~10-25 s).
 
+Shared since 2026-12-25 with the madadim.net/legislation chat (`pipelines/legislation/chat/`): it uses this
+key and workspace, this bucket (object `legislation.sqlite`) and this usage table (keys `leg#...`, its own $2/day).
+
 Money guards, outermost first:
 - Claude Console: workspace **madadim-laws** has a **$50/month** limit (the Lobby 99 org's $70 cap
   also applies). The Lambda's key belongs to that workspace and is read from `pipelines/laws/.env`
