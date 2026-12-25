@@ -454,9 +454,21 @@ def amendment(title):
     return m and m[1]
 
 
+GEMATRIA = dict(zip('אבגדהוזחטיכלמנסעפצקרשת', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400]))
+
+
+def heb_year(title):
+    m = re.search(r'התש([א-ת]*)["״\']?([א-ת])\b', title)
+    return m and sum(GEMATRIA.get(c, 0) for c in m[1] + m[2])
+
+
 def same_draft(a, b):
-    """Non-private items: same title, ignoring the year (it differs between listings)."""
+    """Non-private items: same title, with the Hebrew year allowed to differ by one (it differs between
+    listings). Two years apart is a new draft with a generic title, e.g. מיסוי מקרקעין (תיקון) 2025 and 2026."""
     if amendment(a) and amendment(b) and amendment(a) != amendment(b):
+        return False
+    ya, yb = heb_year(a), heb_year(b)
+    if ya and yb and abs(ya - yb) > 1:
         return False
     ka, kb = (key(re.sub(r',? ?התש[^ ]*|- אשרור.*|של חה"כ.*|\((?:ה"ח|פ/).*|- דיון.*', '', t)) for t in (a, b))
     return similar(ka, kb) > .95 or min(len(ka), len(kb)) > 45 and (ka.startswith(kb) or kb.startswith(ka))
