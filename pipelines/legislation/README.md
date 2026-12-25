@@ -2,7 +2,8 @@
 
 Since February 2025, in one place: government bill memoranda (תזכירי חוק) and draft secondary legislation from
 tazkirim.gov.il, and every bill on the agendas of ועדת השרים לענייני חקיקה with its submitter and, where gov.il
-published one, the committee's decision.
+published one, the committee's decision; and, for bills linked to the Knesset, their Knesset status, documents
+and plenum votes.
 
 Shown at madadim.net/legislation (page: `legislation/index.html`, behind the shared password prompt).
 
@@ -21,6 +22,10 @@ Not in git; made locally:
   decisions with no agenda item on that date; secondary legislation.
 - `legislation_combined.csv`, `legislation.csv` (agenda items), `secondary_legislation.csv`.
 - `legislation.sqlite`: normalised tables, plus the views `combined` and `results`. Source of the site file.
+  Knesset tables: `knesset` (one row per linked bill: status, booklet, merged-into, how it was linked), `knesset_docs`,
+  `plenum_votes` (with for/against/abstain counts) and `plenum_vote_mks`.
+- Site files (in git): `legislation/legislation_data.json` and `legislation/legislation_data_votes.json` (how each MK
+  voted; the page loads it only when someone opens a vote).
 
 ## Sources and matching
 - Agendas: gov.il PMO publications feed. Decisions: gov.il policies feed, matched by bill number (פ/) or, for
@@ -30,13 +35,25 @@ Not in git; made locally:
   memorandum fits. Others were decided by reading and are in `memo_links.json` (`memo: null` = read, no match). `tazkirim.link` says which.
 - On the agenda sheet a decision counts only if its committee date equals the meeting date. The combined view shows the
   latest decision on the bill, whatever its date.
+- Knesset (`knesset.py`, OData **V4**, which has plenum votes): private bills by their פ/ number; items citing a
+  booklet ("ה"ח הממשלה/הכנסת מס' N") by that number plus an agreeing title, since one booklet holds several bills;
+  government drafts by title only when one Knesset government bill fits: same law and subtitle, same amendment number
+  if both give one, Hebrew year equal or one later, no other draft claiming it, and for a bare "(תיקון)" title only if
+  the law had a single government bill in the 25th-26th Knesset. Nothing is checked by hand; doubtful drafts stay
+  unlinked (2026-12-25: 33 of the 138 committee drafts linked by title, 10 items by booklet number, all 715 private bills).
 - The gazette reference (ה"ח = government bill, ס"ח = enacted law, ק"ת = regulations) is as given by tazkirim.gov.il.
 
 ## Caveats
 - **No decision found does not mean opposed.** Most agenda items have no published decision.
 - Memoranda published before February 2025 are not included, so early-2025 government drafts often show none.
 - Private bills appear only if they reached the committee's agenda or decisions; this is not every bill in the Knesset.
-- Secondary legislation is not linked to the committee.
+- Secondary legislation is not linked to the committee, nor to the Knesset's secondary-legislation table (not done:
+  title matching too uncertain).
+- A government draft with no Knesset link may still have been tabled: the automatic rules leave out ambiguous ones.
+- Votes by show of hands have no breakdown. "נוכח" = present, did not vote. The Knesset bill-page links
+  (main.knesset.gov.il LawBill.aspx) could not be opened from this machine to check; they use the long-standing format.
+- `cache/knesset_vote_results.json` keeps the MK results of every vote already read (published votes do not change);
+  deleting it makes the next run read them all again (a few minutes).
 - 13 agendas are scans, read by eye into `scanned_agendas.json`. A new scan falls back to OCR and is reported in
   `cache/problems.txt` as `SCAN NOT TRANSCRIBED`.
 - After each refresh look at the `REVIEW` lines in the log (all notes: `cache/problems.txt`), above all `MEMO LINK TO CHECK`, `PRIVATE BILL NOT IN KNESSET DATA` and
@@ -45,6 +62,7 @@ Not in git; made locally:
 ## Files
 - `build_db.py`: reads agendas and decisions, matches them to Knesset bills, builds the database, exports and site file.
 - `tazkirim.py`: reads tazkirim.gov.il and matches memoranda to committee drafts.
+- `knesset.py`: links bills to the Knesset and reads their status, documents and plenum votes.
 - `scanned_agendas.json`: bill numbers, titles and lead sponsors of the 13 scanned agendas, read by eye.
 - `memo_links.json`: memorandum matches decided by reading.
 - `cache/` (not in git): downloads, OCR and `problems.txt`. Safe to delete; the next run downloads it all again.
@@ -61,6 +79,12 @@ Not in git; made locally:
 6. The site's paging repeats some items and drops others, so `tazkirim.fetch` re-reads months that come out short.
 7. Page built at `/legislation/`, weekly job added to `refresh_all.py`, pipeline moved here from
    `MyPythonScripts/legislation_committee`.
+
+## What was done (2026-12-25)
+1. Agenda of 27.12.2026 added. Fix: drafts two Hebrew years apart are no longer merged (the 2026 land-tax draft had
+   taken the June 2025 draft's decision and memorandum). Transport ordinance draft linked to memorandum no. 141.
+2. Knesset status, documents, plenum votes and per-MK votes added (`knesset.py`), shown on the page as a column, a
+   filter and a section in each bill's panel, and in the xlsx.
 
 ## Open points
 - חק/2102 (13.7.2025, the government reversing its withdrawal of a bill) is marked "אחר - לבדיקה" and needs a person's reading.

@@ -110,6 +110,18 @@ td .src a:hover{text-decoration:underline;}
 .ev{border-right:2px solid var(--border);padding:0 14px 14px 0;font-size:.84rem;line-height:1.7;}
 .ev .d{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--muted);margin-left:8px;}
 .ev .x{color:var(--muted);font-size:.8rem;}
+.vote{padding:8px 0;border-bottom:1px dashed var(--border);font-size:.82rem;line-height:1.6;}
+.vote:last-child{border-bottom:none;}
+.vote .d{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);margin-left:8px;}
+.vote .n{font-family:'IBM Plex Mono',monospace;font-size:.76rem;margin-right:6px;}
+.vote .n .y{color:#86efac;}.vote .n .no{color:#fca5a5;}
+.vote button{background:none;border:1px solid var(--border);color:var(--muted);border-radius:4px;padding:1px 8px;font-size:.7rem;cursor:pointer;margin-right:8px;}
+.vote button:hover{color:var(--text);border-color:var(--muted);}
+.mks{font-size:.76rem;color:var(--muted);line-height:1.7;margin-top:4px;}
+.mks b{color:var(--text);font-weight:600;}
+.sec details{margin-top:6px;font-size:.78rem;}
+.sec details summary{cursor:pointer;color:var(--muted);}
+.docs a{display:inline-block;margin:2px 0 2px 14px;}
 .field input[type=date]{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);color-scheme:dark;padding:7px 6px;font-size:.74rem;border-radius:4px;}
 .ttl{min-width:240px;}
 .only-m{display:none;}
@@ -245,6 +257,10 @@ function checkPassword(){
       </select>
     </div>
     <div class="field" data-tab="bills">
+      <label for="kst">מצב בכנסת</label>
+      <select id="kst" onchange="onFilter()"></select>
+    </div>
+    <div class="field" data-tab="bills">
       <label for="dec">החלטת ועדת השרים (האחרונה)</label>
       <select id="dec" onchange="onFilter()"></select>
     </div>
@@ -265,7 +281,8 @@ function checkPassword(){
     <div class="side-footer">
       <b>"לא נמצאה החלטה" אינו התנגדות.</b> הממשלה מפרסמת החלטות רק לחלק מהסעיפים שעל סדר היום.<br><br>
       הנתונים מפברואר 2025. תזכירים שפורסמו לפני כן אינם כלולים. הצעות פרטיות מופיעות רק אם הגיעו לוועדת השרים.<br><br>
-      המקורות: אתר החקיקה הממשלתי (tazkirim.gov.il), סדרי היום וההחלטות ב-gov.il, ומאגר הכנסת. הקישור בין תזכיר להצעה בוועדה נעשה לפי שם החוק והתאריכים.
+      המקורות: אתר החקיקה הממשלתי (tazkirim.gov.il), סדרי היום וההחלטות ב-gov.il, ומאגר הכנסת. הקישור בין תזכיר להצעה בוועדה נעשה לפי שם החוק והתאריכים.<br><br>
+      מצב בכנסת, מסמכים והצבעות במליאה: מאגר הכנסת (OData). הצעה פרטית מקושרת לפי מס' פ/. טיוטה ממשלתית מקושרת אוטומטית רק כשיש התאמה אחת ברורה (מס' ה"ח, או שם החוק, מס' התיקון והשנה), ולכן חלק מהטיוטות שהונחו בכנסת אינן מקושרות.
     </div>
   </div>
 
@@ -293,10 +310,13 @@ function checkPassword(){
 <script>
 // Data: legislation_data.json, written weekly by pipelines/legislation/build_db.py.
 // Bill fields: k kind, t title, p number, kn Knesset, by submitter, mp memorandum published, cu comments until,
-// m committee meetings [{d,disc,pdf,scan}], dec decisions [{d,r,c,x,n,u}], g/gu gazette, s summary, mu/du memo links, tp topics.
+// m committee meetings [{d,disc,pdf,scan}], dec decisions [{d,r,c,x,n,u}], g/gu gazette, s summary, mu/du memo links, tp topics,
+// kx Knesset {u page, st status, n name, kn Knesset, ser booklet, how link method, mg/mgs merged into + its status, docs [[kind,url]],
+//    v plenum votes [{id,d,o option,s subject,m method,y,n,a}]}. MK votes: legislation_data_votes.json, loaded when asked.
 let DB = null, tab = 'bills', filtered = [], shown = 0, sortKey = 'last', sortDir = -1, cur = null;
 const PAGE = 150, $ = id => document.getElementById(id);
-const FIELDS = ['q', 'kind', 'stage', 'dec', 'topic', 'd1', 'd2'];
+const FIELDS = ['q', 'kind', 'stage', 'kst', 'dec', 'topic', 'd1', 'd2'];
+const NOKX = 'לא נמצאה בכנסת';
 const KIND = { g: 'ממשלתית', p: 'פרטית', o: 'אחר / שלב מתקדם בכנסת' };
 const NONE = 'לא נמצאה החלטה';
 const today = new Date().toLocaleDateString('sv');       // local date, YYYY-MM-DD
@@ -330,12 +350,16 @@ async function init(){
     b.dates = [b.mp, ...b.m.map(x => x.d), ...b.dec.map(x => x.d)].filter(Boolean).sort();
     b.last = b.dates[b.dates.length - 1];
     b.topics = (b.tp || '').split(', ').filter(Boolean);
-    b.text = norm([b.t, b.mt, b.by, b.p, b.tp, b.g].filter(Boolean).join(' '));
+    b.kst = b.kx ? (b.kx.st || 'לא ידוע') : '';
+    b.text = norm([b.t, b.mt, b.by, b.p, b.tp, b.g, b.kx && b.kx.n, b.kx && b.kx.ser].filter(Boolean).join(' '));
     b.full = b.text + ' ' + norm([b.s, ...b.dec.map(x => x.x)].filter(Boolean).join(' '));
   }
   $('genDate').textContent = `${fmtN(DB.bills.length)} הצעות חוק ותזכירים · ${fmtN(DB.regs.length)} פריטי חקיקת משנה · מאז ${fmtD(DB.since.from)} · נכון ל-${fmtD(DB.generated)} · סדר היום האחרון שפורסם: ${fmtD(DB.lastAgenda.date)}`;
   const decs = [...new Set(DB.bills.map(b => b.final && b.final.r).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'he'));
   $('dec').innerHTML = '<option value="">הכול</option>' + decs.map(d => `<option>${esc(d)}</option>`).join('') + `<option>${NONE}</option>`;
+  const kn = {};
+  DB.bills.forEach(b => { if(b.kst) kn[b.kst] = (kn[b.kst] || 0) + 1; });
+  $('kst').innerHTML = '<option value="">הכול</option>' + Object.keys(kn).sort((a, b) => kn[b] - kn[a]).map(x => `<option value="${esc(x)}">${esc(x)} (${fmtN(kn[x])})</option>`).join('') + `<option>${NOKX}</option>`;
   const h = new URLSearchParams(location.hash.slice(1));
   setTab(h.get('tab') === 'regs' ? 'regs' : 'bills', true);
   FIELDS.forEach(k => { if(h.get(k)) $(k).value = h.get(k); });
@@ -382,6 +406,7 @@ function onFilter(debounce){
     (!(v.d1 || v.d2) || b.dates.some(d => (!v.d1 || d >= v.d1) && (!v.d2 || d <= v.d2))) &&
     (!bills || (
       (!v.kind || b.k === KIND[v.kind]) &&
+      (!v.kst || (v.kst === NOKX ? !b.kx : b.kst === v.kst)) &&
       (!v.dec || (v.dec === NONE ? !b.final && b.m.length : b.final && b.final.r === v.dec)) &&
       (!v.stage || (v.stage === 'memo' ? b.mp : v.stage === 'cmt' ? b.last && (b.m.length || b.final) : b.mp && !b.m.length && !b.final)))));
   render();
@@ -390,10 +415,10 @@ function onFilter(debounce){
 }
 
 const COLS = {
-  bills: [['last', 'עדכון אחרון'], ['t', 'שם החוק'], ['k', 'סוג', 1], ['by', 'הוגש על ידי', 1], ['mp', 'תזכיר', 1], ['meet', 'ישיבות', 1], ['dec', 'החלטת ועדת השרים'], ['g', 'רשומות', 1]],
+  bills: [['last', 'עדכון אחרון'], ['t', 'שם החוק'], ['k', 'סוג', 1], ['by', 'הוגש על ידי', 1], ['mp', 'תזכיר', 1], ['meet', 'ישיבות', 1], ['dec', 'החלטת ועדת השרים'], ['kst', 'בכנסת', 1], ['g', 'רשומות', 1]],
   regs: [['last', 'פורסם'], ['t', 'שם'], ['by', 'משרד'], ['cu', 'הערות עד'], ['tp', 'נושאים', 1], ['g', 'רשומות', 1]],
 };
-const val = { dec: b => b.final ? b.final.r : '', meet: b => b.m.length };
+const val = { dec: b => b.final ? b.final.r : '', meet: b => b.m.length, kst: b => b.kst };
 const get = (b, k) => val[k] ? val[k](b) : b[k] ?? '';
 function setSort(k){
   sortDir = sortKey === k ? -sortDir : ['last', 'mp', 'cu', 'meet'].includes(k) ? -1 : 1;
@@ -418,7 +443,7 @@ function renderMore(){
     if(tab === 'regs') return start + `<td class="ttl">${esc(b.t)}${openTag(b)}</td><td class="by">${esc(by(b))}</td><td class="mono">${fmtD(b.cu)}</td><td class="by hide-m">${esc(b.tp || '')}</td>` + gz;
     return start + `<td class="ttl">${esc(b.t)}${b.p ? `<span class="sub">פ/${b.p}/${b.kn}</span>` : ''}<span class="sub only-m">${esc(by(b))}</span>${openTag(b)}</td>` +
       `<td class="by hide-m">${esc(b.k)}</td><td class="by hide-m">${esc(by(b))}</td><td class="mono hide-m">${fmtD(b.mp)}</td><td class="mono hide-m">${b.m.length || ''}</td>` +
-      `<td>${b.final ? badge(b.final) : b.m.length ? `<span class="by">${NONE}</span>` : ''}</td>` + gz;
+      `<td>${b.final ? badge(b.final) : b.m.length ? `<span class="by">${NONE}</span>` : ''}</td><td class="by hide-m">${esc(b.kst)}</td>` + gz;
   }).join('');
   $('rows').insertAdjacentHTML('beforeend', html);
   shown += PAGE;
@@ -448,12 +473,43 @@ function openItem(id){
   $('dBody').innerHTML =
     `<div class="sec"><h3>${tab === 'regs' ? 'משרד' : 'הוגש על ידי'}</h3><p>${esc(b.by || 'לא צוין')}</p></div>` +
     `<div class="sec"><h3>השתלשלות</h3>${ev.map(([d, x]) => `<div class="ev"><span class="d">${fmtD(d)}</span>${x}</div>`).join('')}</div>` +
+    (b.kx ? kxHtml(b.kx) : '') +
     (b.g ? `<div class="sec"><h3>פרסום ברשומות (לפי אתר התזכירים)</h3><p>${esc(b.g)}</p>${link(b.gu, '↗ לקובץ ברשומות')}</div>` : '') +
     (b.s ? `<div class="sec"><h3>תקציר מתוך התזכיר</h3><p>${esc(b.s)}</p></div>` : '');
   $('dBody').scrollTop = 0;
   $('drawer').classList.add('show');
   writeHash();
 }
+// ---- the Knesset
+const HOW = { 'מספר פ/': "לפי מס' פ/", 'מספר ה"ח': 'לפי מספר ה"ח שבסדר היום', 'שם החוק': 'אוטומטית, לפי שם החוק, מס׳ התיקון והשנה' };
+function kxHtml(k){
+  const main = (k.docs || []).filter(d => d[0] !== 'חומר רקע'), bg = (k.docs || []).filter(d => d[0] === 'חומר רקע');
+  const docLink = d => link(d[1], `⬇ ${esc(d[0])}${/\.docx?$/i.test(d[1]) ? ' (Word)' : ''}`);
+  const votes = (k.v || []).map(v => `<div class="vote" id="vote-${v.id}"><span class="d">${fmtD(v.d.slice(0, 10))} ${esc(v.d.slice(11, 16))}</span>${esc(v.o || '')}${v.s ? ` <span class="x">· ${esc(v.s)}</span>` : ''}` +
+    (v.y != null ? `<span class="n"><span class="y">${v.y} בעד</span> · <span class="no">${v.n} נגד</span>${v.a ? ` · ${v.a} נמנעו` : ''}</span><button onclick="showMks(${v.id})">מי הצביע</button>`
+                 : ` <span class="x">· ${esc(v.m || '')}, ללא פירוט</span>`) + `<div class="mks" id="mks-${v.id}"></div></div>`).join('');
+  return `<div class="sec"><h3>בכנסת</h3><p><span class="badge">${esc(k.st || 'מצב לא ידוע')}</span>${k.ser ? ` <span class="x">${esc(k.ser)}</span>` : ''}</p>` +
+    (k.n ? `<p class="x">${esc(k.n)}${k.kn ? ` · הכנסת ה-${k.kn}` : ''}</p>` : '') +
+    (k.mg ? `<p class="x">מוזגה לתוך: ${esc(k.mg)}${k.mgs ? ` (${esc(k.mgs)})` : ''}</p>` : '') +
+    `<p class="x">קושרה ${esc(HOW[k.how] || k.how || '')}</p><div>${link(k.u, '↗ באתר הכנסת')}</div>` +
+    (main.length ? `<div class="docs">${main.map(docLink).join('')}</div>` : '') +
+    (bg.length ? `<details><summary>חומר רקע (${bg.length})</summary><div class="docs">${bg.map(docLink).join('')}</div></details>` : '') + `</div>` +
+    (votes ? `<div class="sec"><h3>הצבעות במליאה (${k.v.length})</h3>${votes}</div>` : '');
+}
+let VOTES = null;
+async function showMks(id){
+  const box = $('mks-' + id);
+  if(box.innerHTML){ box.innerHTML = ''; return; }
+  box.textContent = 'טוען...';
+  try{
+    if(!VOTES){ const r = await fetch('legislation_data_votes.json', { cache: 'no-cache' }); if(!r.ok) throw new Error('HTTP ' + r.status); VOTES = await r.json(); }
+  } catch(e){ box.textContent = 'שגיאה בטעינה: ' + e.message; return; }
+  const g = { y: [], n: [], a: [], p: [] };
+  (VOTES.v[id] || []).forEach(([mk, c]) => (g[c] || (g[c] = [])).push(VOTES.mk[mk] || mk));
+  const NAME = { y: 'בעד', n: 'נגד', a: 'נמנעו', p: 'נוכחים שלא הצביעו' };
+  box.innerHTML = Object.keys(NAME).filter(c => g[c].length).map(c => `<div><b>${NAME[c]} (${g[c].length}):</b> ${g[c].map(esc).join(', ')}</div>`).join('') || 'אין פירוט';
+}
+
 const decHtml = x => ` ${badge(x)}<div class="x">${esc(x.x || '')}</div><div>${link(x.u, `↗ החלטה ${esc(x.n)}`)}</div>`;
 function closeDrawer(){ $('drawer').classList.remove('show'); cur = null; if(DB) writeHash(); }
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closeDrawer(); });
@@ -468,6 +524,7 @@ function download(){
     'ישיבות ועדת השרים': b.m.map(x => fmtD(x.d)).join(', '), 'החלטה אחרונה': b.final ? b.final.r : b.m.length ? NONE : '', 'בתנאים': b.final ? (b.final.c ? 'כן' : 'לא') : '',
     'תאריך ההחלטה': b.final ? fmtD(b.final.d) : '', 'נוסח ההחלטה': b.final ? cut(b.final.x) : '', 'כל ההחלטות': b.dec.map(x => `${fmtD(x.d)}: ${x.r} (${x.n})`).join('; '),
     'רשומות': b.g, 'נושאים': b.tp, 'תקציר התזכיר': cut(b.s), 'קישור לתזכיר': b.mu, 'קישור להחלטה': b.final ? b.final.u : '',
+    'מצב בכנסת': b.kst, 'שם בכנסת': b.kx ? b.kx.n : '', 'ה"ח': b.kx ? b.kx.ser : '', 'הצבעות במליאה': b.kx && b.kx.v ? b.kx.v.length : '', 'קישור לאתר הכנסת': b.kx ? b.kx.u : '',
   });
   const wb = XLSX.utils.book_new(), ws = XLSX.utils.json_to_sheet(rows);
   wb.Workbook = { Views: [{ RTL: true }] };

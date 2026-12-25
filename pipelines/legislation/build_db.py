@@ -3,6 +3,7 @@
 agenda PDFs (gov.il)       -> items, sponsor as printed, bill number
 decision pages (gov.il)    -> support / oppose / approve + conditions
 Knesset OData              -> official title and full sponsor list of private bills
+Knesset OData V4 (knesset.py) -> Knesset status, documents and plenum votes
 
     python build_db.py [--since 2025-02-01] [--refresh] [--site FILE]
 
@@ -32,6 +33,7 @@ def beside(path):
 
 sys.path.insert(0, str(Path(os.environ['LOBBYBOT_DIR']) / 'pmo' if os.environ.get('LOBBYBOT_DIR') else beside('lobbybot/pmo')))
 import gov_il_common as gov
+import knesset
 import tazkirim
 
 TESSERACT = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
@@ -666,6 +668,7 @@ def main(since, refresh, site_file=None):
                    (d['number'], d['date'], d['title'], bid, label, cond, operative(texts[d['page']]),
                     d['gov'], f"https://www.gov.il/he/pages/{d['page']}"))
     add_tazkirim(db, [tazkirim.row(x) for f in laws for x in f.result()], since)
+    vote_results = knesset.add(db, cached_json, refresh, problem)
     db.commit()
     check_not_smaller(db)
     export(db)
@@ -673,6 +676,7 @@ def main(since, refresh, site_file=None):
         write_site(db, Path(site_file), since)
     db.close()
     os.replace(tmp, HERE / 'legislation.sqlite')
+    knesset.save_results(CACHE, vote_results)
     (CACHE / 'problems.txt').write_text('\n'.join(problems), encoding='utf-8')
     for p in problems:                                      # what a person should look at
         if p.startswith(('SCAN NOT TRANSCRIBED', 'MEMO LINK TO CHECK', 'PRIVATE BILL NOT', 'NO ITEMS', 'NO AGENDA FILE', 'DECISION NOT PARSED', 'MEMO CLAIMED')):
@@ -686,7 +690,9 @@ def check_not_smaller(db):
     if not old.exists():
         return
     prev = sqlite3.connect(old)
-    for t in ('meetings', 'agenda_items', 'decisions', 'tazkirim'):
+    for t in ('meetings', 'agenda_items', 'decisions', 'tazkirim', 'knesset', 'plenum_votes'):
+        if not prev.execute("SELECT 1 FROM sqlite_master WHERE name=?", (t,)).fetchone():
+            continue                                        # a table the last build did not have yet
         a, b = (x.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0] for x in (prev, db))
         if b < a * .98:
             prev.close()
@@ -703,6 +709,7 @@ def write_site(db, path, since):
         meetings[r['bill_id']].append(slim({'d': r['meeting_date'], 'disc': r['discussion'], 'pdf': r['pdf_url'], 'scan': r['scanned']}))
     for r in db.execute('SELECT * FROM decisions WHERE bill_id NOT NULL ORDER BY committee_date, number'):
         decisions[r['bill_id']].append(slim({'d': r['committee_date'], 'r': r['decision'], 'c': r['conditional'], 'x': r['text'], 'n': r['number'], 'u': r['url']}))
+    kx = knesset_site(db, slim)
     bills = []
     for r in db.execute('SELECT * FROM combined'):
         memo = r['memo_url'] and r['memo_url'].rsplit('/', 1)[-1]
@@ -711,7 +718,7 @@ def write_site(db, path, since):
         bills.append(slim({'id': uid, 'k': r['kind'], 't': r['title'], 'p': r['p_number'], 'kn': r['knesset_num'], 'by': r['submitted_by'],
                            'mp': r['memo_published'], 'cu': r['comments_until'], 'cm': r['comments'], 'sn': r['short_notice'], 'tp': r['topics'],
                            'm': meetings[r['bill_id']], 'dec': decisions[r['bill_id']], 'g': r['gazette'], 'gu': r['gazette_url'], 's': r['summary'],
-                           'mt': r['memo_title'], 'mu': r['memo_url'], 'du': r['draft_url']}))
+                           'mt': r['memo_title'], 'mu': r['memo_url'], 'du': r['draft_url'], 'kx': kx.get(r['bill_id'])}))
     if len({b['id'] for b in bills}) != len(bills):
         raise RuntimeError('site ids are not unique')
     regs = [slim({'id': r['activity_id'], 't': r['title'], 'by': r['ministry'], 'mp': r['published'], 'cu': r['comments_until'], 'cm': r['comments'],
@@ -722,7 +729,34 @@ def write_site(db, path, since):
     path.write_text(json.dumps({'generated': date.today().isoformat(), 'since': {'from': since},
                                 'lastAgenda': {'date': db.execute('SELECT MAX(meeting_date) FROM meetings').fetchone()[0]},
                                 'bills': bills, 'regs': regs}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # how each MK voted, loaded by the page only when a vote is opened
+    code = {'בעד': 'y', 'נגד': 'n', 'נמנע': 'a', 'נוכח': 'p'}
+    mks, votes = {}, collections.defaultdict(list)
+    for r in db.execute('SELECT vote_id, mk_id, mk_name, result FROM plenum_vote_mks ORDER BY vote_id, mk_name'):
+        mks[r['mk_id']] = r['mk_name']
+        votes[r['vote_id']].append([r['mk_id'], code.get(r['result'], r['result'])])
+    path.with_name(path.stem + '_votes.json').write_text(json.dumps({'mk': mks, 'v': votes}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     db.row_factory = None
+
+
+def knesset_site(db, slim):
+    """{bill_id: what happened in the Knesset} for the site file."""
+    order = {k: i for i, k in enumerate(knesset.DOC_ORDER)}
+    docs, votes = collections.defaultdict(list), collections.defaultdict(list)
+    for r in db.execute('SELECT * FROM knesset_docs ORDER BY updated, url'):
+        docs[r['knesset_bill_id']].append([r['kind'], r['url']])
+    for r in db.execute('SELECT * FROM plenum_votes ORDER BY time, vote_id'):
+        v = slim({'id': r['vote_id'], 'd': r['time'], 'o': r['for_option'], 's': r['subject'], 'm': r['method']})
+        if r['yes'] is not None:                            # counts are kept even when 0; none = a show of hands, no breakdown
+            v.update(y=r['yes'], n=r['no'], a=r['abstain'])
+        votes[r['knesset_bill_id']].append(v)
+    out = {}
+    for r in db.execute('SELECT * FROM knesset'):
+        k = r['knesset_bill_id']
+        out[r['bill_id']] = slim({'u': r['url'], 'st': r['status'], 'n': r['name'], 'kn': r['knesset_num'], 'ser': r['series'], 'how': r['how'],
+                                  'mg': r['merged_into_name'], 'mgs': r['merged_into_status'],
+                                  'docs': sorted(docs[k], key=lambda d: order.get(d[0], len(order))), 'v': votes[k]})
+    return out
 
 
 def add_tazkirim(db, rows, since):
@@ -771,13 +805,14 @@ def export(db):
     wb = Workbook()
     combined = db.execute("""SELECT kind, title, p_number, submitted_by, memo_published, comments_until, comments, first_meeting, last_meeting, meetings,
         COALESCE(decision, CASE WHEN first_meeting IS NULL THEN 'לא נמצא בסדרי היום' ELSE ? END), CASE conditional WHEN 1 THEN 'כן' WHEN 0 THEN 'לא' END,
-        decision_date, decisions, gazette, topics, decision_text, summary, memo_url, draft_url, agenda_url, decision_url, gazette_url FROM combined""", (NO_DECISION,)).fetchall()
+        decision_date, decisions, gazette, topics, decision_text, summary, memo_url, draft_url, agenda_url, decision_url, gazette_url,
+        k.status, k.url FROM combined LEFT JOIN knesset k USING(bill_id)""", (NO_DECISION,)).fetchall()
     heads = ['סוג', 'שם החוק', "מס' פ/", 'הוגש על ידי', 'פרסום התזכיר', 'הערות הציבור עד', "מס' הערות", 'ישיבת ועדה ראשונה', 'ישיבת ועדה אחרונה',
              "מס' ישיבות", 'החלטה אחרונה', 'בתנאים?', 'תאריך ההחלטה', "מס' החלטות", 'רשומות (לפי אתר תזכירים)', 'נושאים', 'נוסח ההחלטה', 'תקציר התזכיר',
-             'קישור לתזכיר', 'נוסח התזכיר', 'סדר היום (PDF)', 'קישור להחלטה', 'קישור לרשומות']
+             'קישור לתזכיר', 'נוסח התזכיר', 'סדר היום (PDF)', 'קישור להחלטה', 'קישור לרשומות', 'סטטוס בכנסת', 'קישור לאתר הכנסת']
     write_csv('legislation_combined.csv', heads, combined)
-    sheet(wb.active, 'מאגר משולב', heads, combined, (12, 55, 9, 34, 12, 12, 9, 12, 12, 9, 22, 9, 12, 9, 16, 22, 50, 60, 30, 30, 30, 30, 30),
-          dates=(4, 5, 7, 8, 12), links=(18, 19, 20, 21, 22), color=10)
+    sheet(wb.active, 'מאגר משולב', heads, combined, (12, 55, 9, 34, 12, 12, 9, 12, 12, 9, 22, 9, 12, 9, 16, 22, 50, 60, 30, 30, 30, 30, 30, 26, 30),
+          dates=(4, 5, 7, 8, 12), links=(18, 19, 20, 21, 22, 24), color=10)
     sheet(wb.create_sheet(), 'סעיפי סדר היום', HEADERS, rows, (12, 7, 12, 55, 9, 38, 13, 22, 9, 70, 11, 30, 40, 40, 10), dates=(0,), links=(12, 13), color=7)
     extra = db.execute("""SELECT committee_date, number, title, decision, CASE conditional WHEN 1 THEN 'כן' ELSE 'לא' END, text, url FROM decisions d
         WHERE NOT EXISTS (SELECT 1 FROM results r WHERE r.bill_id=d.bill_id AND r.meeting_date=d.committee_date) ORDER BY 1 DESC, 2""").fetchall()

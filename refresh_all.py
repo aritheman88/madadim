@@ -74,7 +74,7 @@ for _stream in (sys.stdout, sys.stderr):
         pass
 CHILD_ENV = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
 
-# (label, working dir, [command args], output file relative to REPO or None)
+# (label, working dir, [command args], output file relative to REPO, a tuple of them, or None)
 JOBS = [
     ("Bank of Israel",           REPO,      ["boi_update.py"],                 "boi_rates.json"),
     ("World Bank Pink Sheet",    REPO,      ["pink_sheet_update.py"],          "pink_sheet.json"),
@@ -90,7 +90,7 @@ JOBS = [
                                                                                "lobbyists/lobbyists_data.json"),
     # Needs the lobbybot checkout too (gov.il / tazkirim fetchers). Lines starting REVIEW in the log are for a person.
     ("Legislation",              REPO,      ["pipelines/legislation/build_db.py", "--refresh", "--site", str(REPO / "legislation" / "legislation_data.json")],
-                                                                               "legislation/legislation_data.json"),
+                                                                               ("legislation/legislation_data.json", "legislation/legislation_data_votes.json")),
 ]
 
 # Top-level JSON keys whose value is a bare ISO date / datetime are treated as
@@ -206,7 +206,7 @@ def main():
     # Only the jobs' own output files are candidates: anything else that became
     # dirty during the run (e.g. someone working in the repo meanwhile) is left
     # alone, uncommitted. On 2026-12-09 a file written mid-run got pushed.
-    outputs = {out for *_, out in JOBS}
+    outputs = {o for *_, out in JOBS for o in (out if isinstance(out, tuple) else (out,))}
     dirty = dirty_paths()
     touched = [f for f in dirty if f in outputs]
     others = [f for f in dirty if f not in outputs]
