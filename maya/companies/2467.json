@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -611,7 +611,7 @@
   }
  ],
  "board_as_of": "2025-05-21",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -626,7 +626,7 @@
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2032-06-03",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1218676,
@@ -635,12 +635,12 @@
     "name": "איביאי פק אגח א",
     "type": "אג\"ח מובנית",
     "par": 1100000000,
-    "market_value_m": 1198.78,
-    "price": 108.98,
+    "market_value_m": 1199.44,
+    "price": 109.04,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-03-05",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1221720,
@@ -649,12 +649,12 @@
     "name": "איביאי פק אגח ב",
     "type": "אג\"ח מובנית",
     "par": 476589000,
-    "market_value_m": 509.998,
-    "price": 107.01,
+    "market_value_m": 510.236,
+    "price": 107.06,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-05-16",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1223692,
@@ -663,12 +663,12 @@
     "name": "איביאי פק אגח ג",
     "type": "אג\"ח מובנית",
     "par": 800000000,
-    "market_value_m": 859.6,
-    "price": 107.45,
+    "market_value_m": 860.72,
+    "price": 107.59,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-06-24",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1227719,
@@ -676,13 +676,13 @@
     "symbol": "אבאפ.ק4",
     "name": "איביאי פק אגח ד",
     "type": "אג\"ח מובנית",
-    "par": 1300000000,
-    "market_value_m": 1386.71,
-    "price": 106.67,
+    "par": 1892106000,
+    "market_value_m": 2021.337,
+    "price": 106.83,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-08-27",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1230226,
@@ -691,12 +691,12 @@
     "name": "איביאי פק אגח ה",
     "type": "אג\"ח מובנית",
     "par": 506544000,
-    "market_value_m": 532.732,
-    "price": 105.17,
+    "market_value_m": 532.834,
+    "price": 105.19,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2035-10-21",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1235894,
@@ -705,12 +705,12 @@
     "name": "איביאי פק אגח ו",
     "type": "אג\"ח מובנית",
     "par": 600003000,
-    "market_value_m": 622.203,
-    "price": 103.7,
+    "market_value_m": 622.383,
+    "price": 103.73,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2036-02-04",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1239458,
@@ -719,23 +719,23 @@
     "name": "איביאי פק אגח ז",
     "type": "אג\"ח מובנית",
     "par": 850000000,
-    "market_value_m": 874.48,
-    "price": 102.88,
+    "market_value_m": 875.33,
+    "price": 102.98,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2036-04-20",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 8,
-   "total_par": 6388129000,
-   "total_market_value_m": 6747.952,
+   "total_par": 6980235000,
+   "total_market_value_m": 7385.729,
    "avg_coupon": null,
-   "avg_years_to_final": 8.316836075493802,
+   "avg_years_to_final": 8.328855446618306,
    "final_redemption_by_year": {
     "2032": 754993000,
-    "2035": 4183133000,
+    "2035": 4775239000,
     "2036": 1450003000
    }
   },
@@ -743,6 +743,10 @@
    {
     "date": "2026-12-01",
     "total_par": 6388129000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 6980235000
    }
   ]
  }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "רוטשטיין",
    "capital_pct": 49.3,
    "voting_pct": 49.3,
-   "market_cap_m": 490.1,
+   "market_cap_m": 464.3,
    "as_of": "2026-03-25"
   },
   {
@@ -534,7 +534,7 @@
    "security": "רוטשטיין",
    "capital_pct": 8.01,
    "voting_pct": 8.01,
-   "market_cap_m": 79.5,
+   "market_cap_m": 75.4,
    "as_of": "2026-03-25"
   },
   {
@@ -542,7 +542,7 @@
    "security": "רוטשטיין",
    "capital_pct": 5.85,
    "voting_pct": 5.85,
-   "market_cap_m": 58.1,
+   "market_cap_m": 55.0,
    "as_of": "2026-03-27"
   },
   {
@@ -550,7 +550,7 @@
    "security": "רוטשטיין",
    "capital_pct": 4.33,
    "voting_pct": 4.33,
-   "market_cap_m": 43.0,
+   "market_cap_m": 40.8,
    "as_of": "2026-03-25"
   },
   {
@@ -558,7 +558,7 @@
    "security": "רוטשטיין",
    "capital_pct": 1.06,
    "voting_pct": 1.06,
-   "market_cap_m": 10.5,
+   "market_cap_m": 10.0,
    "as_of": "2026-06-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "רוטשטיין",
    "capital_pct": 0.61,
    "voting_pct": 0.61,
-   "market_cap_m": 6.0,
+   "market_cap_m": 5.7,
    "as_of": "2026-03-25"
   },
   {
@@ -788,7 +788,7 @@
   }
  ],
  "board_as_of": "2026-01-19",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -798,12 +798,12 @@
     "name": "רוטשטיין אגח י",
     "type": "אג\"ח",
     "par": 30000000,
-    "market_value_m": 30.366,
-    "price": 101.22,
+    "market_value_m": 30.45,
+    "price": 101.5,
     "coupon": 4.48,
     "linkage": "לא צמוד",
     "redemption": "2027-07-14",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1204189,
@@ -812,12 +812,12 @@
     "name": "רוטשטיין אגח יב",
     "type": "אג\"ח",
     "par": 100005000,
-    "market_value_m": 104.775,
-    "price": 104.77,
+    "market_value_m": 104.755,
+    "price": 104.75,
     "coupon": 7.33,
     "linkage": "לא צמוד",
     "redemption": "2028-01-14",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1212646,
@@ -826,12 +826,12 @@
     "name": "רוטשטיין אגח יג",
     "type": "אג\"ח",
     "par": 90636000,
-    "market_value_m": 96.981,
-    "price": 107.0,
+    "market_value_m": 96.745,
+    "price": 106.74,
     "coupon": 3.45,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-01-14",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1230762,
@@ -840,20 +840,20 @@
     "name": "רוטשטיין אגח יד",
     "type": "אג\"ח",
     "par": 234617000,
-    "market_value_m": 241.116,
-    "price": 102.77,
+    "market_value_m": 240.013,
+    "price": 102.3,
     "coupon": 5.19,
     "linkage": "לא צמוד",
     "redemption": "2033-01-14",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
    "total_par": 455258000,
-   "total_market_value_m": 473.238,
+   "total_market_value_m": 471.963,
    "avg_coupon": 5.26688840174143,
-   "avg_years_to_final": 4.010818046148311,
+   "avg_years_to_final": 3.991653090638387,
    "final_redemption_by_year": {
     "2027": 30000000,
     "2028": 100005000,

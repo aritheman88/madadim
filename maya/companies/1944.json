@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -804,9 +804,9 @@
   {
    "name": "כלל ביטוח-נוסטר",
    "security": "מכלול מימון",
-   "capital_pct": 24.79,
-   "voting_pct": 24.79,
-   "market_cap_m": 174.2,
+   "capital_pct": 24.78,
+   "voting_pct": 24.78,
+   "market_cap_m": 172.6,
    "as_of": "2026-07-20"
   },
   {
@@ -814,7 +814,7 @@
    "security": "מכלול מימון",
    "capital_pct": 18.06,
    "voting_pct": 18.06,
-   "market_cap_m": 126.9,
+   "market_cap_m": 125.7,
    "as_of": "2025-12-02"
   },
   {
@@ -822,7 +822,7 @@
    "security": "מכלול מימון",
    "capital_pct": 10.86,
    "voting_pct": 10.86,
-   "market_cap_m": 76.3,
+   "market_cap_m": 75.6,
    "as_of": "2025-12-02"
   },
   {
@@ -830,7 +830,7 @@
    "security": "מכלול מימון",
    "capital_pct": 8.85,
    "voting_pct": 8.85,
-   "market_cap_m": 62.2,
+   "market_cap_m": 61.6,
    "as_of": "2026-01-08"
   },
   {
@@ -838,7 +838,7 @@
    "security": "מכלול מימון",
    "capital_pct": 7.05,
    "voting_pct": 7.05,
-   "market_cap_m": 49.5,
+   "market_cap_m": 49.0,
    "as_of": "2026-06-30"
   },
   {
@@ -846,16 +846,16 @@
    "security": "מכלול מימון",
    "capital_pct": 7.0,
    "voting_pct": 7.0,
-   "market_cap_m": 49.2,
+   "market_cap_m": 48.7,
    "as_of": "2026-09-30"
   },
   {
    "name": "זיו צבי",
    "security": "מכלול מימון",
-   "capital_pct": 1.42,
-   "voting_pct": 1.42,
-   "market_cap_m": 10.0,
-   "as_of": "2025-12-02"
+   "capital_pct": 1.41,
+   "voting_pct": 1.41,
+   "market_cap_m": 9.8,
+   "as_of": "2026-12-03"
   },
   {
    "name": "נוקד בונדס ש.מג",
@@ -905,9 +905,9 @@
     },
     {
      "security": "מכלול מימון",
-     "balance": 719448.0,
-     "capital_pct": 1.42,
-     "as_of": "2025-12-02"
+     "balance": 712748.0,
+     "capital_pct": 1.41,
+     "as_of": "2026-12-03"
     }
    ]
   },
@@ -1032,13 +1032,13 @@
      "security": "מכלול מימון",
      "balance": 535980.0,
      "capital_pct": 1.06,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-23"
     },
     {
      "security": "מכלול מימון3/22",
-     "balance": 189304.0,
-     "capital_pct": 38.96,
-     "as_of": "2026-12-17"
+     "balance": 181458.0,
+     "capital_pct": 37.96,
+     "as_of": "2026-12-23"
     }
    ]
   },
@@ -1062,7 +1062,7 @@
   }
  ],
  "board_as_of": "2026-04-19",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -1071,13 +1071,13 @@
     "symbol": "מכלל.ק2",
     "name": "מכלול אגח ב",
     "type": "אג\"ח",
-    "par": 335941680,
-    "market_value_m": 349.615,
-    "price": 104.07,
+    "par": 262910880,
+    "market_value_m": 266.907,
+    "price": 101.52,
     "coupon": 6.6,
     "linkage": "לא צמוד",
     "redemption": "2028-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1227818,
@@ -1096,18 +1096,22 @@
   ],
   "summary": {
    "count": 2,
-   "total_par": 835941680,
-   "total_market_value_m": 349.615,
+   "total_par": 762910880,
+   "total_market_value_m": 266.907,
    "avg_coupon": 6.6,
-   "avg_years_to_final": 1.5277207392197125,
+   "avg_years_to_final": 1.5085557837097878,
    "final_redemption_by_year": {
-    "2028": 335941680
+    "2028": 262910880
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 835941680
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 762910880
    }
   ]
  }

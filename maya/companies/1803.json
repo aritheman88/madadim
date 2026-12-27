@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 42.26,
    "voting_pct": 42.26,
-   "market_cap_m": 3441.9,
+   "market_cap_m": 3695.3,
    "as_of": "2026-08-04"
   },
   {
@@ -534,7 +534,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 10.61,
    "voting_pct": 10.61,
-   "market_cap_m": 864.3,
+   "market_cap_m": 927.9,
    "as_of": "2023-07-04"
   },
   {
@@ -542,7 +542,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 9.35,
    "voting_pct": 9.35,
-   "market_cap_m": 761.3,
+   "market_cap_m": 817.3,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 6.51,
    "voting_pct": 6.51,
-   "market_cap_m": 530.0,
+   "market_cap_m": 569.0,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 4.49,
    "voting_pct": 4.49,
-   "market_cap_m": 365.3,
+   "market_cap_m": 392.2,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 3.87,
    "voting_pct": 3.87,
-   "market_cap_m": 315.1,
+   "market_cap_m": 338.3,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 1.86,
    "voting_pct": 1.86,
-   "market_cap_m": 151.1,
+   "market_cap_m": 162.3,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 1.72,
    "voting_pct": 1.72,
-   "market_cap_m": 139.7,
+   "market_cap_m": 150.0,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 0.44,
    "voting_pct": 0.44,
-   "market_cap_m": 35.6,
+   "market_cap_m": 38.3,
    "as_of": "2026-03-23"
   },
   {
@@ -598,7 +598,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 0.13,
    "voting_pct": 0.13,
-   "market_cap_m": 10.2,
+   "market_cap_m": 11.0,
    "as_of": "2026-09-30"
   },
   {
@@ -606,7 +606,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 0.08,
    "voting_pct": 0.08,
-   "market_cap_m": 6.5,
+   "market_cap_m": 7.0,
    "as_of": "2026-02-24"
   },
   {
@@ -614,7 +614,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 0.05,
    "voting_pct": 0.05,
-   "market_cap_m": 4.3,
+   "market_cap_m": 4.7,
    "as_of": "2026-09-30"
   },
   {
@@ -622,7 +622,7 @@
    "security": "משק אנרגיה",
    "capital_pct": 0.05,
    "voting_pct": 0.05,
-   "market_cap_m": 3.6,
+   "market_cap_m": 3.9,
    "as_of": "2026-08-04"
   },
   {
@@ -870,7 +870,7 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -879,13 +879,13 @@
     "symbol": "משקא.ק2",
     "name": "משק אנרג אגח ב",
     "type": "אג\"ח",
-    "par": 348911000,
-    "market_value_m": 373.649,
-    "price": 107.09,
+    "par": 331465450,
+    "market_value_m": 350.823,
+    "price": 105.84,
     "coupon": 4.18,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1223718,
@@ -894,22 +894,22 @@
     "name": "משק אנרג אגח ג",
     "type": "אג\"ח",
     "par": 582009000,
-    "market_value_m": 624.903,
-    "price": 107.37,
+    "market_value_m": 597.956,
+    "price": 102.74,
     "coupon": 4.78,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 2,
-   "total_par": 930920000,
-   "total_market_value_m": 998.552,
-   "avg_coupon": 4.5551185923602455,
-   "avg_years_to_final": 5.281367515470406,
+   "total_par": 913474450,
+   "total_market_value_m": 948.779,
+   "avg_coupon": 4.562282613377966,
+   "avg_years_to_final": 5.286098975036701,
    "final_redemption_by_year": {
-    "2030": 348911000,
+    "2030": 331465450,
     "2032": 582009000
    }
   },
@@ -917,6 +917,10 @@
    {
     "date": "2026-12-01",
     "total_par": 930920000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 913474450
    }
   ]
  }

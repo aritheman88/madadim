@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -655,7 +655,7 @@
   }
  ],
  "board_as_of": "2026-02-08",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -664,29 +664,33 @@
     "symbol": "דסטנ.ק1",
     "name": "דסטיני אגח א",
     "type": "אג\"ח",
-    "par": 184353740,
-    "market_value_m": 192.207,
-    "price": 104.26,
+    "par": 160819220,
+    "market_value_m": 164.534,
+    "price": 102.31,
     "coupon": 5.19,
     "linkage": "לא צמוד",
     "redemption": "2028-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 184353740,
-   "total_market_value_m": 192.207,
+   "total_par": 160819220,
+   "total_market_value_m": 164.534,
    "avg_coupon": 5.19,
-   "avg_years_to_final": 2.0314852840520192,
+   "avg_years_to_final": 2.0123203285420943,
    "final_redemption_by_year": {
-    "2028": 184353740
+    "2028": 160819220
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 184353740
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 160819220
    }
   ]
  }

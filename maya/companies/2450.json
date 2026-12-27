@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,9 +524,9 @@
   {
    "name": "דהבני ארז",
    "security": "בלדי",
-   "capital_pct": 76.71,
-   "voting_pct": 76.71,
-   "market_cap_m": 1762.2,
+   "capital_pct": 76.66,
+   "voting_pct": 76.66,
+   "market_cap_m": 1706.7,
    "as_of": "2025-01-28"
   },
   {
@@ -534,7 +534,7 @@
    "security": "בלדי",
    "capital_pct": 7.03,
    "voting_pct": 7.03,
-   "market_cap_m": 161.4,
+   "market_cap_m": 156.3,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "בלדי",
    "capital_pct": 1.95,
    "voting_pct": 1.95,
-   "market_cap_m": 44.8,
+   "market_cap_m": 43.4,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "בלדי       אפ 1",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
-   "market_cap_m": 12.4,
+   "market_cap_m": 11.4,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "בלדי       אפ 1",
    "capital_pct": 0.0,
    "voting_pct": 0.0,
-   "market_cap_m": 20.1,
+   "market_cap_m": 18.4,
    "as_of": "2025-01-29"
   }
  ],
@@ -590,7 +590,7 @@
     {
      "security": "בלדי",
      "balance": 30000000.0,
-     "capital_pct": 76.71,
+     "capital_pct": 76.66,
      "as_of": "2025-01-28"
     }
    ]
@@ -706,7 +706,7 @@
   }
  ],
  "board_as_of": "2025-01-01",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -715,29 +715,33 @@
     "symbol": "בלדי.ק1",
     "name": "בלדי אגח 1",
     "type": "אג\"ח",
-    "par": 300000000,
-    "market_value_m": 328.8,
-    "price": 109.6,
+    "par": 285000000,
+    "market_value_m": 309.596,
+    "price": 108.63,
     "coupon": 4.25,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 300000000,
-   "total_market_value_m": 328.8,
+   "total_par": 285000000,
+   "total_market_value_m": 309.596,
    "avg_coupon": 4.25,
-   "avg_years_to_final": 3.033538672142368,
+   "avg_years_to_final": 3.0143737166324436,
    "final_redemption_by_year": {
-    "2030": 300000000
+    "2030": 285000000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 300000000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 285000000
    }
   ]
  }

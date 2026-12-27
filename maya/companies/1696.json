@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -680,7 +680,7 @@
   }
  ],
  "board_as_of": "2026-08-21",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -689,29 +689,33 @@
     "symbol": "ארשי.ק5",
     "name": "אורשי אגח ה",
     "type": "אג\"ח",
-    "par": 136324000,
-    "market_value_m": 141.382,
-    "price": 103.71,
+    "par": 90882666,
+    "market_value_m": 92.055,
+    "price": 101.29,
     "coupon": 7.05055,
     "linkage": "לא צמוד",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 136324000,
-   "total_market_value_m": 141.382,
-   "avg_coupon": 7.05055,
-   "avg_years_to_final": 1.0294318959616702,
+   "total_par": 90882666,
+   "total_market_value_m": 92.055,
+   "avg_coupon": 7.050550000000001,
+   "avg_years_to_final": 1.0102669404517455,
    "final_redemption_by_year": {
-    "2027": 136324000
+    "2027": 90882666
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 136324000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 90882666
    }
   ]
  }

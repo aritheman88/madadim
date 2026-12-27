@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "סלקום",
    "capital_pct": 33.03,
    "voting_pct": 33.03,
-   "market_cap_m": 2038.0,
+   "market_cap_m": 2056.4,
    "as_of": "2025-07-10"
   },
   {
@@ -534,7 +534,7 @@
    "security": "סלקום",
    "capital_pct": 6.96,
    "voting_pct": 6.96,
-   "market_cap_m": 429.6,
+   "market_cap_m": 433.5,
    "as_of": "2025-12-31"
   },
   {
@@ -542,7 +542,7 @@
    "security": "סלקום",
    "capital_pct": 6.67,
    "voting_pct": 6.67,
-   "market_cap_m": 411.7,
+   "market_cap_m": 415.5,
    "as_of": "2025-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "סלקום",
    "capital_pct": 6.63,
    "voting_pct": 6.63,
-   "market_cap_m": 409.3,
+   "market_cap_m": 413.0,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "סלקום",
    "capital_pct": 5.37,
    "voting_pct": 5.37,
-   "market_cap_m": 331.1,
+   "market_cap_m": 334.1,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "סלקום",
    "capital_pct": 3.38,
    "voting_pct": 3.38,
-   "market_cap_m": 208.8,
+   "market_cap_m": 210.7,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "סלקום",
    "capital_pct": 2.41,
    "voting_pct": 2.41,
-   "market_cap_m": 148.6,
+   "market_cap_m": 150.0,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "סלקום",
    "capital_pct": 2.22,
    "voting_pct": 2.22,
-   "market_cap_m": 137.2,
+   "market_cap_m": 138.4,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "סלקום",
    "capital_pct": 2.0,
    "voting_pct": 2.0,
-   "market_cap_m": 123.6,
+   "market_cap_m": 124.8,
    "as_of": "2026-09-30"
   },
   {
@@ -598,7 +598,7 @@
    "security": "סלקום",
    "capital_pct": 0.49,
    "voting_pct": 0.49,
-   "market_cap_m": 30.2,
+   "market_cap_m": 30.4,
    "as_of": "2026-09-30"
   },
   {
@@ -606,7 +606,7 @@
    "security": "סלקום",
    "capital_pct": 0.2,
    "voting_pct": 0.2,
-   "market_cap_m": 12.5,
+   "market_cap_m": 12.6,
    "as_of": "2026-09-30"
   },
   {
@@ -696,15 +696,6 @@
    "holdings": []
   },
   {
-   "name": "סמי בקלש",
-   "positions": [
-    "דירקטור רגיל"
-   ],
-   "financial_expert": true,
-   "audit_committee": false,
-   "holdings": []
-  },
-  {
    "name": "אורי זהבי",
    "positions": [
     "דירקטור רגיל"
@@ -719,6 +710,15 @@
     "דירקטור רגיל"
    ],
    "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
+   "name": "אלכס מילר",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": false,
    "audit_committee": false,
    "holdings": []
   },
@@ -926,8 +926,8 @@
    ]
   }
  ],
- "board_as_of": "2026-05-20",
- "parties_as_of": "2026-12-18",
+ "board_as_of": "2026-12-24",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -937,12 +937,12 @@
     "name": "סלקום אגח יב",
     "type": "אג\"ח",
     "par": 531991444,
-    "market_value_m": 539.971,
-    "price": 101.5,
+    "market_value_m": 540.61,
+    "price": 101.62,
     "coupon": 2.5,
     "linkage": "לא צמוד",
     "redemption": "2028-01-05",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1189190,
@@ -951,12 +951,12 @@
     "name": "סלקום אגח יג",
     "type": "אג\"ח",
     "par": 420677750,
-    "market_value_m": 434.728,
-    "price": 103.34,
+    "market_value_m": 434.308,
+    "price": 103.24,
     "coupon": 4.73,
     "linkage": "לא צמוד",
     "redemption": "2030-01-06",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1251206,
@@ -965,12 +965,12 @@
     "name": "סלקום אגח יד",
     "type": "אג\"ח",
     "par": 250000000,
-    "market_value_m": 248.45,
-    "price": 99.38,
+    "market_value_m": 247.725,
+    "price": 99.09,
     "coupon": 4.45,
     "linkage": "לא צמוד",
     "redemption": "2034-07-05",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1203033,
@@ -990,9 +990,9 @@
   "summary": {
    "count": 4,
    "total_par": 1402669194,
-   "total_market_value_m": 1223.149,
+   "total_market_value_m": 1222.643,
    "avg_coupon": 3.6853728270518915,
-   "avg_years_to_final": 3.094652128772282,
+   "avg_years_to_final": 3.075487173262357,
    "final_redemption_by_year": {
     "2028": 531991444,
     "2030": 420677750,

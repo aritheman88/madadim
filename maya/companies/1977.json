@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,57 +524,57 @@
   {
    "name": "גילאור יניב",
    "security": "פיימנט",
-   "capital_pct": 18.1,
-   "voting_pct": 18.1,
-   "market_cap_m": 25.0,
+   "capital_pct": 18.27,
+   "voting_pct": 18.27,
+   "market_cap_m": 23.9,
    "as_of": "2026-11-20"
   },
   {
    "name": "יוחנן גיא",
    "security": "פיימנט",
-   "capital_pct": 12.57,
-   "voting_pct": 12.57,
-   "market_cap_m": 17.3,
+   "capital_pct": 12.68,
+   "voting_pct": 12.68,
+   "market_cap_m": 16.6,
    "as_of": "2026-11-23"
   },
   {
    "name": "גונן אלון",
    "security": "פיימנט",
-   "capital_pct": 9.27,
-   "voting_pct": 9.27,
-   "market_cap_m": 12.8,
+   "capital_pct": 9.36,
+   "voting_pct": 9.36,
+   "market_cap_m": 12.2,
    "as_of": "2026-12-08"
   },
   {
    "name": "דור אודי",
    "security": "פיימנט",
-   "capital_pct": 8.61,
-   "voting_pct": 8.61,
-   "market_cap_m": 11.9,
+   "capital_pct": 8.69,
+   "voting_pct": 8.69,
+   "market_cap_m": 11.4,
    "as_of": "2025-12-31"
   },
   {
    "name": "יעקובי פיני",
    "security": "פיימנט",
-   "capital_pct": 6.15,
-   "voting_pct": 6.15,
-   "market_cap_m": 8.5,
+   "capital_pct": 6.2,
+   "voting_pct": 6.2,
+   "market_cap_m": 8.1,
    "as_of": "2026-08-03"
   },
   {
    "name": "בר חן שלום",
    "security": "פיימנט",
-   "capital_pct": 5.99,
-   "voting_pct": 5.99,
-   "market_cap_m": 8.2,
+   "capital_pct": 6.05,
+   "voting_pct": 6.05,
+   "market_cap_m": 7.9,
    "as_of": "2023-01-05"
   },
   {
    "name": "בלדי",
    "security": "פיימנט",
-   "capital_pct": 5.74,
-   "voting_pct": 5.74,
-   "market_cap_m": 7.9,
+   "capital_pct": 5.8,
+   "voting_pct": 5.8,
+   "market_cap_m": 7.6,
    "as_of": "2026-06-30"
   },
   {
@@ -583,7 +583,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-23"
   },
   {
    "name": "גילאור יניב",
@@ -604,6 +604,29 @@
  ],
  "board": [
   {
+   "name": "גיא יוחנן",
+   "positions": [
+    "יו\"ר דירקטוריון",
+    "סמנכ\"ל טכנולוגיות ראשי"
+   ],
+   "financial_expert": false,
+   "audit_committee": false,
+   "holdings": [
+    {
+     "security": "פיימנט",
+     "balance": 4864081.0,
+     "capital_pct": 12.68,
+     "as_of": "2026-11-23"
+    },
+    {
+     "security": "פיימנט בע.עניין",
+     "balance": 500000.0,
+     "capital_pct": 0.0,
+     "as_of": "2025-01-19"
+    }
+   ]
+  },
+  {
    "name": "יניב גילאור",
    "positions": [
     "מנכ\"ל ודירקטור"
@@ -614,7 +637,7 @@
     {
      "security": "פיימנט",
      "balance": 7005951.0,
-     "capital_pct": 18.1,
+     "capital_pct": 18.27,
      "as_of": "2026-11-20"
     },
     {
@@ -642,29 +665,6 @@
    "financial_expert": false,
    "audit_committee": true,
    "holdings": []
-  },
-  {
-   "name": "גיא יוחנן",
-   "positions": [
-    "דירקטור רגיל",
-    "סמנכ\"ל טכנולוגיות ראשי"
-   ],
-   "financial_expert": false,
-   "audit_committee": false,
-   "holdings": [
-    {
-     "security": "פיימנט",
-     "balance": 4864081.0,
-     "capital_pct": 12.57,
-     "as_of": "2026-11-23"
-    },
-    {
-     "security": "פיימנט בע.עניין",
-     "balance": 500000.0,
-     "capital_pct": 0.0,
-     "as_of": "2025-01-19"
-    }
-   ]
   },
   {
    "name": "גאני שרה",
@@ -754,22 +754,6 @@
    ]
   },
   {
-   "name": "ניב ארד",
-   "positions": [
-    "סמנכ\"ל גבייה ושירות"
-   ],
-   "financial_expert": null,
-   "audit_committee": null,
-   "holdings": [
-    {
-     "security": "פיימנט אפעובדים",
-     "balance": 30000.0,
-     "capital_pct": 0.0,
-     "as_of": "2026-09-30"
-    }
-   ]
-  },
-  {
    "name": "ניר גימפלביץ'",
    "positions": [
     "מבקר פנימי"
@@ -807,7 +791,7 @@
    ]
   }
  ],
- "board_as_of": "2026-10-01",
- "parties_as_of": "2026-12-18",
+ "board_as_of": "2026-12-23",
+ "parties_as_of": "2026-12-25",
  "bonds": null
 }

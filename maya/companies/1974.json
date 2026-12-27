@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "סופרין",
    "capital_pct": 34.56,
    "voting_pct": 34.56,
-   "market_cap_m": 28.4,
+   "market_cap_m": 27.3,
    "as_of": "2022-12-29"
   },
   {
@@ -534,7 +534,7 @@
    "security": "סופרין",
    "capital_pct": 34.53,
    "voting_pct": 34.53,
-   "market_cap_m": 28.4,
+   "market_cap_m": 27.3,
    "as_of": "2022-12-29"
   },
   {
@@ -830,7 +830,7 @@
   }
  ],
  "board_as_of": "2026-11-18",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -840,12 +840,12 @@
     "name": "סופרין אג א",
     "type": "אג\"ח להמרה",
     "par": 40455000,
-    "market_value_m": 38.918,
-    "price": 96.2,
+    "market_value_m": 37.825,
+    "price": 93.5,
     "coupon": 5.5,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1210236,
@@ -853,13 +853,13 @@
     "symbol": "ספרן.ק2",
     "name": "סופרין אגח ב",
     "type": "אג\"ח",
-    "par": 170000000,
-    "market_value_m": 160.004,
-    "price": 94.12,
+    "par": 153000000,
+    "market_value_m": 141.341,
+    "price": 92.38,
     "coupon": 8.35,
     "linkage": "לא צמוד",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1236900,
@@ -868,23 +868,23 @@
     "name": "סופרין אגח ג",
     "type": "אג\"ח",
     "par": 86966000,
-    "market_value_m": 79.139,
-    "price": 91.0,
+    "market_value_m": 78.687,
+    "price": 90.48,
     "coupon": 6.5,
     "linkage": "לא צמוד",
     "redemption": "2033-03-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 297421000,
-   "total_market_value_m": 278.061,
-   "avg_coupon": 7.421404339303546,
-   "avg_years_to_final": 4.483291147380209,
+   "total_par": 280421000,
+   "total_market_value_m": 257.853,
+   "avg_coupon": 7.365109959667786,
+   "avg_years_to_final": 4.491599068039579,
    "final_redemption_by_year": {
     "2029": 40455000,
-    "2030": 170000000,
+    "2030": 153000000,
     "2033": 86966000
    }
   },
@@ -892,6 +892,10 @@
    {
     "date": "2026-12-01",
     "total_par": 297421000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 280421000
    }
   ]
  }

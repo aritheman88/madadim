@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,25 +524,25 @@
   {
    "name": "תעשיה אווירית",
    "security": "טיאסג'י",
-   "capital_pct": 32.86,
-   "voting_pct": 32.86,
-   "market_cap_m": 307.2,
+   "capital_pct": 32.87,
+   "voting_pct": 32.87,
+   "market_cap_m": 327.9,
    "as_of": "2024-08-01"
   },
   {
    "name": "פורמולה",
    "security": "טיאסג'י",
-   "capital_pct": 32.86,
-   "voting_pct": 32.86,
-   "market_cap_m": 307.2,
+   "capital_pct": 32.87,
+   "voting_pct": 32.87,
+   "market_cap_m": 327.9,
    "as_of": "2024-08-01"
   },
   {
    "name": "מנורה-ק.גמל",
    "security": "טיאסג'י",
-   "capital_pct": 8.33,
-   "voting_pct": 8.33,
-   "market_cap_m": 77.9,
+   "capital_pct": 8.34,
+   "voting_pct": 8.34,
+   "market_cap_m": 83.1,
    "as_of": "2026-06-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "טיאסג'י",
    "capital_pct": 0.68,
    "voting_pct": 0.68,
-   "market_cap_m": 6.3,
+   "market_cap_m": 6.8,
    "as_of": "2026-06-30"
   },
   {
@@ -558,8 +558,16 @@
    "security": "טיאסג'י",
    "capital_pct": 0.18,
    "voting_pct": 0.18,
-   "market_cap_m": 1.6,
+   "market_cap_m": 1.8,
    "as_of": "2026-08-28"
+  },
+  {
+   "name": "טיאסג'י",
+   "security": "טיאסג'י רדומות",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-12-23"
   },
   {
    "name": "קילמן אריק",
@@ -844,7 +852,7 @@
   }
  ],
  "board_as_of": "2026-05-24",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -854,20 +862,20 @@
     "name": "טיאסג'י אגח א",
     "type": "אג\"ח",
     "par": 224149000,
-    "market_value_m": 212.673,
-    "price": 94.88,
+    "market_value_m": 212.336,
+    "price": 94.73,
     "coupon": 2.9,
     "linkage": "לא צמוד",
     "redemption": "2031-10-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 224149000,
-   "total_market_value_m": 212.673,
+   "total_market_value_m": 212.336,
    "avg_coupon": 2.9,
-   "avg_years_to_final": 4.862422997946611,
+   "avg_years_to_final": 4.843258042436688,
    "final_redemption_by_year": {
     "2031": 224149000
    }

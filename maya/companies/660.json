@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -59,7 +59,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 658278000.0,
+     "value": 654437000.0,
      "source": "ixbrl"
     },
     {
@@ -83,7 +83,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 600844000.0,
+     "value": 616867000.0,
      "source": "ixbrl"
     }
    ],
@@ -130,7 +130,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 254054000.0,
+     "value": 255830000.0,
      "source": "ixbrl"
     },
     {
@@ -154,7 +154,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 217137000.0,
+     "value": 228596000.0,
      "source": "ixbrl"
     }
    ],
@@ -225,7 +225,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 333477000.0,
+     "value": 315488000.0,
      "source": "ixbrl"
     },
     {
@@ -243,13 +243,13 @@
     {
      "period": "2026-Q2",
      "end": "2026-06-30",
-     "value": 295441000.0,
+     "value": 295440000.0,
      "source": "ixbrl"
     },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 295441000.0,
+     "value": 309263000.0,
      "source": "ixbrl"
     }
    ],
@@ -296,7 +296,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 250324000.0,
+     "value": 274130000.0,
      "source": "ixbrl"
     },
     {
@@ -320,7 +320,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 220968000.0,
+     "value": 218268000.0,
      "source": "ixbrl"
     }
    ],
@@ -367,7 +367,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 74477000.0,
+     "value": 64819000.0,
      "source": "ixbrl"
     },
     {
@@ -391,7 +391,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 84435000.0,
+     "value": 89336000.0,
      "source": "ixbrl"
     }
    ],
@@ -438,15 +438,14 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 179993000.0,
-     "source": "maya",
-     "derived": true
+     "value": 179994000.0,
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 147726000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -465,8 +464,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 146057000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -480,7 +478,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 504051000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -492,7 +490,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 425695000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -537,15 +535,14 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 25097000.0,
-     "source": "maya",
-     "derived": true
+     "value": 25098000.0,
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 22745000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -564,8 +561,7 @@
      "period": "2026-Q3",
      "end": "2026-09-30",
      "value": 26869000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -579,7 +575,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 65622000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -591,7 +587,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 71058000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -637,14 +633,13 @@
      "period": "2025-Q3",
      "end": "2025-09-30",
      "value": 8647000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 5429000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -662,9 +657,8 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 12118000.0,
-     "source": "maya",
-     "derived": true
+     "value": 12119000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -678,7 +672,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 17671000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -690,7 +684,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 21786000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -736,14 +730,13 @@
      "period": "2025-Q3",
      "end": "2025-09-30",
      "value": 6029000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 2146000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -761,9 +754,8 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 7855000.0,
-     "source": "maya",
-     "derived": true
+     "value": 7856000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -777,7 +769,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 7877000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -789,7 +781,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 16539000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -835,14 +827,13 @@
      "period": "2025-Q3",
      "end": "2025-09-30",
      "value": 4511000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 2373000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -860,9 +851,8 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 6125000.0,
-     "source": "maya",
-     "derived": true
+     "value": 6126000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -876,7 +866,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 6322000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -888,7 +878,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 13588000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -934,14 +924,13 @@
      "period": "2025-Q3",
      "end": "2025-09-30",
      "value": 2666000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 414000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -959,9 +948,8 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 3519000.0,
-     "source": "maya",
-     "derived": true
+     "value": 3520000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -975,7 +963,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 3759000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -987,7 +975,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 7707000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1030,6 +1018,12 @@
      "source": "ixbrl"
     },
     {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 0.3,
+     "source": "ixbrl"
+    },
+    {
      "period": "2026-Q1",
      "end": "2026-03-31",
      "value": -0.26,
@@ -1039,6 +1033,12 @@
      "period": "2026-Q2",
      "end": "2026-06-30",
      "value": 0.71,
+     "source": "ixbrl"
+    },
+    {
+     "period": "2026-Q3",
+     "end": "2026-09-30",
+     "value": 0.4,
      "source": "ixbrl"
     }
    ],
@@ -1053,7 +1053,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 0.43,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -1065,7 +1065,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 0.85,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1174,14 +1174,13 @@
      "period": "2025-Q3",
      "end": "2025-09-30",
      "value": 12347000.0,
-     "source": "maya",
-     "derived": true
+     "source": "ixbrl"
     },
     {
      "period": "2025-Q4",
      "end": "2025-12-31",
      "value": 23272000.0,
-     "source": "maya",
+     "source": "ixbrl",
      "derived": true
     },
     {
@@ -1199,9 +1198,8 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 9398000.0,
-     "source": "maya",
-     "derived": true
+     "value": 9399000.0,
+     "source": "ixbrl"
     }
    ],
    "ytd": [
@@ -1215,7 +1213,7 @@
      "period": "2025 9M",
      "end": "2025-09-30",
      "value": 39368000.0,
-     "source": "maya"
+     "source": "ixbrl"
     },
     {
      "period": "2026 6M",
@@ -1227,7 +1225,7 @@
      "period": "2026 9M",
      "end": "2026-09-30",
      "value": 37323000.0,
-     "source": "maya"
+     "source": "ixbrl"
     }
    ]
   },
@@ -1266,7 +1264,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 179725000.0,
+     "value": 181062000.0,
      "source": "ixbrl"
     },
     {
@@ -1284,7 +1282,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 164254000.0,
+     "value": 159089000.0,
      "source": "ixbrl"
     }
    ],
@@ -1325,7 +1323,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 179725000.0,
+     "value": 181062000.0,
      "source": "ixbrl"
     },
     {
@@ -1343,7 +1341,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 164254000.0,
+     "value": 159089000.0,
      "source": "ixbrl"
     }
    ],
@@ -1384,7 +1382,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 8581000.0,
+     "value": 8310000.0,
      "source": "ixbrl"
     },
     {
@@ -1402,7 +1400,7 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 14685000.0,
+     "value": 14545000.0,
      "source": "ixbrl"
     }
    ],
@@ -1473,7 +1471,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 19237000.0,
+     "value": 21476000.0,
      "source": "ixbrl"
     },
     {
@@ -1491,13 +1489,13 @@
     {
      "period": "2026-Q2",
      "end": "2026-06-30",
-     "value": 13396000.0,
+     "value": 13395000.0,
      "source": "ixbrl"
     },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 13396000.0,
+     "value": 12174000.0,
      "source": "ixbrl"
     }
    ],
@@ -1538,7 +1536,7 @@
     {
      "period": "2025-Q3",
      "end": "2025-09-30",
-     "value": 160488000.0,
+     "value": 159586000.0,
      "source": "ixbrl"
     },
     {
@@ -1556,79 +1554,26 @@
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
-     "value": 150858000.0,
+     "value": 146915000.0,
      "source": "ixbrl"
     }
    ],
    "ytd": []
   }
  },
- "source_conflicts": [
-  {
-   "metric": "total_assets",
-   "start": null,
-   "end": "2026-09-30",
-   "values": {
-    "maya": 616867000.0,
-    "ixbrl": 600844000.0
-   }
-  },
-  {
-   "metric": "current_assets",
-   "start": null,
-   "end": "2026-09-30",
-   "values": {
-    "maya": 228596000.0,
-    "ixbrl": 217137000.0
-   }
-  },
-  {
-   "metric": "equity",
-   "start": null,
-   "end": "2026-09-30",
-   "values": {
-    "maya": 309263000.0,
-    "ixbrl": 295441000.0
-   }
-  },
-  {
-   "metric": "equity",
-   "start": null,
-   "end": "2025-09-30",
-   "values": {
-    "maya": 315488000.0,
-    "ixbrl": 333477000.0
-   }
-  },
-  {
-   "metric": "current_liabilities",
-   "start": null,
-   "end": "2025-09-30",
-   "values": {
-    "maya": 274130000.0,
-    "ixbrl": 250324000.0
-   }
-  },
-  {
-   "metric": "noncurrent_liabilities",
-   "start": null,
-   "end": "2026-09-30",
-   "values": {
-    "maya": 89336000.0,
-    "ixbrl": 84435000.0
-   }
-  },
-  {
-   "metric": "noncurrent_liabilities",
-   "start": null,
-   "end": "2025-09-30",
-   "values": {
-    "maya": 64819000.0,
-    "ixbrl": 74477000.0
-   }
-  }
+ "source_conflicts": [],
+ "data_fixes": [
+  "total_assets None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (616,867,000, closest to MAYA)",
+  "total_assets None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (654,437,000, closest to MAYA)",
+  "current_assets None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (228,596,000, closest to MAYA)",
+  "current_assets None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (255,830,000, closest to MAYA)",
+  "equity None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (309,263,000, closest to MAYA)",
+  "equity None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (315,488,000, closest to MAYA)",
+  "current_liabilities None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (218,268,000, closest to MAYA)",
+  "current_liabilities None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (274,130,000, closest to MAYA)",
+  "noncurrent_liabilities None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (89,336,000, closest to MAYA)",
+  "noncurrent_liabilities None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (64,819,000, closest to MAYA)"
  ],
- "data_fixes": [],
  "interested_parties": [
   {
    "name": "ניסן יחזקאל",
@@ -1751,6 +1696,6 @@
   }
  ],
  "board_as_of": "2025-04-10",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": null
 }

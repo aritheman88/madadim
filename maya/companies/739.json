@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,9 +524,9 @@
   {
    "name": "אלקו",
    "security": "אלקטרה",
-   "capital_pct": 45.57,
-   "voting_pct": 45.57,
-   "market_cap_m": 3975.7,
+   "capital_pct": 45.56,
+   "voting_pct": 45.56,
+   "market_cap_m": 4157.4,
    "as_of": "2025-10-19"
   },
   {
@@ -534,7 +534,7 @@
    "security": "אלקטרה",
    "capital_pct": 9.75,
    "voting_pct": 9.75,
-   "market_cap_m": 850.7,
+   "market_cap_m": 889.6,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "אלקטרה",
    "capital_pct": 8.42,
    "voting_pct": 8.42,
-   "market_cap_m": 734.7,
+   "market_cap_m": 768.3,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "אלקטרה",
    "capital_pct": 6.06,
    "voting_pct": 6.06,
-   "market_cap_m": 528.6,
+   "market_cap_m": 552.8,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "אלקטרה",
    "capital_pct": 4.92,
    "voting_pct": 4.92,
-   "market_cap_m": 429.1,
+   "market_cap_m": 448.7,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "אלקטרה",
    "capital_pct": 4.58,
    "voting_pct": 4.58,
-   "market_cap_m": 399.7,
+   "market_cap_m": 417.9,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.95,
    "voting_pct": 1.95,
-   "market_cap_m": 169.9,
+   "market_cap_m": 177.7,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.75,
    "voting_pct": 1.75,
-   "market_cap_m": 152.7,
+   "market_cap_m": 159.7,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "אלקטרה",
    "capital_pct": 1.61,
    "voting_pct": 1.61,
-   "market_cap_m": 140.8,
+   "market_cap_m": 147.3,
    "as_of": "2026-09-30"
   },
   {
@@ -598,7 +598,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.65,
    "voting_pct": 0.65,
-   "market_cap_m": 56.6,
+   "market_cap_m": 59.2,
    "as_of": "2026-09-30"
   },
   {
@@ -606,7 +606,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.22,
    "voting_pct": 0.22,
-   "market_cap_m": 19.5,
+   "market_cap_m": 20.4,
    "as_of": "2026-02-23"
   },
   {
@@ -614,7 +614,7 @@
    "security": "אלקטרה",
    "capital_pct": 0.08,
    "voting_pct": 0.08,
-   "market_cap_m": 7.1,
+   "market_cap_m": 7.5,
    "as_of": "2026-09-30"
   },
   {
@@ -948,7 +948,7 @@
   }
  ],
  "board_as_of": "2026-03-25",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -958,12 +958,12 @@
     "name": "אלקטרה אגח ה",
     "type": "אג\"ח",
     "par": 483914670,
-    "market_value_m": 491.464,
-    "price": 101.56,
+    "market_value_m": 490.399,
+    "price": 101.34,
     "coupon": 4.0,
     "linkage": "לא צמוד",
     "redemption": "2031-01-10",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 7390263,
@@ -972,12 +972,26 @@
     "name": "אלקטרה אגח ו",
     "type": "אג\"ח",
     "par": 952598181,
-    "market_value_m": 851.909,
-    "price": 89.43,
+    "market_value_m": 848.098,
+    "price": 89.03,
     "coupon": 2.07,
     "linkage": "לא צמוד",
     "redemption": "2035-12-10",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
+   },
+   {
+    "id": 1251586,
+    "isin": "IL0012515867",
+    "symbol": "אלקטה.ק7",
+    "name": "אלקטרה אגח ז",
+    "type": "אג\"ח",
+    "par": 300000000,
+    "market_value_m": 297.18,
+    "price": 99.06,
+    "coupon": 4.91,
+    "linkage": "לא צמוד",
+    "redemption": "2037-12-10",
+    "price_date": "2026-12-25"
    },
    {
     "id": 1209121,
@@ -995,14 +1009,15 @@
    }
   ],
   "summary": {
-   "count": 3,
-   "total_par": 1636512851,
-   "total_market_value_m": 1343.373,
-   "avg_coupon": 2.7201545130277434,
-   "avg_years_to_final": 7.316420578020166,
+   "count": 4,
+   "total_par": 1936512851,
+   "total_market_value_m": 1635.677,
+   "avg_coupon": 3.098472269624453,
+   "avg_years_to_final": 7.9290192241500606,
    "final_redemption_by_year": {
     "2031": 483914670,
-    "2035": 952598181
+    "2035": 952598181,
+    "2037": 300000000
    }
   },
   "history": [
@@ -1013,6 +1028,10 @@
    {
     "date": "2026-12-06",
     "total_par": 1636512851
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 1936512851
    }
   ]
  }

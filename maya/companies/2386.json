@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "יסודות",
    "capital_pct": 53.83,
    "voting_pct": 53.83,
-   "market_cap_m": 8.6,
+   "market_cap_m": 8.4,
    "as_of": "2026-12-01"
   },
   {
@@ -534,16 +534,16 @@
    "security": "יסודות",
    "capital_pct": 15.91,
    "voting_pct": 15.91,
-   "market_cap_m": 2.5,
+   "market_cap_m": 2.4,
    "as_of": "2026-10-08"
   },
   {
    "name": "יחימוביץ עומר",
    "security": "יסודות",
-   "capital_pct": 9.9,
-   "voting_pct": 9.9,
+   "capital_pct": 9.91,
+   "voting_pct": 9.91,
    "market_cap_m": 1.5,
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-18"
   },
   {
    "name": "נפתלי שמשון",
@@ -559,7 +559,15 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.1,
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-24"
+  },
+  {
+   "name": "יחימוביץ עומר",
+   "security": "יסודות  אג ב",
+   "capital_pct": 0.0,
+   "voting_pct": 0.0,
+   "market_cap_m": 0.0,
+   "as_of": "2026-12-24"
   }
  ],
  "board": [
@@ -579,9 +587,9 @@
     },
     {
      "security": "יסודות  אג ב",
-     "balance": 166299.0,
+     "balance": 191299.0,
      "capital_pct": 0.0,
-     "as_of": "2026-11-30"
+     "as_of": "2026-12-24"
     }
    ]
   },
@@ -595,9 +603,15 @@
    "holdings": [
     {
      "security": "יסודות",
-     "balance": 2542843.0,
-     "capital_pct": 9.9,
-     "as_of": "2026-12-17"
+     "balance": 2545843.0,
+     "capital_pct": 9.91,
+     "as_of": "2026-12-18"
+    },
+    {
+     "security": "יסודות  אג ב",
+     "balance": 8852.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-12-24"
     }
    ]
   },
@@ -715,7 +729,7 @@
   }
  ],
  "board_as_of": "2026-03-26",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -725,20 +739,20 @@
     "name": "יסודות אג ב",
     "type": "אג\"ח להמרה",
     "par": 29375000,
-    "market_value_m": 23.206,
-    "price": 79.0,
+    "market_value_m": 22.883,
+    "price": 77.9,
     "coupon": 5.0,
     "linkage": "לא צמוד",
     "redemption": "2028-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 29375000,
-   "total_market_value_m": 23.206,
+   "total_market_value_m": 22.883,
    "avg_coupon": 5.0,
-   "avg_years_to_final": 1.5277207392197125,
+   "avg_years_to_final": 1.5085557837097878,
    "final_redemption_by_year": {
     "2028": 29375000
    }

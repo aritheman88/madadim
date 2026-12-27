@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -956,7 +956,7 @@
   }
  ],
  "board_as_of": "2025-09-15",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -965,29 +965,33 @@
     "symbol": "אלמכ.ק1",
     "name": "אלמוג אגח א",
     "type": "אג\"ח",
-    "par": 90000000,
-    "market_value_m": 92.259,
-    "price": 102.51,
+    "par": 81000000,
+    "market_value_m": 80.611,
+    "price": 99.52,
     "coupon": 6.07,
     "linkage": "לא צמוד",
     "redemption": "2028-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 90000000,
-   "total_market_value_m": 92.259,
+   "total_par": 81000000,
+   "total_market_value_m": 80.611,
    "avg_coupon": 6.07,
-   "avg_years_to_final": 1.5277207392197125,
+   "avg_years_to_final": 1.5085557837097878,
    "final_redemption_by_year": {
-    "2028": 90000000
+    "2028": 81000000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 90000000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 81000000
    }
   ]
  }

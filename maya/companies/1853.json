@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 66.15,
    "voting_pct": 66.15,
-   "market_cap_m": 349.4,
+   "market_cap_m": 341.2,
    "as_of": "2026-10-09"
   },
   {
@@ -814,7 +814,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.75,
    "voting_pct": 4.75,
-   "market_cap_m": 25.0,
+   "market_cap_m": 24.5,
    "as_of": "2026-01-20"
   },
   {
@@ -822,7 +822,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.08,
    "voting_pct": 4.08,
-   "market_cap_m": 21.5,
+   "market_cap_m": 21.0,
    "as_of": "2026-09-30"
   },
   {
@@ -830,7 +830,7 @@
    "security": "בלאקאדג'",
    "capital_pct": 4.05,
    "voting_pct": 4.05,
-   "market_cap_m": 21.4,
+   "market_cap_m": 20.9,
    "as_of": "2025-09-30"
   },
   {
@@ -979,10 +979,16 @@
    "audit_committee": null,
    "holdings": [
     {
+     "security": "בלאקאדג'",
+     "balance": 343.0,
+     "capital_pct": 0.02,
+     "as_of": "2026-12-24"
+    },
+    {
      "security": "בלאקאדג' אפ1/22",
-     "balance": 422.0,
+     "balance": 317.0,
      "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "as_of": "2026-12-24"
     }
    ]
   },
@@ -1029,7 +1035,7 @@
   }
  ],
  "board_as_of": "2026-11-29",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -1038,13 +1044,13 @@
     "symbol": "בלקג.ק4",
     "name": "בלאקאדג' אגח ד",
     "type": "אג\"ח",
-    "par": 171442990,
-    "market_value_m": 171.82,
-    "price": 100.22,
+    "par": 169610928,
+    "market_value_m": 170.459,
+    "price": 100.5,
     "coupon": 7.15,
     "linkage": "לא צמוד",
     "redemption": "2029-04-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1206663,
@@ -1052,13 +1058,13 @@
     "symbol": "בלקג.ק3",
     "name": "בלאקאדג' אגח ג",
     "type": "אג\"ח",
-    "par": 92692159,
-    "market_value_m": 94.064,
-    "price": 101.48,
+    "par": 91149391,
+    "market_value_m": 89.418,
+    "price": 98.1,
     "coupon": 7.0,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1228782,
@@ -1066,24 +1072,24 @@
     "symbol": "בלקג.ק5",
     "name": "בלאקאדג' אגח ה",
     "type": "אג\"ח",
-    "par": 80828012,
-    "market_value_m": 77.805,
-    "price": 96.26,
+    "par": 79407138,
+    "market_value_m": 77.485,
+    "price": 97.58,
     "coupon": 7.4,
     "linkage": "לא צמוד",
     "redemption": "2030-09-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 344963161,
-   "total_market_value_m": 343.68899999999996,
-   "avg_coupon": 7.168272035575416,
-   "avg_years_to_final": 2.698477567374476,
+   "total_par": 340167457,
+   "total_market_value_m": 337.362,
+   "avg_coupon": 7.1681656878776625,
+   "avg_years_to_final": 2.677818040601143,
    "final_redemption_by_year": {
-    "2029": 264135149,
-    "2030": 80828012
+    "2029": 260760319,
+    "2030": 79407138
    }
   },
   "history": [
@@ -1098,6 +1104,10 @@
    {
     "date": "2026-12-20",
     "total_par": 344963161
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 340167457
    }
   ]
  }

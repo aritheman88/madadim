@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,17 +524,17 @@
   {
    "name": "בוגנים גבי",
    "security": "דורסל",
-   "capital_pct": 50.53,
-   "voting_pct": 53.79,
-   "market_cap_m": 232.5,
-   "as_of": "2026-12-07"
+   "capital_pct": 50.54,
+   "voting_pct": 53.8,
+   "market_cap_m": 238.3,
+   "as_of": "2026-12-18"
   },
   {
    "name": "הראל-ק.גמל",
    "security": "דורסל",
    "capital_pct": 6.53,
    "voting_pct": 6.95,
-   "market_cap_m": 30.0,
+   "market_cap_m": 30.7,
    "as_of": "2026-10-05"
   },
   {
@@ -550,7 +550,7 @@
    "security": "דורסל",
    "capital_pct": 4.04,
    "voting_pct": 4.3,
-   "market_cap_m": 18.5,
+   "market_cap_m": 19.0,
    "as_of": "2023-11-30"
   },
   {
@@ -560,6 +560,14 @@
    "voting_pct": 0.22,
    "market_cap_m": 0.9,
    "as_of": "2026-07-03"
+  },
+  {
+   "name": "קרית יבנה",
+   "security": "דורסל",
+   "capital_pct": 0.04,
+   "voting_pct": 0.05,
+   "market_cap_m": 0.2,
+   "as_of": "2026-12-17"
   },
   {
    "name": "זינגר  ניצה",
@@ -613,9 +621,9 @@
    "holdings": [
     {
      "security": "דורסל",
-     "balance": 11303858.0,
-     "capital_pct": 50.53,
-     "as_of": "2026-12-07"
+     "balance": 11306017.0,
+     "capital_pct": 50.54,
+     "as_of": "2026-12-18"
     }
    ]
   },
@@ -711,7 +719,7 @@
      "security": "דורסל אפ עובדים",
      "balance": 60000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-18"
     }
    ]
   },
@@ -751,13 +759,13 @@
      "security": "דורסל",
      "balance": 43312.0,
      "capital_pct": 0.19,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-18"
     },
     {
      "security": "דורסל אפ עובדים",
      "balance": 60000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-12-17"
+     "as_of": "2026-12-18"
     }
    ]
   },
@@ -779,7 +787,7 @@
   }
  ],
  "board_as_of": "2026-03-29",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -788,13 +796,13 @@
     "symbol": "דרסל.ק1",
     "name": "דורסל אגח א",
     "type": "אג\"ח",
-    "par": 90000000,
-    "market_value_m": 89.82,
-    "price": 99.8,
+    "par": 60000000,
+    "market_value_m": 58.692,
+    "price": 97.82,
     "coupon": 3.0,
     "linkage": "לא צמוד",
     "redemption": "2028-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1231422,
@@ -802,13 +810,13 @@
     "symbol": "דרסל.ק2",
     "name": "דורסל אגח ב",
     "type": "אג\"ח",
-    "par": 350000000,
-    "market_value_m": 359.485,
-    "price": 102.71,
+    "par": 332500000,
+    "market_value_m": 338.385,
+    "price": 101.77,
     "coupon": 3.05,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1220367,
@@ -827,19 +835,23 @@
   ],
   "summary": {
    "count": 3,
-   "total_par": 490000000,
-   "total_market_value_m": 449.305,
-   "avg_coupon": 3.039772727272727,
-   "avg_years_to_final": 6.010391388214797,
+   "total_par": 442500000,
+   "total_market_value_m": 397.077,
+   "avg_coupon": 3.042356687898089,
+   "avg_years_to_final": 6.249728612720543,
    "final_redemption_by_year": {
-    "2028": 90000000,
-    "2034": 350000000
+    "2028": 60000000,
+    "2034": 332500000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 490000000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 442500000
    }
   ]
  }

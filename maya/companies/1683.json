@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -877,7 +877,7 @@
   }
  ],
  "board_as_of": "2026-02-06",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -887,12 +887,12 @@
     "name": "אנקור פרופ אגחג",
     "type": "אג\"ח",
     "par": 64736765,
-    "market_value_m": 67.915,
-    "price": 104.91,
+    "market_value_m": 67.747,
+    "price": 104.65,
     "coupon": 8.5,
     "linkage": "לא צמוד",
     "redemption": "2027-07-15",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1240589,
@@ -901,12 +901,12 @@
     "name": "אנקור פרופ אגחו",
     "type": "אג\"ח",
     "par": 130000000,
-    "market_value_m": 129.779,
-    "price": 99.83,
+    "market_value_m": 128.713,
+    "price": 99.01,
     "coupon": 6.8,
     "linkage": "לא צמוד",
     "redemption": "2030-01-15",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1226844,
@@ -915,20 +915,20 @@
     "name": "אנקור פרופ אגחה",
     "type": "אג\"ח",
     "par": 381382244,
-    "market_value_m": 314.412,
-    "price": 82.44,
+    "market_value_m": 310.064,
+    "price": 81.3,
     "coupon": 8.3,
     "linkage": "לא צמוד",
     "redemption": "2030-07-15",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 576119009,
-   "total_market_value_m": 512.106,
+   "total_market_value_m": 506.524,
    "avg_coupon": 7.984001666051607,
-   "avg_years_to_final": 3.1184216604784636,
+   "avg_years_to_final": 3.099256704968539,
    "final_redemption_by_year": {
     "2027": 64736765,
     "2030": 511382244

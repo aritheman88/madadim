@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -2740,7 +2740,7 @@
    "security": "יוחננוף",
    "capital_pct": 25.75,
    "voting_pct": 25.75,
-   "market_cap_m": 1315.9,
+   "market_cap_m": 1276.3,
    "as_of": "2024-12-25"
   },
   {
@@ -2748,7 +2748,7 @@
    "security": "יוחננוף",
    "capital_pct": 16.06,
    "voting_pct": 16.06,
-   "market_cap_m": 820.4,
+   "market_cap_m": 795.8,
    "as_of": "2021-12-21"
   },
   {
@@ -2756,7 +2756,7 @@
    "security": "יוחננוף",
    "capital_pct": 13.11,
    "voting_pct": 13.11,
-   "market_cap_m": 670.1,
+   "market_cap_m": 649.9,
    "as_of": "2019-11-25"
   },
   {
@@ -2764,7 +2764,7 @@
    "security": "יוחננוף",
    "capital_pct": 13.0,
    "voting_pct": 13.0,
-   "market_cap_m": 664.3,
+   "market_cap_m": 644.3,
    "as_of": "2026-06-15"
   },
   {
@@ -2772,7 +2772,7 @@
    "security": "יוחננוף",
    "capital_pct": 5.74,
    "voting_pct": 5.74,
-   "market_cap_m": 293.3,
+   "market_cap_m": 284.5,
    "as_of": "2026-09-30"
   },
   {
@@ -2780,7 +2780,7 @@
    "security": "יוחננוף",
    "capital_pct": 5.5,
    "voting_pct": 5.5,
-   "market_cap_m": 281.2,
+   "market_cap_m": 272.7,
    "as_of": "2026-09-30"
   },
   {
@@ -2788,7 +2788,7 @@
    "security": "יוחננוף",
    "capital_pct": 0.93,
    "voting_pct": 0.93,
-   "market_cap_m": 47.6,
+   "market_cap_m": 46.1,
    "as_of": "2026-09-30"
   },
   {
@@ -2796,7 +2796,7 @@
    "security": "יוחננוף",
    "capital_pct": 0.82,
    "voting_pct": 0.82,
-   "market_cap_m": 42.1,
+   "market_cap_m": 40.8,
    "as_of": "2026-09-30"
   },
   {
@@ -3021,7 +3021,7 @@
   }
  ],
  "board_as_of": "2026-08-19",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -3030,29 +3030,33 @@
     "symbol": "יחנפ.ק1",
     "name": "יוחננוף אגח א",
     "type": "אג\"ח",
-    "par": 122400000,
-    "market_value_m": 124.04,
-    "price": 101.34,
+    "par": 112200000,
+    "market_value_m": 111.359,
+    "price": 99.25,
     "coupon": 3.94,
     "linkage": "לא צמוד",
     "redemption": "2032-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 122400000,
-   "total_market_value_m": 124.04,
+   "total_par": 112200000,
+   "total_market_value_m": 111.359,
    "avg_coupon": 3.94,
-   "avg_years_to_final": 5.530458590006845,
+   "avg_years_to_final": 5.51129363449692,
    "final_redemption_by_year": {
-    "2032": 122400000
+    "2032": 112200000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 122400000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 112200000
    }
   ]
  }

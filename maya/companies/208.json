@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -512,7 +512,7 @@
     {
      "period": "2026 9M",
      "end": "2026-09-30",
-     "value": -28874000.0,
+     "value": -298874000.0,
      "source": "maya"
     }
    ]
@@ -526,7 +526,7 @@
    "security": "נאוי",
    "capital_pct": 70.9,
    "voting_pct": 70.9,
-   "market_cap_m": 1106.0,
+   "market_cap_m": 1090.0,
    "as_of": "2025-04-09"
   },
   {
@@ -672,7 +672,7 @@
   }
  ],
  "board_as_of": "2026-12-01",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -682,12 +682,12 @@
     "name": "נאוי מסחרי 12",
     "type": "נייר ערך מסחרי",
     "par": 112759000,
-    "market_value_m": 115.623,
-    "price": 1025.4,
+    "market_value_m": 115.747,
+    "price": 1026.5,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-04-16",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1225648,
@@ -696,12 +696,12 @@
     "name": "נאוי אגח ז",
     "type": "אג\"ח",
     "par": 357353555,
-    "market_value_m": 358.64,
-    "price": 100.36,
-    "coupon": 5.2154,
+    "market_value_m": 352.386,
+    "price": 98.61,
+    "coupon": 4.5983,
     "linkage": "לא צמוד",
     "redemption": "2030-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1246354,
@@ -710,12 +710,12 @@
     "name": "נאוי אגח ח",
     "type": "אג\"ח",
     "par": 209229272,
-    "market_value_m": 212.263,
-    "price": 101.45,
+    "market_value_m": 212.305,
+    "price": 101.47,
     "coupon": 5.04,
     "linkage": "לא צמוד",
     "redemption": "2031-10-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1225655,
@@ -763,9 +763,9 @@
   "summary": {
    "count": 6,
    "total_par": 2020441827,
-   "total_market_value_m": 686.526,
-   "avg_coupon": 5.150627803314977,
-   "avg_years_to_final": 3.3804047680621307,
+   "total_market_value_m": 680.438,
+   "avg_coupon": 4.761412196555156,
+   "avg_years_to_final": 3.3612398125522063,
    "final_redemption_by_year": {
     "2027": 112759000,
     "2030": 357353555,
@@ -783,6 +783,10 @@
    },
    {
     "date": "2026-12-20",
+    "total_par": 2020441827
+   },
+   {
+    "date": "2026-12-27",
     "total_par": 2020441827
    }
   ]

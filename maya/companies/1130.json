@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -640,7 +640,7 @@
   }
  ],
  "board_as_of": "2026-02-08",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -649,13 +649,13 @@
     "symbol": "גירון.ק7",
     "name": "גירון אגח ז",
     "type": "אג\"ח",
-    "par": 223257687,
-    "market_value_m": 260.877,
-    "price": 116.85,
+    "par": 197497184,
+    "market_value_m": 227.853,
+    "price": 115.37,
     "coupon": 1.9,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1183151,
@@ -663,30 +663,34 @@
     "symbol": "גירון.ק8",
     "name": "גירון אגח ח",
     "type": "אג\"ח",
-    "par": 190000000,
-    "market_value_m": 193.002,
-    "price": 101.58,
+    "par": 175000000,
+    "market_value_m": 174.738,
+    "price": 99.85,
     "coupon": 0.39,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2038-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 2,
-   "total_par": 413257687,
-   "total_market_value_m": 453.879,
-   "avg_coupon": 1.2057600402240067,
-   "avg_years_to_final": 9.330773037774522,
+   "total_par": 372497184,
+   "total_market_value_m": 402.591,
+   "avg_coupon": 1.1905986639619803,
+   "avg_years_to_final": 9.361776952680303,
    "final_redemption_by_year": {
-    "2034": 223257687,
-    "2038": 190000000
+    "2034": 197497184,
+    "2038": 175000000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 413257687
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 372497184
    }
   ]
  }

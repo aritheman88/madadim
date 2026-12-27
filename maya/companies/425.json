@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,17 +524,17 @@
   {
    "name": "צרפתי רפי",
    "security": "צרפתי",
-   "capital_pct": 18.16,
-   "voting_pct": 18.16,
-   "market_cap_m": 94.4,
+   "capital_pct": 18.17,
+   "voting_pct": 18.17,
+   "market_cap_m": 93.5,
    "as_of": "2026-04-19"
   },
   {
    "name": "צרפתי משה",
    "security": "צרפתי",
-   "capital_pct": 18.16,
-   "voting_pct": 18.16,
-   "market_cap_m": 94.4,
+   "capital_pct": 18.17,
+   "voting_pct": 18.17,
+   "market_cap_m": 93.5,
    "as_of": "2026-06-01"
   },
   {
@@ -542,7 +542,7 @@
    "security": "צרפתי",
    "capital_pct": 6.96,
    "voting_pct": 6.96,
-   "market_cap_m": 36.1,
+   "market_cap_m": 35.8,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "צרפתי",
    "capital_pct": 6.34,
    "voting_pct": 6.34,
-   "market_cap_m": 32.9,
+   "market_cap_m": 32.6,
    "as_of": "2026-04-19"
   },
   {
@@ -558,7 +558,7 @@
    "security": "צרפתי",
    "capital_pct": 6.25,
    "voting_pct": 6.25,
-   "market_cap_m": 32.4,
+   "market_cap_m": 32.1,
    "as_of": "2026-04-19"
   },
   {
@@ -566,15 +566,15 @@
    "security": "צרפתי",
    "capital_pct": 6.12,
    "voting_pct": 6.12,
-   "market_cap_m": 31.7,
+   "market_cap_m": 31.5,
    "as_of": "2026-04-19"
   },
   {
    "name": "צצ ובניו",
    "security": "צרפתי",
-   "capital_pct": 5.93,
-   "voting_pct": 5.93,
-   "market_cap_m": 30.8,
+   "capital_pct": 5.94,
+   "voting_pct": 5.94,
+   "market_cap_m": 30.5,
    "as_of": "1994-12-29"
   },
   {
@@ -607,7 +607,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-12-17"
+   "as_of": "2026-12-24"
   }
  ],
  "board": [
@@ -720,7 +720,7 @@
     {
      "security": "צרפתי",
      "balance": 3367828.0,
-     "capital_pct": 18.16,
+     "capital_pct": 18.17,
      "as_of": "2026-04-19"
     }
    ]
@@ -738,7 +738,7 @@
     {
      "security": "צרפתי",
      "balance": 3367829.0,
-     "capital_pct": 18.16,
+     "capital_pct": 18.17,
      "as_of": "2026-06-01"
     }
    ]
@@ -786,7 +786,7 @@
   }
  ],
  "board_as_of": "2026-06-01",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -795,13 +795,13 @@
     "symbol": "צרפת.ק12",
     "name": "צרפתי אגח יב",
     "type": "אג\"ח",
-    "par": 87500000,
-    "market_value_m": 89.451,
-    "price": 102.23,
+    "par": 43750000,
+    "market_value_m": 43.54,
+    "price": 99.52,
     "coupon": 5.1,
     "linkage": "לא צמוד",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1204734,
@@ -810,12 +810,12 @@
     "name": "צרפתי אגח יג",
     "type": "אג\"ח",
     "par": 215000000,
-    "market_value_m": 223.493,
-    "price": 103.95,
+    "market_value_m": 217.86,
+    "price": 101.33,
     "coupon": 5.79,
     "linkage": "לא צמוד",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1234798,
@@ -824,22 +824,22 @@
     "name": "צרפתי אגח יד",
     "type": "אג\"ח",
     "par": 200000000,
-    "market_value_m": 197.58,
-    "price": 98.79,
+    "market_value_m": 192.94,
+    "price": 96.47,
     "coupon": 4.99,
     "linkage": "לא צמוד",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 502500000,
-   "total_market_value_m": 510.524,
-   "avg_coupon": 5.351442786069652,
-   "avg_years_to_final": 3.57451619384256,
+   "total_par": 458750000,
+   "total_market_value_m": 454.34000000000003,
+   "avg_coupon": 5.37542234332425,
+   "avg_years_to_final": 3.8461133895450654,
    "final_redemption_by_year": {
-    "2027": 87500000,
+    "2027": 43750000,
     "2029": 215000000,
     "2032": 200000000
    }
@@ -848,6 +848,10 @@
    {
     "date": "2026-12-01",
     "total_par": 502500000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 458750000
    }
   ]
  }

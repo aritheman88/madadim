@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 57.28,
    "voting_pct": 57.28,
-   "market_cap_m": 2117.2,
+   "market_cap_m": 2085.0,
    "as_of": "2026-04-09"
   },
   {
@@ -534,7 +534,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 7.74,
    "voting_pct": 7.74,
-   "market_cap_m": 286.2,
+   "market_cap_m": 281.8,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 5.93,
    "voting_pct": 5.93,
-   "market_cap_m": 219.1,
+   "market_cap_m": 215.8,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 5.17,
    "voting_pct": 5.17,
-   "market_cap_m": 190.9,
+   "market_cap_m": 188.0,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 2.06,
    "voting_pct": 2.06,
-   "market_cap_m": 76.1,
+   "market_cap_m": 75.0,
    "as_of": "2024-06-19"
   },
   {
@@ -566,7 +566,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 1.7,
    "voting_pct": 1.7,
-   "market_cap_m": 62.6,
+   "market_cap_m": 61.7,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 1.66,
    "voting_pct": 1.66,
-   "market_cap_m": 61.2,
+   "market_cap_m": 60.3,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 0.83,
    "voting_pct": 0.83,
-   "market_cap_m": 30.6,
+   "market_cap_m": 30.1,
    "as_of": "2026-09-30"
   },
   {
@@ -590,7 +590,7 @@
    "security": "רבוע נדלן",
    "capital_pct": 0.11,
    "voting_pct": 0.11,
-   "market_cap_m": 4.2,
+   "market_cap_m": 4.1,
    "as_of": "2026-09-30"
   },
   {
@@ -762,7 +762,7 @@
   }
  ],
  "board_as_of": "2026-11-10",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -772,12 +772,12 @@
     "name": "רבוע נדל מסחרי3",
     "type": "נייר ערך מסחרי",
     "par": 371821000,
-    "market_value_m": 372.312,
-    "price": 1001.32,
+    "market_value_m": 372.565,
+    "price": 1002.0,
     "coupon": null,
     "linkage": "לא צמוד",
     "redemption": "2027-11-24",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1157569,
@@ -786,12 +786,12 @@
     "name": "רבוע נדלן אגח ח",
     "type": "אג\"ח",
     "par": 646203946,
-    "market_value_m": 769.823,
-    "price": 119.13,
+    "market_value_m": 768.272,
+    "price": 118.89,
     "coupon": 1.42,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2028-10-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1174556,
@@ -800,12 +800,12 @@
     "name": "רבוע נדלן אגח ט",
     "type": "אג\"ח",
     "par": 3799525075,
-    "market_value_m": 4217.093,
-    "price": 110.99,
+    "market_value_m": 4182.137,
+    "price": 110.07,
     "coupon": 1.15,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2035-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1213396,
@@ -814,20 +814,20 @@
     "name": "רבוע נדלן אגח י",
     "type": "אג\"ח",
     "par": 899616000,
-    "market_value_m": 882.253,
-    "price": 98.07,
+    "market_value_m": 883.693,
+    "price": 98.23,
     "coupon": 1.5,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2039-09-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
    "total_par": 5717166021,
-   "total_market_value_m": 6241.481,
+   "total_market_value_m": 6206.6669999999995,
    "avg_coupon": 1.2415451974563945,
-   "avg_years_to_final": 7.9495169598116915,
+   "avg_years_to_final": 7.930352004301769,
    "final_redemption_by_year": {
     "2027": 371821000,
     "2028": 646203946,

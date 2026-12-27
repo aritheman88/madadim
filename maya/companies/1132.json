@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "חלל תקשורת",
    "capital_pct": 31.49,
    "voting_pct": 31.49,
-   "market_cap_m": 33.8,
+   "market_cap_m": 32.0,
    "as_of": "2025-10-29"
   },
   {
@@ -534,7 +534,7 @@
    "security": "חלל תקשורת",
    "capital_pct": 20.0,
    "voting_pct": 20.0,
-   "market_cap_m": 21.4,
+   "market_cap_m": 20.3,
    "as_of": "2025-10-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "חלל תקשורת",
    "capital_pct": 5.14,
    "voting_pct": 5.14,
-   "market_cap_m": 5.5,
+   "market_cap_m": 5.2,
    "as_of": "2025-10-20"
   },
   {
@@ -818,7 +818,7 @@
   }
  ],
  "board_as_of": "2026-05-19",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -827,13 +827,13 @@
     "symbol": "חלל.ק19",
     "name": "חלל תקש אגח יט",
     "type": "אג\"ח",
-    "par": 137153280,
-    "market_value_m": 134.424,
-    "price": 98.01,
+    "par": 130690560,
+    "market_value_m": 124.3,
+    "price": 95.11,
     "coupon": 7.6,
     "linkage": "לא צמוד",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1229442,
@@ -841,29 +841,33 @@
     "symbol": "חלל.ק20",
     "name": "חלל תקש אגח כ",
     "type": "אג\"ח",
-    "par": 309805820,
-    "market_value_m": 301.968,
-    "price": 97.47,
+    "par": 295207640,
+    "market_value_m": 274.838,
+    "price": 93.1,
     "coupon": 8.75,
     "linkage": "דולר",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 2,
-   "total_par": 446959100,
-   "total_market_value_m": 436.39200000000005,
+   "total_par": 425898200,
+   "total_market_value_m": 399.13800000000003,
    "avg_coupon": 8.39711251655912,
-   "avg_years_to_final": 7.0335386721423685,
+   "avg_years_to_final": 7.014373716632443,
    "final_redemption_by_year": {
-    "2034": 446959100
+    "2034": 425898200
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 446959100
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 425898200
    }
   ]
  }

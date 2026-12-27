@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "מנרב",
    "capital_pct": 75.86,
    "voting_pct": 75.86,
-   "market_cap_m": 1120.4,
+   "market_cap_m": 1140.5,
    "as_of": "2026-03-24"
   },
   {
@@ -534,7 +534,7 @@
    "security": "מנרב",
    "capital_pct": 6.72,
    "voting_pct": 6.72,
-   "market_cap_m": 99.1,
+   "market_cap_m": 100.9,
    "as_of": "2026-09-30"
   },
   {
@@ -542,7 +542,7 @@
    "security": "מנרב",
    "capital_pct": 6.24,
    "voting_pct": 6.24,
-   "market_cap_m": 92.1,
+   "market_cap_m": 93.8,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "מנרב",
    "capital_pct": 5.34,
    "voting_pct": 5.34,
-   "market_cap_m": 78.8,
+   "market_cap_m": 80.2,
    "as_of": "2026-06-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "מנרב",
    "capital_pct": 0.21,
    "voting_pct": 0.21,
-   "market_cap_m": 3.1,
+   "market_cap_m": 3.2,
    "as_of": "2026-09-30"
   },
   {
@@ -673,21 +673,21 @@
    "holdings": []
   },
   {
+   "name": "יהונתן ליימן",
+   "positions": [
+    "דירקטור רגיל"
+   ],
+   "financial_expert": true,
+   "audit_committee": false,
+   "holdings": []
+  },
+  {
    "name": "אסף שהם",
    "positions": [
     "דירקטור בלתי תלוי"
    ],
    "financial_expert": true,
    "audit_committee": true,
-   "holdings": []
-  },
-  {
-   "name": "יהונתן ליימן",
-   "positions": [
-    "דירקטור חליף"
-   ],
-   "financial_expert": true,
-   "audit_committee": false,
    "holdings": []
   },
   {
@@ -707,15 +707,9 @@
     },
     {
      "security": "מנרב",
-     "balance": 16094.0,
-     "capital_pct": 0.02,
-     "as_of": "2026-09-30"
-    },
-    {
-     "security": "מנרב  אפ עובדים",
-     "balance": 90850.0,
-     "capital_pct": 0.0,
-     "as_of": "2026-09-30"
+     "balance": 47498.0,
+     "capital_pct": 0.06,
+     "as_of": "2026-12-23"
     }
    ]
   },
@@ -743,22 +737,6 @@
    "financial_expert": null,
    "audit_committee": null,
    "holdings": []
-  },
-  {
-   "name": "ענת בנימין סיילס",
-   "positions": [
-    "חשב"
-   ],
-   "financial_expert": null,
-   "audit_committee": null,
-   "holdings": [
-    {
-     "security": "מנרב  אפ עובדים",
-     "balance": 82750.0,
-     "capital_pct": 0.0,
-     "as_of": "2026-09-30"
-    }
-   ]
   },
   {
    "name": "רויטל ניזרי",
@@ -823,7 +801,7 @@
   {
    "name": "אילן יחזקאל מלמד",
    "positions": [
-    "מנהל זכיינות "
+    "מנהל זכיינות"
    ],
    "financial_expert": null,
    "audit_committee": null,
@@ -859,6 +837,22 @@
     {
      "security": "מנרב  אפ עובדים",
      "balance": 244850.0,
+     "capital_pct": 0.0,
+     "as_of": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "ענת בנימין סיילס",
+   "positions": [
+    "סמנכ\"לית חשבות"
+   ],
+   "financial_expert": null,
+   "audit_committee": null,
+   "holdings": [
+    {
+     "security": "מנרב  אפ עובדים",
+     "balance": 82750.0,
      "capital_pct": 0.0,
      "as_of": "2026-09-30"
     }
@@ -963,8 +957,8 @@
    ]
   }
  ],
- "board_as_of": "2026-11-18",
- "parties_as_of": "2026-12-18",
+ "board_as_of": "2026-12-24",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -974,12 +968,12 @@
     "name": "מנרב אגח ה",
     "type": "אג\"ח",
     "par": 22499990,
-    "market_value_m": 23.04,
-    "price": 102.4,
+    "market_value_m": 23.065,
+    "price": 102.51,
     "coupon": 5.75,
     "linkage": "לא צמוד",
     "redemption": "2026-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1550169,
@@ -988,12 +982,12 @@
     "name": "מנרב אגח ד",
     "type": "אג\"ח",
     "par": 357725314,
-    "market_value_m": 397.218,
-    "price": 111.04,
+    "market_value_m": 403.765,
+    "price": 112.87,
     "coupon": 1.82,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-04-15",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1217355,
@@ -1002,20 +996,20 @@
     "name": "מנרב אגח ו",
     "type": "אג\"ח",
     "par": 301508000,
-    "market_value_m": 313.81,
-    "price": 104.08,
+    "market_value_m": 305.367,
+    "price": 101.28,
     "coupon": 5.99,
     "linkage": "לא צמוד",
     "redemption": "2034-01-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
    "total_par": 681733304,
-   "total_market_value_m": 734.068,
+   "total_market_value_m": 732.197,
    "avg_coupon": 3.7939586034658506,
-   "avg_years_to_final": 5.903066669601529,
+   "avg_years_to_final": 5.8839017140916035,
    "final_redemption_by_year": {
     "2026": 22499990,
     "2032": 357725314,

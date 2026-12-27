@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -916,7 +916,7 @@
   }
  ],
  "board_as_of": "2026-08-31",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -925,13 +925,13 @@
     "symbol": "ישפר.ק1",
     "name": "ישפרו אגח א",
     "type": "אג\"ח",
-    "par": 979659000,
-    "market_value_m": 1075.568,
-    "price": 109.79,
+    "par": 960065820,
+    "market_value_m": 1044.552,
+    "price": 108.8,
     "coupon": 4.65387,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1215763,
@@ -940,12 +940,12 @@
     "name": "ישפרו אגח ב",
     "type": "אג\"ח",
     "par": 165000000,
-    "market_value_m": 165.479,
-    "price": 100.29,
+    "market_value_m": 165.858,
+    "price": 100.52,
     "coupon": 6.69,
     "linkage": "לא צמוד",
     "redemption": "2028-01-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1232974,
@@ -954,12 +954,12 @@
     "name": "ישפרו אגח ד",
     "type": "אג\"ח",
     "par": 761043000,
-    "market_value_m": 729.384,
-    "price": 95.84,
+    "market_value_m": 745.213,
+    "price": 97.92,
     "coupon": 3.58,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-03-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1223353,
@@ -968,22 +968,22 @@
     "name": "ישפרו אגח ג",
     "type": "אג\"ח",
     "par": 127423000,
-    "market_value_m": 115.42,
-    "price": 90.58,
+    "market_value_m": 112.769,
+    "price": 88.5,
     "coupon": 4.99,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-09-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
-   "total_par": 2033125000,
-   "total_market_value_m": 2085.851,
-   "avg_coupon": 4.4382073607525365,
-   "avg_years_to_final": 2.9245769455373476,
+   "total_par": 2013531820,
+   "total_market_value_m": 2068.392,
+   "avg_coupon": 4.436108800964169,
+   "avg_years_to_final": 2.9238531776528784,
    "final_redemption_by_year": {
-    "2027": 979659000,
+    "2027": 960065820,
     "2028": 165000000,
     "2032": 888466000
    }
@@ -992,6 +992,10 @@
    {
     "date": "2026-12-01",
     "total_par": 2033125000
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 2013531820
    }
   ]
  }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -633,7 +633,7 @@
   }
  ],
  "board_as_of": "2025-11-03",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -643,12 +643,12 @@
     "name": "אמטראסט אגח ב",
     "type": "אג\"ח",
     "par": 650000000,
-    "market_value_m": 648.57,
-    "price": 99.78,
+    "market_value_m": 645.645,
+    "price": 99.33,
     "coupon": 5.63,
     "linkage": "לא צמוד",
     "redemption": "2030-05-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1229129,
@@ -657,20 +657,20 @@
     "name": "אמטראסט אגח א",
     "type": "אג\"ח",
     "par": 1000000000,
-    "market_value_m": 916.5,
-    "price": 91.65,
+    "market_value_m": 908.1,
+    "price": 90.81,
     "coupon": 6.6,
     "linkage": "לא צמוד",
     "redemption": "2033-09-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 2,
    "total_par": 1650000000,
-   "total_market_value_m": 1565.0700000000002,
+   "total_market_value_m": 1553.745,
    "avg_coupon": 6.217878787878788,
-   "avg_years_to_final": 5.465247962167881,
+   "avg_years_to_final": 5.446083006657955,
    "final_redemption_by_year": {
     "2030": 650000000,
     "2033": 1000000000

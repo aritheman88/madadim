@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "ויתניה",
    "capital_pct": 63.63,
    "voting_pct": 63.63,
-   "market_cap_m": 453.7,
+   "market_cap_m": 424.4,
    "as_of": "2026-09-07"
   },
   {
@@ -534,7 +534,7 @@
    "security": "ויתניה",
    "capital_pct": 12.5,
    "voting_pct": 12.5,
-   "market_cap_m": 89.1,
+   "market_cap_m": 83.3,
    "as_of": "2025-03-31"
   },
   {
@@ -542,7 +542,7 @@
    "security": "ויתניה",
    "capital_pct": 6.47,
    "voting_pct": 6.47,
-   "market_cap_m": 46.1,
+   "market_cap_m": 43.1,
    "as_of": "2023-05-02"
   },
   {
@@ -550,7 +550,7 @@
    "security": "ויתניה",
    "capital_pct": 4.99,
    "voting_pct": 4.99,
-   "market_cap_m": 35.5,
+   "market_cap_m": 33.2,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "ויתניה",
    "capital_pct": 3.36,
    "voting_pct": 3.36,
-   "market_cap_m": 23.9,
+   "market_cap_m": 22.4,
    "as_of": "2024-03-10"
   },
   {
@@ -566,7 +566,7 @@
    "security": "ויתניה",
    "capital_pct": 2.4,
    "voting_pct": 2.4,
-   "market_cap_m": 17.1,
+   "market_cap_m": 16.0,
    "as_of": "2024-10-28"
   },
   {
@@ -574,7 +574,7 @@
    "security": "ויתניה",
    "capital_pct": 1.87,
    "voting_pct": 1.87,
-   "market_cap_m": 13.3,
+   "market_cap_m": 12.4,
    "as_of": "2026-09-09"
   },
   {
@@ -582,7 +582,7 @@
    "security": "ויתניה",
    "capital_pct": 0.08,
    "voting_pct": 0.08,
-   "market_cap_m": 0.6,
+   "market_cap_m": 0.5,
    "as_of": "2026-09-30"
   },
   {
@@ -778,7 +778,7 @@
   }
  ],
  "board_as_of": "2026-09-14",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -788,12 +788,12 @@
     "name": "ויתניה אגח ה",
     "type": "אג\"ח",
     "par": 47777500,
-    "market_value_m": 58.398,
-    "price": 122.23,
+    "market_value_m": 57.658,
+    "price": 120.68,
     "coupon": 2.85,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1193143,
@@ -801,13 +801,13 @@
     "symbol": "ויתנה.ק6",
     "name": "ויתניה אגח ו",
     "type": "אג\"ח",
-    "par": 250750000,
-    "market_value_m": 280.113,
-    "price": 111.71,
+    "par": 228625000,
+    "market_value_m": 253.819,
+    "price": 111.02,
     "coupon": 2.89,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1216241,
@@ -816,23 +816,23 @@
     "name": "ויתניה אגח ז",
     "type": "אג\"ח",
     "par": 223163000,
-    "market_value_m": 235.013,
-    "price": 105.31,
+    "market_value_m": 231.911,
+    "price": 103.92,
     "coupon": 3.18,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 3,
-   "total_par": 521690500,
-   "total_market_value_m": 573.524,
-   "avg_coupon": 3.010389713824576,
-   "avg_years_to_final": 3.8694803166818206,
+   "total_par": 499565500,
+   "total_market_value_m": 543.388,
+   "avg_coupon": 3.015721592063503,
+   "avg_years_to_final": 3.8874592068419846,
    "final_redemption_by_year": {
     "2027": 47777500,
-    "2029": 250750000,
+    "2029": 228625000,
     "2032": 223163000
    }
   },
@@ -840,6 +840,10 @@
    {
     "date": "2026-12-01",
     "total_par": 521690500
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 499565500
    }
   ]
  }

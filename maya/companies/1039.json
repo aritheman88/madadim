@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -524,17 +524,17 @@
   {
    "name": "בד פיננסים 2020",
    "security": "אלביט נדל\"ן",
-   "capital_pct": 39.68,
-   "voting_pct": 39.68,
-   "market_cap_m": 21.4,
-   "as_of": "2026-12-10"
+   "capital_pct": 39.9,
+   "voting_pct": 39.9,
+   "market_cap_m": 21.0,
+   "as_of": "2026-12-22"
   },
   {
    "name": "ראובן שמואל חי",
    "security": "אלביט נדל\"ן",
    "capital_pct": 6.65,
    "voting_pct": 6.65,
-   "market_cap_m": 3.6,
+   "market_cap_m": 3.5,
    "as_of": "2025-09-04"
   },
   {
@@ -542,7 +542,7 @@
    "security": "אלביט נדל\"ן",
    "capital_pct": 6.58,
    "voting_pct": 6.58,
-   "market_cap_m": 3.5,
+   "market_cap_m": 3.4,
    "as_of": "2025-07-02"
   },
   {
@@ -550,7 +550,7 @@
    "security": "אלביט נדל\"ן",
    "capital_pct": 3.36,
    "voting_pct": 3.36,
-   "market_cap_m": 1.8,
+   "market_cap_m": 1.7,
    "as_of": "2026-04-28"
   },
   {
@@ -775,7 +775,7 @@
   }
  ],
  "board_as_of": "2025-01-01",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -784,13 +784,13 @@
     "symbol": "אלנל.ק10",
     "name": "אלביט נד אגח י",
     "type": "אג\"ח",
-    "par": 59929056,
-    "market_value_m": 57.951,
-    "price": 96.7,
+    "par": 59779056,
+    "market_value_m": 55.708,
+    "price": 93.19,
     "coupon": 6.99,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1236314,
@@ -798,24 +798,24 @@
     "symbol": "אלנל.ק11",
     "name": "אלביט נד אגח יא",
     "type": "אג\"ח",
-    "par": 67202117,
-    "market_value_m": 59.245,
-    "price": 88.16,
+    "par": 67052117,
+    "market_value_m": 54.983,
+    "price": 82.0,
     "coupon": 7.3,
     "linkage": "לא צמוד",
     "redemption": "2030-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 2,
-   "total_par": 127131173,
-   "total_market_value_m": 117.196,
-   "avg_coupon": 7.15386741173229,
-   "avg_years_to_final": 3.292751332702254,
+   "total_par": 126831173,
+   "total_market_value_m": 110.691,
+   "avg_coupon": 7.153888386256587,
+   "avg_years_to_final": 3.2736199060514646,
    "final_redemption_by_year": {
-    "2029": 59929056,
-    "2030": 67202117
+    "2029": 59779056,
+    "2030": 67052117
    }
   },
   "history": [
@@ -830,6 +830,10 @@
    {
     "date": "2026-12-13",
     "total_par": 127131173
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 126831173
    }
   ]
  }

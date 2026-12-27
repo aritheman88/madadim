@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "עמרם",
    "capital_pct": 33.32,
    "voting_pct": 33.32,
-   "market_cap_m": 876.9,
+   "market_cap_m": 803.1,
    "as_of": "2026-11-02"
   },
   {
@@ -534,7 +534,7 @@
    "security": "עמרם",
    "capital_pct": 32.99,
    "voting_pct": 32.99,
-   "market_cap_m": 868.3,
+   "market_cap_m": 795.3,
    "as_of": "2025-06-22"
   },
   {
@@ -542,7 +542,7 @@
    "security": "עמרם",
    "capital_pct": 9.33,
    "voting_pct": 9.33,
-   "market_cap_m": 245.6,
+   "market_cap_m": 225.0,
    "as_of": "2026-09-30"
   },
   {
@@ -550,7 +550,7 @@
    "security": "עמרם",
    "capital_pct": 8.72,
    "voting_pct": 8.72,
-   "market_cap_m": 229.5,
+   "market_cap_m": 210.2,
    "as_of": "2026-09-30"
   },
   {
@@ -558,7 +558,7 @@
    "security": "עמרם",
    "capital_pct": 1.22,
    "voting_pct": 1.22,
-   "market_cap_m": 32.1,
+   "market_cap_m": 29.4,
    "as_of": "2026-09-30"
   },
   {
@@ -566,7 +566,7 @@
    "security": "עמרם",
    "capital_pct": 1.19,
    "voting_pct": 1.19,
-   "market_cap_m": 31.4,
+   "market_cap_m": 28.7,
    "as_of": "2026-09-30"
   },
   {
@@ -574,7 +574,7 @@
    "security": "עמרם",
    "capital_pct": 0.16,
    "voting_pct": 0.16,
-   "market_cap_m": 4.1,
+   "market_cap_m": 3.8,
    "as_of": "2026-09-30"
   },
   {
@@ -582,7 +582,7 @@
    "security": "עמרם",
    "capital_pct": 0.07,
    "voting_pct": 0.07,
-   "market_cap_m": 1.8,
+   "market_cap_m": 1.7,
    "as_of": "2026-09-30"
   },
   {
@@ -761,7 +761,7 @@
   }
  ],
  "board_as_of": "2026-11-26",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -771,12 +771,12 @@
     "name": "עמרם אברהם אגחא",
     "type": "אג\"ח",
     "par": 88195019,
-    "market_value_m": 88.804,
-    "price": 100.69,
+    "market_value_m": 89.059,
+    "price": 100.98,
     "coupon": 6.0,
     "linkage": "לא צמוד",
     "redemption": "2027-05-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1202555,
@@ -784,13 +784,13 @@
     "symbol": "עמרם.ק2",
     "name": "עמרם אברהם אגחב",
     "type": "אג\"ח",
-    "par": 88249600,
-    "market_value_m": 92.256,
-    "price": 104.54,
+    "par": 33093600,
+    "market_value_m": 34.232,
+    "price": 103.44,
     "coupon": 7.4,
     "linkage": "לא צמוד",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1215862,
@@ -798,13 +798,13 @@
     "symbol": "עמרם.ק3",
     "name": "עמרם אברהם אגחג",
     "type": "אג\"ח",
-    "par": 310000000,
-    "market_value_m": 321.749,
-    "price": 103.79,
+    "par": 232500000,
+    "market_value_m": 234.872,
+    "price": 101.02,
     "coupon": 5.69,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1240845,
@@ -812,31 +812,35 @@
     "symbol": "עמרם.ק4",
     "name": "עמרם אברהם אגחד",
     "type": "אג\"ח",
-    "par": 247591000,
-    "market_value_m": 249.844,
-    "price": 100.91,
+    "par": 297591000,
+    "market_value_m": 290.241,
+    "price": 97.53,
     "coupon": 5.14,
     "linkage": "לא צמוד",
     "redemption": "2031-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
-   "total_par": 734035619,
-   "total_market_value_m": 752.653,
-   "avg_coupon": 5.747316321989001,
-   "avg_years_to_final": 3.153463562609287,
+   "total_par": 651379619,
+   "total_market_value_m": 648.404,
+   "avg_coupon": 5.567575939154461,
+   "avg_years_to_final": 3.4727462086053347,
    "final_redemption_by_year": {
-    "2027": 176444619,
-    "2029": 310000000,
-    "2031": 247591000
+    "2027": 121288619,
+    "2029": 232500000,
+    "2031": 297591000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 734035619
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 651379619
    }
   ]
  }

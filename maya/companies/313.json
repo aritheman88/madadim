@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "אספן גרופ",
    "capital_pct": 28.48,
    "voting_pct": 29.01,
-   "market_cap_m": 99.0,
+   "market_cap_m": 90.6,
    "as_of": "2024-11-05"
   },
   {
@@ -814,7 +814,7 @@
    "security": "אספן גרופ",
    "capital_pct": 19.19,
    "voting_pct": 19.54,
-   "market_cap_m": 66.7,
+   "market_cap_m": 61.0,
    "as_of": "2024-11-05"
   },
   {
@@ -822,7 +822,7 @@
    "security": "אספן גרופ",
    "capital_pct": 8.67,
    "voting_pct": 8.83,
-   "market_cap_m": 30.1,
+   "market_cap_m": 27.6,
    "as_of": "2024-09-30"
   },
   {
@@ -830,7 +830,7 @@
    "security": "אספן גרופ",
    "capital_pct": 7.91,
    "voting_pct": 8.06,
-   "market_cap_m": 27.5,
+   "market_cap_m": 25.1,
    "as_of": "2026-03-31"
   },
   {
@@ -838,7 +838,7 @@
    "security": "אספן גרופ",
    "capital_pct": 6.0,
    "voting_pct": 6.11,
-   "market_cap_m": 20.8,
+   "market_cap_m": 19.1,
    "as_of": "2026-09-30"
   },
   {
@@ -846,7 +846,7 @@
    "security": "אספן גרופ",
    "capital_pct": 4.91,
    "voting_pct": 5.0,
-   "market_cap_m": 17.0,
+   "market_cap_m": 15.6,
    "as_of": "2024-09-02"
   },
   {
@@ -854,7 +854,7 @@
    "security": "אספן גרופ",
    "capital_pct": 3.84,
    "voting_pct": 3.91,
-   "market_cap_m": 13.3,
+   "market_cap_m": 12.2,
    "as_of": "2023-01-25"
   },
   {
@@ -870,7 +870,7 @@
    "security": "אספן גרופ",
    "capital_pct": 1.08,
    "voting_pct": 1.1,
-   "market_cap_m": 3.7,
+   "market_cap_m": 3.4,
    "as_of": "2023-01-25"
   },
   {
@@ -1051,7 +1051,7 @@
   }
  ],
  "board_as_of": "2025-12-15",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -1060,13 +1060,13 @@
     "symbol": "אסגר.ק8",
     "name": "אספן גרופ אגח ח",
     "type": "אג\"ח",
-    "par": 380611440,
-    "market_value_m": 432.869,
-    "price": 113.73,
+    "par": 288342000,
+    "market_value_m": 328.306,
+    "price": 113.86,
     "coupon": 2.25,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 3130424,
@@ -1074,13 +1074,13 @@
     "symbol": "אסגר.ק9",
     "name": "אספן גרופ אגח ט",
     "type": "אג\"ח",
-    "par": 355353684,
-    "market_value_m": 371.842,
-    "price": 104.64,
+    "par": 313547368,
+    "market_value_m": 326.716,
+    "price": 104.2,
     "coupon": 1.49,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2030-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1235852,
@@ -1089,12 +1089,12 @@
     "name": "אספן גרופ אגחיא",
     "type": "אג\"ח",
     "par": 226000000,
-    "market_value_m": 228.78,
-    "price": 101.23,
+    "market_value_m": 227.085,
+    "price": 100.48,
     "coupon": 2.98,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2031-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1229160,
@@ -1103,23 +1103,23 @@
     "name": "אספן גרופ אגח י",
     "type": "אג\"ח",
     "par": 194000000,
-    "market_value_m": 183.912,
-    "price": 94.8,
+    "market_value_m": 174.115,
+    "price": 89.75,
     "coupon": 4.29,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2033-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
-   "total_par": 1155965124,
-   "total_market_value_m": 1217.403,
-   "avg_coupon": 2.5014532611106697,
-   "avg_years_to_final": 4.217013054943888,
+   "total_par": 1021889368,
+   "total_market_value_m": 1056.222,
+   "avg_coupon": 2.565537092778521,
+   "avg_years_to_final": 4.312600835425477,
    "final_redemption_by_year": {
-    "2029": 380611440,
-    "2030": 355353684,
+    "2029": 288342000,
+    "2030": 313547368,
     "2031": 226000000,
     "2033": 194000000
    }
@@ -1128,6 +1128,10 @@
    {
     "date": "2026-12-01",
     "total_par": 1155965124
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 1021889368
    }
   ]
  }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -806,7 +806,7 @@
    "security": "ברן",
    "capital_pct": 31.78,
    "voting_pct": 31.84,
-   "market_cap_m": 106.4,
+   "market_cap_m": 100.6,
    "as_of": "2026-12-03"
   },
   {
@@ -814,7 +814,7 @@
    "security": "ברן",
    "capital_pct": 16.12,
    "voting_pct": 16.15,
-   "market_cap_m": 54.0,
+   "market_cap_m": 51.0,
    "as_of": "2026-05-08"
   },
   {
@@ -822,7 +822,7 @@
    "security": "ברן",
    "capital_pct": 6.37,
    "voting_pct": 6.39,
-   "market_cap_m": 21.3,
+   "market_cap_m": 20.1,
    "as_of": "2026-09-30"
   },
   {
@@ -830,7 +830,7 @@
    "security": "ברן",
    "capital_pct": 5.11,
    "voting_pct": 5.12,
-   "market_cap_m": 17.1,
+   "market_cap_m": 16.1,
    "as_of": "2026-05-10"
   },
   {
@@ -871,7 +871,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-06-03"
+   "as_of": "2026-12-22"
   }
  ],
  "board": [
@@ -901,9 +901,9 @@
    "holdings": [
     {
      "security": "ברן אפ   עובדים",
-     "balance": 818976.0,
+     "balance": 800000.0,
      "capital_pct": 0.0,
-     "as_of": "2026-06-03"
+     "as_of": "2026-12-22"
     }
    ]
   },
@@ -1052,7 +1052,7 @@
   }
  ],
  "board_as_of": "2026-08-04",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -1062,20 +1062,20 @@
     "name": "ברן אגח ד",
     "type": "אג\"ח",
     "par": 200000000,
-    "market_value_m": 197.82,
-    "price": 98.91,
+    "market_value_m": 190.78,
+    "price": 95.39,
     "coupon": 5.97,
     "linkage": "לא צמוד",
     "redemption": "2034-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 200000000,
-   "total_market_value_m": 197.82,
+   "total_market_value_m": 190.78,
    "avg_coupon": 5.97,
-   "avg_years_to_final": 7.526351813826146,
+   "avg_years_to_final": 7.507186858316222,
    "final_redemption_by_year": {
     "2034": 200000000
    }

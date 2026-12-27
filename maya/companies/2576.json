@@ -14,16 +14,35 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
    "label_he": "סך מאזן",
    "label_en": "Total assets",
    "kind": "stock",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 402155000.0,
+     "source": "maya"
+    }
+   ],
    "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 401113000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 402155000.0,
+     "source": "maya"
+    },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
@@ -37,9 +56,28 @@
    "label_he": "נכסים שוטפים",
    "label_en": "Current assets",
    "kind": "stock",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 4415000.0,
+     "source": "maya"
+    }
+   ],
    "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 4837000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 4415000.0,
+     "source": "maya"
+    },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
@@ -53,9 +91,28 @@
    "label_he": "הון עצמי",
    "label_en": "Equity",
    "kind": "stock",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 184929000.0,
+     "source": "maya"
+    }
+   ],
    "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 184367000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 184929000.0,
+     "source": "maya"
+    },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
@@ -69,9 +126,28 @@
    "label_he": "התחייבויות שוטפות",
    "label_en": "Current liabilities",
    "kind": "stock",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3008000.0,
+     "source": "maya"
+    }
+   ],
    "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 2893000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3008000.0,
+     "source": "maya"
+    },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
@@ -85,9 +161,28 @@
    "label_he": "התחייבויות לא שוטפות",
    "label_en": "Non-current liabilities",
    "kind": "stock",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 214218000.0,
+     "source": "maya"
+    }
+   ],
    "quarterly": [
+    {
+     "period": "2025-Q3",
+     "end": "2025-09-30",
+     "value": 213853000.0,
+     "source": "maya"
+    },
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 214218000.0,
+     "source": "maya"
+    },
     {
      "period": "2026-Q3",
      "end": "2026-09-30",
@@ -101,10 +196,31 @@
    "label_he": "הכנסות",
    "label_en": "Revenue",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 12895000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 3210000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 9685000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -117,10 +233,31 @@
    "label_he": "רווח גולמי",
    "label_en": "Gross profit",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6783000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1954000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4829000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -133,10 +270,31 @@
    "label_he": "רווח תפעולי",
    "label_en": "Operating profit",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 6375000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 1857000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 4518000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -149,10 +307,31 @@
    "label_he": "רווח לפני מס",
    "label_en": "Profit before tax",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 3194000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 925000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 2269000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -165,10 +344,31 @@
    "label_he": "רווח נקי",
    "label_en": "Net profit",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1702000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 562000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1140000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -181,10 +381,31 @@
    "label_he": "רווח נקי לבעלי המניות",
    "label_en": "Net profit to owners",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 1702000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 562000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 1140000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -197,10 +418,23 @@
    "label_he": "רווח למניה (בסיסי)",
    "label_en": "Basic EPS",
    "kind": "per_share",
-   "unit": "ILS",
-   "annual": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.09,
+     "source": "maya"
+    }
+   ],
    "quarterly": [],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.06,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -213,10 +447,31 @@
    "label_he": "דיבידנד ששולם",
    "label_en": "Dividends paid",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": 0.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": 0.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -229,10 +484,31 @@
    "label_he": "תזרים מפעילות שוטפת",
    "label_en": "Operating cash flow",
    "kind": "flow",
-   "unit": "ILS",
-   "annual": [],
-   "quarterly": [],
+   "unit": "USD",
+   "annual": [
+    {
+     "period": "2025",
+     "end": "2025-12-31",
+     "value": -3045000.0,
+     "source": "maya"
+    }
+   ],
+   "quarterly": [
+    {
+     "period": "2025-Q4",
+     "end": "2025-12-31",
+     "value": -1312000.0,
+     "source": "maya",
+     "derived": true
+    }
+   ],
    "ytd": [
+    {
+     "period": "2025 9M",
+     "end": "2025-09-30",
+     "value": -1733000.0,
+     "source": "maya"
+    },
     {
      "period": "2026 9M",
      "end": "2026-09-30",
@@ -250,7 +526,7 @@
    "security": "דלק ייזום",
    "capital_pct": 51.79,
    "voting_pct": 51.79,
-   "market_cap_m": 601.8,
+   "market_cap_m": 700.6,
    "as_of": "2026-12-08"
   },
   {
@@ -258,7 +534,7 @@
    "security": "דלק ייזום",
    "capital_pct": 0.61,
    "voting_pct": 0.61,
-   "market_cap_m": 7.0,
+   "market_cap_m": 8.2,
    "as_of": "2026-07-12"
   },
   {
@@ -351,6 +627,6 @@
   }
  ],
  "board_as_of": "2026-11-24",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": null
 }

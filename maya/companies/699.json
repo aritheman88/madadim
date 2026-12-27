@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -526,7 +526,7 @@
    "security": "נכסים ובנין",
    "capital_pct": 70.48,
    "voting_pct": 70.48,
-   "market_cap_m": 1516.2,
+   "market_cap_m": 1455.8,
    "as_of": "2024-07-31"
   },
   {
@@ -534,7 +534,7 @@
    "security": "נכסים ובנין",
    "capital_pct": 6.11,
    "voting_pct": 6.11,
-   "market_cap_m": 131.4,
+   "market_cap_m": 126.2,
    "as_of": "2026-03-31"
   },
   {
@@ -542,7 +542,7 @@
    "security": "נכסים ובנין",
    "capital_pct": 4.37,
    "voting_pct": 4.37,
-   "market_cap_m": 93.9,
+   "market_cap_m": 90.1,
    "as_of": "2026-11-16"
   },
   {
@@ -550,7 +550,7 @@
    "security": "נכסים ובנין",
    "capital_pct": 0.71,
    "voting_pct": 0.71,
-   "market_cap_m": 15.2,
+   "market_cap_m": 14.6,
    "as_of": "2026-11-16"
   },
   {
@@ -652,7 +652,7 @@
   }
  ],
  "board_as_of": "2026-08-02",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -662,12 +662,12 @@
     "name": "נכסים בנ אגח יא",
     "type": "אג\"ח",
     "par": 1323823000,
-    "market_value_m": 1354.139,
-    "price": 102.29,
+    "market_value_m": 1355.065,
+    "price": 102.36,
     "coupon": 6.63,
     "linkage": "לא צמוד",
     "redemption": "2027-12-24",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1193630,
@@ -675,13 +675,13 @@
     "symbol": "נכבנ.ק10",
     "name": "נכסים ובנ אגח י",
     "type": "אג\"ח",
-    "par": 1755391901,
-    "market_value_m": 2006.764,
-    "price": 114.32,
+    "par": 1725971925,
+    "market_value_m": 1947.414,
+    "price": 112.83,
     "coupon": 3.62,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2029-07-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1237239,
@@ -690,12 +690,12 @@
     "name": "נכסים בנ אגח יב",
     "type": "אג\"ח",
     "par": 300263000,
-    "market_value_m": 305.878,
-    "price": 101.87,
+    "market_value_m": 302.305,
+    "price": 100.68,
     "coupon": 3.02,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1237247,
@@ -704,12 +704,12 @@
     "name": "נכסים בנ אגח יג",
     "type": "אג\"ח",
     "par": 1144188000,
-    "market_value_m": 1159.177,
-    "price": 101.31,
+    "market_value_m": 1133.547,
+    "price": 99.07,
     "coupon": 4.72,
     "linkage": "לא צמוד",
     "redemption": "2032-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1224120,
@@ -728,13 +728,13 @@
   ],
   "summary": {
    "count": 5,
-   "total_par": 4868665901,
-   "total_market_value_m": 4825.958,
-   "avg_coupon": 4.739259543212672,
-   "avg_years_to_final": 3.203230497897749,
+   "total_par": 4839245925,
+   "total_market_value_m": 4738.331,
+   "avg_coupon": 4.746586376111583,
+   "avg_years_to_final": 3.1884740840186954,
    "final_redemption_by_year": {
     "2027": 1323823000,
-    "2029": 1755391901,
+    "2029": 1725971925,
     "2032": 1444451000
    }
   },
@@ -742,6 +742,10 @@
    {
     "date": "2026-12-01",
     "total_par": 4868665901
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 4839245925
    }
   ]
  }

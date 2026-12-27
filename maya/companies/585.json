@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -345,9 +345,9 @@
   {
    "name": "גין יעוץ 2017",
    "security": "הראל השקעות",
-   "capital_pct": 42.3,
-   "voting_pct": 42.3,
-   "market_cap_m": 16139.5,
+   "capital_pct": 42.31,
+   "voting_pct": 42.31,
+   "market_cap_m": 16035.2,
    "as_of": "2026-06-09"
   },
   {
@@ -355,7 +355,7 @@
    "security": "הראל השקעות",
    "capital_pct": 3.29,
    "voting_pct": 3.29,
-   "market_cap_m": 1255.5,
+   "market_cap_m": 1247.4,
    "as_of": "2026-09-30"
   },
   {
@@ -363,7 +363,7 @@
    "security": "הראל השקעות",
    "capital_pct": 2.01,
    "voting_pct": 2.01,
-   "market_cap_m": 766.3,
+   "market_cap_m": 761.4,
    "as_of": "2026-09-30"
   },
   {
@@ -371,7 +371,7 @@
    "security": "הראל השקעות",
    "capital_pct": 1.08,
    "voting_pct": 1.08,
-   "market_cap_m": 411.7,
+   "market_cap_m": 409.0,
    "as_of": "2026-09-30"
   },
   {
@@ -379,7 +379,7 @@
    "security": "הראל השקעות",
    "capital_pct": 0.14,
    "voting_pct": 0.14,
-   "market_cap_m": 52.4,
+   "market_cap_m": 52.1,
    "as_of": "2026-09-30"
   },
   {
@@ -387,7 +387,7 @@
    "security": "הראל השקעות",
    "capital_pct": 0.1,
    "voting_pct": 0.1,
-   "market_cap_m": 39.3,
+   "market_cap_m": 39.1,
    "as_of": "2026-09-30"
   },
   {
@@ -395,7 +395,7 @@
    "security": "הראל השקעות",
    "capital_pct": 0.09,
    "voting_pct": 0.09,
-   "market_cap_m": 34.3,
+   "market_cap_m": 34.0,
    "as_of": "2013-09-08"
   },
   {
@@ -403,7 +403,7 @@
    "security": "הראל השקעות",
    "capital_pct": 0.09,
    "voting_pct": 0.09,
-   "market_cap_m": 35.0,
+   "market_cap_m": 34.8,
    "as_of": "2013-09-08"
   },
   {
@@ -411,7 +411,7 @@
    "security": "הראל השקעות",
    "capital_pct": 0.09,
    "voting_pct": 0.09,
-   "market_cap_m": 34.3,
+   "market_cap_m": 34.0,
    "as_of": "2013-09-08"
   },
   {
@@ -428,7 +428,7 @@
    "capital_pct": 0.0,
    "voting_pct": 0.0,
    "market_cap_m": 0.0,
-   "as_of": "2026-10-26"
+   "as_of": "2026-12-24"
   },
   {
    "name": "כהן ניר",
@@ -658,7 +658,7 @@
   }
  ],
  "board_as_of": "2025-07-18",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -667,29 +667,33 @@
     "symbol": "הראל.ק1",
     "name": "הראל השק אגח א",
     "type": "אג\"ח",
-    "par": 866585739,
-    "market_value_m": 793.186,
-    "price": 91.53,
+    "par": 821002844,
+    "market_value_m": 736.275,
+    "price": 89.68,
     "coupon": 1.95,
     "linkage": "לא צמוד",
     "redemption": "2035-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
-   "total_par": 866585739,
-   "total_market_value_m": 793.186,
+   "total_par": 821002844,
+   "total_market_value_m": 736.275,
    "avg_coupon": 1.95,
-   "avg_years_to_final": 9.02943189596167,
+   "avg_years_to_final": 9.010266940451745,
    "final_redemption_by_year": {
-    "2035": 866585739
+    "2035": 821002844
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 866585739
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 821002844
    }
   ]
  }

@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -882,15 +882,6 @@
    "holdings": []
   },
   {
-   "name": "מזרחי אלדד",
-   "positions": [
-    "דירקטור רגיל"
-   ],
-   "financial_expert": true,
-   "audit_committee": true,
-   "holdings": []
-  },
-  {
    "name": "גלעד בר אדון",
    "positions": [
     "דירקטור רגיל"
@@ -1037,8 +1028,8 @@
    "holdings": []
   }
  ],
- "board_as_of": "2026-09-27",
- "parties_as_of": "2026-12-18",
+ "board_as_of": "2026-12-20",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -1048,20 +1039,20 @@
     "name": "עמידר אגח א",
     "type": "אג\"ח",
     "par": 150000000,
-    "market_value_m": 148.35,
-    "price": 98.9,
+    "market_value_m": 148.62,
+    "price": 99.08,
     "coupon": 1.44,
     "linkage": "לא צמוד",
     "redemption": "2028-03-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 1,
    "total_par": 150000000,
-   "total_market_value_m": 148.35,
+   "total_market_value_m": 148.62,
    "avg_coupon": 1.44,
-   "avg_years_to_final": 1.2785763175906912,
+   "avg_years_to_final": 1.2594113620807665,
    "final_redemption_by_year": {
     "2028": 150000000
    }

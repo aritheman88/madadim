@@ -15,7 +15,7 @@
    "ixbrl",
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -4222,17 +4222,7 @@
    "ytd": []
   }
  },
- "source_conflicts": [
-  {
-   "metric": "operating_cash_flow",
-   "start": "2026-01-01",
-   "end": "2026-09-30",
-   "values": {
-    "maya": 36000000.0,
-    "ixbrl": -3000000.0
-   }
-  }
- ],
+ "source_conflicts": [],
  "data_fixes": [
   "gross_profit 2025-01-01..2025-06-30: iXBRL filings disagree; kept 2025-01-067166 (1,049,000,000, closest to MAYA)",
   "gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-037866 (2,201,000,000, closest to MAYA)",
@@ -4244,7 +4234,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 46.04,
    "voting_pct": 46.04,
-   "market_cap_m": 575.4,
+   "market_cap_m": 621.9,
    "as_of": "2023-02-27"
   },
   {
@@ -4252,7 +4242,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 10.42,
    "voting_pct": 10.42,
-   "market_cap_m": 130.3,
+   "market_cap_m": 140.8,
    "as_of": "2026-09-30"
   },
   {
@@ -4260,7 +4250,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 10.26,
    "voting_pct": 10.26,
-   "market_cap_m": 128.2,
+   "market_cap_m": 138.5,
    "as_of": "2026-09-30"
   },
   {
@@ -4268,7 +4258,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 6.95,
    "voting_pct": 6.95,
-   "market_cap_m": 86.8,
+   "market_cap_m": 93.9,
    "as_of": "2026-09-30"
   },
   {
@@ -4276,7 +4266,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 0.51,
    "voting_pct": 0.51,
-   "market_cap_m": 6.4,
+   "market_cap_m": 6.9,
    "as_of": "2026-09-30"
   },
   {
@@ -4284,7 +4274,7 @@
    "security": "אלקטרה צריכה",
    "capital_pct": 0.29,
    "voting_pct": 0.29,
-   "market_cap_m": 3.6,
+   "market_cap_m": 3.9,
    "as_of": "2026-09-30"
   },
   {
@@ -4410,7 +4400,7 @@
   }
  ],
  "board_as_of": "2026-02-18",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -4419,13 +4409,13 @@
     "symbol": "אמצ.ק1",
     "name": "אלקטרה צר אגח א",
     "type": "אג\"ח",
-    "par": 410028839,
-    "market_value_m": 399.778,
-    "price": 97.5,
+    "par": 328023071,
+    "market_value_m": 313.262,
+    "price": 95.5,
     "coupon": 2.1,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1230549,
@@ -4444,18 +4434,22 @@
   ],
   "summary": {
    "count": 2,
-   "total_par": 560028839,
-   "total_market_value_m": 399.778,
+   "total_par": 478023071,
+   "total_market_value_m": 313.262,
    "avg_coupon": 2.1,
-   "avg_years_to_final": 3.030800821355236,
+   "avg_years_to_final": 3.0116358658453115,
    "final_redemption_by_year": {
-    "2029": 410028839
+    "2029": 328023071
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 560028839
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 478023071
    }
   ]
  }

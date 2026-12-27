@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -692,7 +692,7 @@
   }
  ],
  "board_as_of": "2026-10-14",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -702,12 +702,12 @@
     "name": "אלרוב נדלן אגחו",
     "type": "אג\"ח",
     "par": 664452910,
-    "market_value_m": 764.52,
-    "price": 115.06,
+    "market_value_m": 766.114,
+    "price": 115.3,
     "coupon": 0.5,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-10-01",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 3870169,
@@ -715,13 +715,13 @@
     "symbol": "אלרנ.ק5",
     "name": "אלרוב נדלן אגחה",
     "type": "אג\"ח",
-    "par": 188274763,
-    "market_value_m": 223.143,
-    "price": 118.52,
+    "par": 94137381,
+    "market_value_m": 110.056,
+    "price": 116.91,
     "coupon": 1.5,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1207471,
@@ -730,12 +730,12 @@
     "name": "אלרוב נדלן אגחז",
     "type": "אג\"ח",
     "par": 333292500,
-    "market_value_m": 365.322,
-    "price": 109.61,
+    "market_value_m": 360.023,
+    "price": 108.02,
     "coupon": 3.47,
     "linkage": "מדד המחירים לצרכן",
     "redemption": "2032-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1212729,
@@ -754,12 +754,12 @@
   ],
   "summary": {
    "count": 4,
-   "total_par": 1636020173,
-   "total_market_value_m": 1352.985,
-   "avg_coupon": 1.4933671575078682,
-   "avg_years_to_final": 2.1539500354435277,
+   "total_par": 1541882791,
+   "total_market_value_m": 1236.193,
+   "avg_coupon": 1.492795302696551,
+   "avg_years_to_final": 2.2317361396397297,
    "final_redemption_by_year": {
-    "2027": 852727673,
+    "2027": 758590291,
     "2032": 333292500
    }
   },
@@ -767,6 +767,10 @@
    {
     "date": "2026-12-01",
     "total_par": 1636020173
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 1541882791
    }
   ]
  }

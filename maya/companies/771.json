@@ -14,7 +14,7 @@
   "sources": [
    "maya"
   ],
-  "built": "2026-12-20"
+  "built": "2026-12-27"
  },
  "metrics": {
   "total_assets": {
@@ -605,7 +605,7 @@
   }
  ],
  "board_as_of": "2025-08-14",
- "parties_as_of": "2026-12-18",
+ "parties_as_of": "2026-12-25",
  "bonds": {
   "series": [
    {
@@ -615,12 +615,12 @@
     "name": "גבאי מניבאגח יב",
     "type": "אג\"ח",
     "par": 26666666,
-    "market_value_m": 26.301,
-    "price": 98.63,
+    "market_value_m": 26.243,
+    "price": 98.41,
     "coupon": 4.19,
     "linkage": "לא צמוד",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 7710296,
@@ -629,12 +629,12 @@
     "name": "גבאי מניבאגח יג",
     "type": "אג\"ח",
     "par": 24787000,
-    "market_value_m": 25.122,
-    "price": 101.35,
+    "market_value_m": 24.41,
+    "price": 98.48,
     "coupon": 6.25,
     "linkage": "לא צמוד",
     "redemption": "2027-06-30",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1193176,
@@ -642,13 +642,13 @@
     "symbol": "גבמנ.ק14",
     "name": "גבאי מניבאגח יד",
     "type": "אג\"ח",
-    "par": 177988462,
-    "market_value_m": 183.826,
-    "price": 103.28,
+    "par": 170077863,
+    "market_value_m": 170.435,
+    "price": 100.21,
     "coupon": 6.3,
     "linkage": "לא צמוד",
     "redemption": "2027-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    },
    {
     "id": 1211796,
@@ -656,30 +656,34 @@
     "symbol": "גבמנ.ק15",
     "name": "גבאי מניבאגח טו",
     "type": "אג\"ח",
-    "par": 127500000,
-    "market_value_m": 130.394,
-    "price": 102.27,
+    "par": 105000000,
+    "market_value_m": 102.932,
+    "price": 98.03,
     "coupon": 8.14,
     "linkage": "לא צמוד",
     "redemption": "2029-12-31",
-    "price_date": "2026-12-18"
+    "price_date": "2026-12-25"
    }
   ],
   "summary": {
    "count": 4,
-   "total_par": 356942128,
-   "total_market_value_m": 365.643,
-   "avg_coupon": 6.79614200972097,
-   "avg_years_to_final": 1.6717040946505177,
+   "total_par": 326531529,
+   "total_market_value_m": 324.02,
+   "avg_coupon": 6.715561661550913,
+   "avg_years_to_final": 1.5744489203605858,
    "final_redemption_by_year": {
-    "2027": 229442128,
-    "2029": 127500000
+    "2027": 221531529,
+    "2029": 105000000
    }
   },
   "history": [
    {
     "date": "2026-12-01",
     "total_par": 356942128
+   },
+   {
+    "date": "2026-12-27",
+    "total_par": 326531529
    }
   ]
  }

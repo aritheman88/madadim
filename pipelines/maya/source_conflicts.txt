@@ -8,14 +8,16 @@ CONFLICT  328 פריורטק | revenue 2025-01-01..2025-12-31 {'maya': 883000.0,
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-06-30: iXBRL filings disagree; kept 2025-01-067166 (1,049,000,000, closest to MAYA)
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-037866 (2,201,000,000, closest to MAYA)
 FIXED     501 אלקטרה צריכה | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-096797 (1,638,000,000, closest to MAYA)
-CONFLICT  501 אלקטרה צריכה | operating_cash_flow 2026-01-01..2026-09-30 {'maya': 36000000.0, 'ixbrl': -3000000.0}
-CONFLICT  660 ניסן | total_assets None..2026-09-30 {'maya': 616867000.0, 'ixbrl': 600844000.0}
-CONFLICT  660 ניסן | current_assets None..2026-09-30 {'maya': 228596000.0, 'ixbrl': 217137000.0}
-CONFLICT  660 ניסן | equity None..2026-09-30 {'maya': 309263000.0, 'ixbrl': 295441000.0}
-CONFLICT  660 ניסן | equity None..2025-09-30 {'maya': 315488000.0, 'ixbrl': 333477000.0}
-CONFLICT  660 ניסן | current_liabilities None..2025-09-30 {'maya': 274130000.0, 'ixbrl': 250324000.0}
-CONFLICT  660 ניסן | noncurrent_liabilities None..2026-09-30 {'maya': 89336000.0, 'ixbrl': 84435000.0}
-CONFLICT  660 ניסן | noncurrent_liabilities None..2025-09-30 {'maya': 64819000.0, 'ixbrl': 74477000.0}
+FIXED     660 ניסן | total_assets None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (616,867,000, closest to MAYA)
+FIXED     660 ניסן | total_assets None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (654,437,000, closest to MAYA)
+FIXED     660 ניסן | current_assets None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (228,596,000, closest to MAYA)
+FIXED     660 ניסן | current_assets None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (255,830,000, closest to MAYA)
+FIXED     660 ניסן | equity None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (309,263,000, closest to MAYA)
+FIXED     660 ניסן | equity None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (315,488,000, closest to MAYA)
+FIXED     660 ניסן | current_liabilities None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (218,268,000, closest to MAYA)
+FIXED     660 ניסן | current_liabilities None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (274,130,000, closest to MAYA)
+FIXED     660 ניסן | noncurrent_liabilities None..2026-09-30: iXBRL filings disagree; kept 2026-01-112556 (89,336,000, closest to MAYA)
+FIXED     660 ניסן | noncurrent_liabilities None..2025-09-30: iXBRL filings disagree; kept 2026-01-112556 (64,819,000, closest to MAYA)
 FIXED     731 מלם-תים טכנו' | suspect iXBRL filing/metric (outlier vs other filings and MAYA): 2026-01-101239 gross_profit
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-09-30: iXBRL filings disagree; kept 2025-01-092081 (330,262,000, closest to MAYA)
 FIXED     731 מלם-תים טכנו' | gross_profit 2025-01-01..2025-12-31: iXBRL filings disagree; kept 2026-01-023931 (433,386,000, closest to MAYA)
